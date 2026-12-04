@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-03T06:59:47.989392+00:00",
-  "total": 446,
+  "last_updated": "2026-12-04T14:45:00.286047+00:00",
+  "total": 435,
   "jobs": [
     {
       "id": "sr-744000159225009",
@@ -315,19 +315,6 @@
       "source": "engie"
     },
     {
-      "id": "engie-69136-DC",
-      "company": "Engie",
-      "company_id": "engie",
-      "title": "Instrument. and Controls, Mgr",
-      "location": "Washington, DC",
-      "state": "DC",
-      "sector": "Energy & Environment",
-      "seniority": "Mid-level",
-      "url": "https://jobs.engie.com/search/?q=Instrument.%20and%20Controls%2C%20Mgr",
-      "posted_date": "",
-      "source": "engie"
-    },
-    {
       "id": "engie-73916-DC",
       "company": "Engie",
       "company_id": "engie",
@@ -380,7 +367,7 @@
       "source": "engie"
     },
     {
-      "id": "engie-72590-DC",
+      "id": "engie-74883-DC",
       "company": "Engie",
       "company_id": "engie",
       "title": "Project Coord Analyst",
@@ -389,19 +376,6 @@
       "sector": "Energy & Environment",
       "seniority": "Mid-level",
       "url": "https://jobs.engie.com/search/?q=Project%20Coord%20Analyst",
-      "posted_date": "",
-      "source": "engie"
-    },
-    {
-      "id": "engie-73005-DC",
-      "company": "Engie",
-      "company_id": "engie",
-      "title": "Project Coord Analyst II_ENPC1H",
-      "location": "Remote (DC)",
-      "state": "DC",
-      "sector": "Energy & Environment",
-      "seniority": "Mid-level",
-      "url": "https://jobs.engie.com/search/?q=Project%20Coord%20Analyst%20II_ENPC1H",
       "posted_date": "",
       "source": "engie"
     },
@@ -432,7 +406,7 @@
       "source": "engie"
     },
     {
-      "id": "engie-74543-DC",
+      "id": "engie-74542-DC",
       "company": "Engie",
       "company_id": "engie",
       "title": "Project Management II_EGPM1H",
@@ -441,32 +415,6 @@
       "sector": "Energy & Environment",
       "seniority": "Manager",
       "url": "https://jobs.engie.com/search/?q=Project%20Management%20II_EGPM1H",
-      "posted_date": "",
-      "source": "engie"
-    },
-    {
-      "id": "engie-75379-DC",
-      "company": "Engie",
-      "company_id": "engie",
-      "title": "Project Management Manager_EGPM1M",
-      "location": "Washington, DC",
-      "state": "DC",
-      "sector": "Energy & Environment",
-      "seniority": "Manager",
-      "url": "https://jobs.engie.com/search/?q=Project%20Management%20Manager_EGPM1M",
-      "posted_date": "",
-      "source": "engie"
-    },
-    {
-      "id": "engie-70562-DC",
-      "company": "Engie",
-      "company_id": "engie",
-      "title": "Project Management Senior_EGPM1I",
-      "location": "Washington, DC",
-      "state": "DC",
-      "sector": "Energy & Environment",
-      "seniority": "Manager",
-      "url": "https://jobs.engie.com/search/?q=Project%20Management%20Senior_EGPM1I",
       "posted_date": "",
       "source": "engie"
     },
@@ -601,19 +549,6 @@
       "source": "manual_link"
     },
     {
-      "id": "engie-73005-DE",
-      "company": "Engie",
-      "company_id": "engie",
-      "title": "Project Coord Analyst II_ENPC1H",
-      "location": "Remote (DE)",
-      "state": "DE",
-      "sector": "Energy & Environment",
-      "seniority": "Mid-level",
-      "url": "https://jobs.engie.com/search/?q=Project%20Coord%20Analyst%20II_ENPC1H",
-      "posted_date": "",
-      "source": "engie"
-    },
-    {
       "id": "ic-sodexo-DE",
       "company": "Sodexo",
       "company_id": "sodexo",
@@ -703,19 +638,6 @@
       "url": "https://jobs.keysight.com/jobs/53837/job?utm_source=indeed_integration&iis=Job%20Board&iisn=Indeed&indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f",
       "posted_date": "2026-08-27",
       "source": "indeed"
-    },
-    {
-      "id": "engie-73005-MD",
-      "company": "Engie",
-      "company_id": "engie",
-      "title": "Project Coord Analyst II_ENPC1H",
-      "location": "Remote (MD)",
-      "state": "MD",
-      "sector": "Energy & Environment",
-      "seniority": "Mid-level",
-      "url": "https://jobs.engie.com/search/?q=Project%20Coord%20Analyst%20II_ENPC1H",
-      "posted_date": "",
-      "source": "engie"
     },
     {
       "id": "engie-74233-MD",
@@ -1069,6 +991,19 @@
       "source": "j2w"
     },
     {
+      "id": "j2w-career-1458590033",
+      "company": "Sonepar",
+      "company_id": "sonepar",
+      "title": "Marketing Specialist",
+      "location": "Upper Marlboro, MD",
+      "state": "MD",
+      "sector": "Industrial Distribution",
+      "seniority": "Mid-level",
+      "url": "https://career.sonepar.com/job/Upper-Marlboro-Marketing-Specialist-MD-20774/1458590033/",
+      "posted_date": "",
+      "source": "j2w"
+    },
+    {
       "id": "j2w-career-1458483833",
       "company": "Sonepar",
       "company_id": "sonepar",
@@ -1095,7 +1030,7 @@
       "source": "j2w"
     },
     {
-      "id": "j2w-career-1450509233",
+      "id": "j2w-career-1450509833",
       "company": "Sonepar",
       "company_id": "sonepar",
       "title": "Sales, Operations & Supply Chain Rotational Program",
@@ -1103,7 +1038,7 @@
       "state": "MD",
       "sector": "Industrial Distribution",
       "seniority": "Mid-level",
-      "url": "https://career.sonepar.com/job/Upper-Marlboro-Sales%2C-Operations-&-Supply-Chain-Rotational-Program-MD-20774/1450509233/",
+      "url": "https://career.sonepar.com/job/Upper-Marlboro-Sales%2C-Operations-&-Supply-Chain-Rotational-Program-MD-20774/1450509833/",
       "posted_date": "",
       "source": "j2w"
     },
@@ -1862,19 +1797,6 @@
       "source": "smartrecruiters"
     },
     {
-      "id": "sr-744000146739100",
-      "company": "Accor",
-      "company_id": "accor",
-      "title": "Part Time Massage Therapist ",
-      "location": "Pittsburgh, Pa, Us",
-      "state": "PA",
-      "sector": "Hospitality & Services",
-      "seniority": "Mid-level",
-      "url": "https://jobs.smartrecruiters.com/AccorHotel/744000146739100",
-      "posted_date": "2026-09-01",
-      "source": "smartrecruiters"
-    },
-    {
       "id": "sr-744000152235189",
       "company": "Accor",
       "company_id": "accor",
@@ -2040,19 +1962,6 @@
       "sector": "Industrials & Chemicals",
       "seniority": "Mid-level",
       "url": "https://jobs.arkema.com/job/King-of-Prussia-Plant-Operations-Technician-Job-PA-19406/1378558733/",
-      "posted_date": "",
-      "source": "j2w"
-    },
-    {
-      "id": "j2w-jobs-1446531933",
-      "company": "Arkema",
-      "company_id": "arkema",
-      "title": "Production Operator",
-      "location": "Birdsboro, Pa, United States",
-      "state": "PA",
-      "sector": "Industrials & Chemicals",
-      "seniority": "Mid-level",
-      "url": "https://jobs.arkema.com/job/Birdsboro-Production-Operator-Job-PA/1446531933/",
       "posted_date": "",
       "source": "j2w"
     },
@@ -2224,32 +2133,6 @@
       "url": "https://careers-edf-re.icims.com/jobs/search?ss=1",
       "posted_date": "",
       "source": "manual_link"
-    },
-    {
-      "id": "engie-69930-PA",
-      "company": "Engie",
-      "company_id": "engie",
-      "title": "Business Development",
-      "location": "Remote (PA)",
-      "state": "PA",
-      "sector": "Energy & Environment",
-      "seniority": "Mid-level",
-      "url": "https://jobs.engie.com/search/?q=Business%20Development",
-      "posted_date": "",
-      "source": "engie"
-    },
-    {
-      "id": "engie-73005-PA",
-      "company": "Engie",
-      "company_id": "engie",
-      "title": "Project Coord Analyst II_ENPC1H",
-      "location": "Remote (PA)",
-      "state": "PA",
-      "sector": "Energy & Environment",
-      "seniority": "Mid-level",
-      "url": "https://jobs.engie.com/search/?q=Project%20Coord%20Analyst%20II_ENPC1H",
-      "posted_date": "",
-      "source": "engie"
     },
     {
       "id": "jsp-eurovia-PA",
@@ -2590,6 +2473,19 @@
       "source": "indeed"
     },
     {
+      "id": "jsp-snf-in-9718061f6a14fc55",
+      "company": "SNF",
+      "company_id": "snf",
+      "title": "Project Engineer",
+      "location": "Lock Haven, PA",
+      "state": "PA",
+      "sector": "Industrials & Chemicals",
+      "seniority": "Mid-level",
+      "url": "https://uscareers.snf.com/careers-home/jobs/2307?lang=en-us",
+      "posted_date": "2026-10-14",
+      "source": "indeed"
+    },
+    {
       "id": "jsp-snf-in-b17a1a0091cf993a",
       "company": "SNF",
       "company_id": "snf",
@@ -2600,6 +2496,19 @@
       "seniority": "Director/VP",
       "url": "https://apply-jobs.apploi.com/job/baa4d585223?utm_campaign=integration&utm_medium=job-board-feed&utm_source=indeed-apply-feed",
       "posted_date": "2026-11-18",
+      "source": "indeed"
+    },
+    {
+      "id": "jsp-snf-in-564a532ad4e585b8",
+      "company": "SNF",
+      "company_id": "snf",
+      "title": "RN Director of Nursing (DON)",
+      "location": "Mars, PA",
+      "state": "PA",
+      "sector": "Industrials & Chemicals",
+      "seniority": "Director/VP",
+      "url": "https://apply-jobs.apploi.com/job/baa4d683eb07?utm_campaign=integration&utm_medium=job-board-feed&utm_source=indeed-apply-feed",
+      "posted_date": "2026-12-03",
       "source": "indeed"
     },
     {
@@ -2876,19 +2785,6 @@
       "source": "indeed"
     },
     {
-      "id": "jsp-schneider-electric-in-35025bc55f9276e3",
-      "company": "Schneider Electric",
-      "company_id": "schneider-electric",
-      "title": "Systems Specialist I, BMS",
-      "location": "Horsham, PA",
-      "state": "PA",
-      "sector": "Technology & Energy",
-      "seniority": "Mid-level",
-      "url": "https://careers.se.com/jobs/139438/job?utm_source=indeed_integration&iis=Job%20Board&iisn=Indeed&indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f",
-      "posted_date": "2026-11-06",
-      "source": "indeed"
-    },
-    {
       "id": "ic-sodexo-PA",
       "company": "Sodexo",
       "company_id": "sodexo",
@@ -2976,19 +2872,6 @@
       "sector": "Industrial Distribution",
       "seniority": "Mid-level",
       "url": "https://career.sonepar.com/job/Latrobe-Material-Handler-PA-15650/1462316733/",
-      "posted_date": "",
-      "source": "j2w"
-    },
-    {
-      "id": "j2w-career-1410555433",
-      "company": "Sonepar",
-      "company_id": "sonepar",
-      "title": "Strategic Accounts Associate",
-      "location": "Northhampton, PA",
-      "state": "PA",
-      "sector": "Industrial Distribution",
-      "seniority": "Mid-level",
-      "url": "https://career.sonepar.com/job/Northhampton-Strategic-Accounts-Associate-PA-18067/1410555433/",
       "posted_date": "",
       "source": "j2w"
     },
@@ -3399,12 +3282,12 @@
       "id": "jsp-veolia-in-468c0e047fedbc11",
       "company": "Veolia",
       "company_id": "veolia",
-      "title": "System Technician I",
+      "title": "System Technician I (Water/Wastewater)",
       "location": "Middletown, PA",
       "state": "PA",
       "sector": "Energy & Environment",
       "seniority": "Mid-level",
-      "url": "https://jobs.smartrecruiters.com/VeoliaEnvironnementSA/744000162169728-system-technician-i",
+      "url": "https://jobs.smartrecruiters.com/VeoliaEnvironnementSA/744000165139978-system-technician-i-water-wastewater-",
       "posted_date": "2026-11-17",
       "source": "indeed"
     },
@@ -3430,7 +3313,7 @@
       "state": "PA",
       "sector": "Energy & Environment",
       "seniority": "Manager",
-      "url": "https://jobs.smartrecruiters.com/VeoliaEnvironnementSA/744000163750688-water-wastewater-production-manager",
+      "url": "https://jobs.smartrecruiters.com/VeoliaEnvironnementSA/744000165070768-water-wastewater-production-manager",
       "posted_date": "2026-10-21",
       "source": "indeed"
     },
@@ -3500,19 +3383,6 @@
       "source": "manual_link"
     },
     {
-      "id": "jsp-capgemini-in-596812fbd74130a6",
-      "company": "Capgemini",
-      "company_id": "capgemini",
-      "title": ".NET & SQL Developer",
-      "location": "Richmond, VA",
-      "state": "VA",
-      "sector": "Technology & IT",
-      "seniority": "Mid-level",
-      "url": "https://capgemini.talentnet.community/jobs/70b06542-6c0d-41ef-a424-871175bde169",
-      "posted_date": "2026-10-10",
-      "source": "indeed"
-    },
-    {
       "id": "jsp-capgemini-in-dace482818bbc8a3",
       "company": "Capgemini",
       "company_id": "capgemini",
@@ -3562,19 +3432,6 @@
       "seniority": "Senior",
       "url": "https://capgemini.talentnet.community/jobs/1c9dbf0b-3083-4060-a20a-b889f2f2c6e5",
       "posted_date": "2026-11-26",
-      "source": "indeed"
-    },
-    {
-      "id": "jsp-capgemini-in-903cd6329dff1f02",
-      "company": "Capgemini",
-      "company_id": "capgemini",
-      "title": "Senior RAN Systems Engineer (5G NTN)",
-      "location": "Tysons, VA",
-      "state": "VA",
-      "sector": "Technology & IT",
-      "seniority": "Senior",
-      "url": "https://capgemini.talentnet.community/jobs/93a38b04-7934-44cb-82fc-11d8fcaea32b",
-      "posted_date": "2026-11-25",
       "source": "indeed"
     },
     {
@@ -3667,19 +3524,6 @@
       "url": "https://careers-edf-re.icims.com/jobs/search?ss=1",
       "posted_date": "",
       "source": "manual_link"
-    },
-    {
-      "id": "engie-73005-VA",
-      "company": "Engie",
-      "company_id": "engie",
-      "title": "Project Coord Analyst II_ENPC1H",
-      "location": "Remote (VA)",
-      "state": "VA",
-      "sector": "Energy & Environment",
-      "seniority": "Mid-level",
-      "url": "https://jobs.engie.com/search/?q=Project%20Coord%20Analyst%20II_ENPC1H",
-      "posted_date": "",
-      "source": "engie"
     },
     {
       "id": "jsp-eurovia-VA",
@@ -3799,19 +3643,6 @@
       "source": "indeed"
     },
     {
-      "id": "jsp-fareva-in-1cd004e0d10f279e",
-      "company": "Fareva",
-      "company_id": "fareva",
-      "title": "Production Supervisor",
-      "location": "Henrico, VA",
-      "state": "VA",
-      "sector": "Pharmaceuticals & Healthcare",
-      "seniority": "Mid-level",
-      "url": "https://www.paycomonline.net/v4/ats/web.php/portal/7D3EA2EE793B65EA9FF580B57D7A1F2C/jobs/88091?source=Indeed",
-      "posted_date": "2026-11-03",
-      "source": "indeed"
-    },
-    {
       "id": "jsp-fareva-in-1db627bb19792c3a",
       "company": "Fareva",
       "company_id": "fareva",
@@ -3841,7 +3672,7 @@
       "id": "jsp-fareva-in-a4fffd053d110845",
       "company": "Fareva",
       "company_id": "fareva",
-      "title": "QC Associate I-Raw Materials Lab",
+      "title": "QC Associate I-Aerosols",
       "location": "Henrico, VA",
       "state": "VA",
       "sector": "Pharmaceuticals & Healthcare",
@@ -3861,6 +3692,19 @@
       "seniority": "Mid-level",
       "url": "https://www.paycomonline.net/v4/ats/web.php/portal/7D3EA2EE793B65EA9FF580B57D7A1F2C/jobs/74870?source=Indeed",
       "posted_date": "2026-08-11",
+      "source": "indeed"
+    },
+    {
+      "id": "jsp-fareva-in-29a48aebf2c01652",
+      "company": "Fareva",
+      "company_id": "fareva",
+      "title": "Senior Supply Chain Planning Manager",
+      "location": "Henrico, VA",
+      "state": "VA",
+      "sector": "Pharmaceuticals & Healthcare",
+      "seniority": "Manager",
+      "url": "https://www.paycomonline.net/v4/ats/web.php/portal/7D3EA2EE793B65EA9FF580B57D7A1F2C/jobs/92081?source=Indeed",
+      "posted_date": "2026-12-04",
       "source": "indeed"
     },
     {
@@ -3926,6 +3770,19 @@
       "seniority": "Manager",
       "url": "https://www.paycomonline.net/v4/ats/web.php/portal/7D3EA2EE793B65EA9FF580B57D7A1F2C/jobs/90539?source=Indeed",
       "posted_date": "2026-11-19",
+      "source": "indeed"
+    },
+    {
+      "id": "jsp-fareva-in-099236f268aa1ecc",
+      "company": "Fareva",
+      "company_id": "fareva",
+      "title": "Warehouse Operator II",
+      "location": "Henrico, VA",
+      "state": "VA",
+      "sector": "Pharmaceuticals & Healthcare",
+      "seniority": "Mid-level",
+      "url": "https://www.paycomonline.net/v4/ats/web.php/portal/7D3EA2EE793B65EA9FF580B57D7A1F2C/jobs/91860?source=Indeed",
+      "posted_date": "2026-12-03",
       "source": "indeed"
     },
     {
@@ -4016,6 +3873,19 @@
       "sector": "Energy & Environment",
       "seniority": "Mid-level",
       "url": "https://careers-framatome.icims.com/jobs/3478/engineer-iii---thermal-hydraulic-analysis/job",
+      "posted_date": "",
+      "source": "icims"
+    },
+    {
+      "id": "ic-careers-framatome-jobs-3424-engineering-supervisor-2c-thermal-mechanics-job",
+      "company": "Framatome",
+      "company_id": "framatome",
+      "title": "Engineering Supervisor, Thermal-Mechanics",
+      "location": "Lynchburg, VA",
+      "state": "VA",
+      "sector": "Energy & Environment",
+      "seniority": "Mid-level",
+      "url": "https://careers-framatome.icims.com/jobs/3424/engineering-supervisor%2c-thermal-mechanics/job",
       "posted_date": "",
       "source": "icims"
     },
@@ -4228,6 +4098,19 @@
       "source": "icims"
     },
     {
+      "id": "ic-careers-framatome-jobs-3422-principal-software-engineer-job",
+      "company": "Framatome",
+      "company_id": "framatome",
+      "title": "Principal Software Engineer",
+      "location": "Lynchburg, VA",
+      "state": "VA",
+      "sector": "Energy & Environment",
+      "seniority": "Lead/Principal",
+      "url": "https://careers-framatome.icims.com/jobs/3422/principal-software-engineer/job",
+      "posted_date": "",
+      "source": "icims"
+    },
+    {
       "id": "ic-careers-framatome-jobs-3511-product-manager-job",
       "company": "Framatome",
       "company_id": "framatome",
@@ -4250,19 +4133,6 @@
       "sector": "Energy & Environment",
       "seniority": "Manager",
       "url": "https://careers-framatome.icims.com/jobs/3560/product-manager-%28ib-sales%29/job",
-      "posted_date": "",
-      "source": "icims"
-    },
-    {
-      "id": "ic-careers-framatome-jobs-3659-proposal-manager--28part-time-29-job",
-      "company": "Framatome",
-      "company_id": "framatome",
-      "title": "Proposal Manager (Part-Time)",
-      "location": "Lynchburg, VA",
-      "state": "VA",
-      "sector": "Energy & Environment",
-      "seniority": "Manager",
-      "url": "https://careers-framatome.icims.com/jobs/3659/proposal-manager-%28part-time%29/job",
       "posted_date": "",
       "source": "icims"
     },
@@ -4371,45 +4241,6 @@
       "source": "icims"
     },
     {
-      "id": "ic-uscareers-idemia-jobs-8701-business-operations-and-leadership-internship-job",
-      "company": "IDEMIA",
-      "company_id": "idemia",
-      "title": "Business Operations and Leadership Internship",
-      "location": "Us-Reston | Us-Mn-Eden Prairie",
-      "state": "VA",
-      "sector": "Technology & Security",
-      "seniority": "Internship",
-      "url": "https://uscareers-idemia.icims.com/jobs/8701/business-operations-and-leadership-internship/job",
-      "posted_date": "",
-      "source": "icims"
-    },
-    {
-      "id": "ic-uscareers-idemia-jobs-8696-business-operations-and-leadership-internship--28business-development-29-job",
-      "company": "IDEMIA",
-      "company_id": "idemia",
-      "title": "Business Operations and Leadership Internship (Business Development)",
-      "location": "Us-Reston",
-      "state": "VA",
-      "sector": "Technology & Security",
-      "seniority": "Internship",
-      "url": "https://uscareers-idemia.icims.com/jobs/8696/business-operations-and-leadership-internship-%28business-development%29/job",
-      "posted_date": "",
-      "source": "icims"
-    },
-    {
-      "id": "ic-uscareers-idemia-jobs-8686-communications-internship---summer-2027-job",
-      "company": "IDEMIA",
-      "company_id": "idemia",
-      "title": "Communications Internship - Summer 2027",
-      "location": "Us-Reston",
-      "state": "VA",
-      "sector": "Technology & Security",
-      "seniority": "Internship",
-      "url": "https://uscareers-idemia.icims.com/jobs/8686/communications-internship---summer-2027/job",
-      "posted_date": "",
-      "source": "icims"
-    },
-    {
       "id": "ic-uscareers-idemia-jobs-8706-financial-data-analyst-internship-job",
       "company": "IDEMIA",
       "company_id": "idemia",
@@ -4423,19 +4254,6 @@
       "source": "icims"
     },
     {
-      "id": "ic-uscareers-idemia-jobs-8694-human-resources-operations-internship---summer-2027-job",
-      "company": "IDEMIA",
-      "company_id": "idemia",
-      "title": "Human Resources Operations Internship - Summer 2027",
-      "location": "Reston, VA",
-      "state": "VA",
-      "sector": "Technology & Security",
-      "seniority": "Internship",
-      "url": "https://uscareers-idemia.icims.com/jobs/8694/human-resources-operations-internship---summer-2027/job",
-      "posted_date": "",
-      "source": "icims"
-    },
-    {
       "id": "ic-uscareers-idemia-jobs-8781-sales-operations-analyst--28business-development-analyst-ii-29-job",
       "company": "IDEMIA",
       "company_id": "idemia",
@@ -4445,6 +4263,19 @@
       "sector": "Technology & Security",
       "seniority": "Mid-level",
       "url": "https://uscareers-idemia.icims.com/jobs/8781/sales-operations-analyst-%28business-development-analyst-ii%29/job",
+      "posted_date": "",
+      "source": "icims"
+    },
+    {
+      "id": "ic-uscareers-idemia-jobs-8877-user-interface-design-engineer-ii-job",
+      "company": "IDEMIA",
+      "company_id": "idemia",
+      "title": "User Interface Design Engineer II",
+      "location": "Us-Reston",
+      "state": "VA",
+      "sector": "Technology & Security",
+      "seniority": "Mid-level",
+      "url": "https://uscareers-idemia.icims.com/jobs/8877/user-interface-design-engineer-ii/job",
       "posted_date": "",
       "source": "icims"
     },
@@ -4553,6 +4384,19 @@
       "source": "j2w"
     },
     {
+      "id": "jsp-ovhcloud-in-ea5f88551c06dafa",
+      "company": "OVHcloud",
+      "company_id": "ovhcloud",
+      "title": "Data Center Upgrade Technician",
+      "location": "Warrenton, VA",
+      "state": "VA",
+      "sector": "Technology & IT",
+      "seniority": "Mid-level",
+      "url": "https://ovhus.applytojob.com/apply/pX5v9d8vof/Data-Center-Upgrade-Technician?source=INDE&~",
+      "posted_date": "2026-12-03",
+      "source": "indeed"
+    },
+    {
       "id": "jsp-ovhcloud-in-ea7c754dc6fc575f",
       "company": "OVHcloud",
       "company_id": "ovhcloud",
@@ -4577,6 +4421,32 @@
       "url": "https://jobs.digital.orange-business.com/jobs",
       "posted_date": "",
       "source": "manual_link"
+    },
+    {
+      "id": "profils-safran-193835",
+      "company": "Safran",
+      "company_id": "safran",
+      "title": "Senior Vice President, Business Development",
+      "location": "Alexandria, VA",
+      "state": "VA",
+      "sector": "Aerospace & Defense",
+      "seniority": "Executive",
+      "url": "https://safran.profils.org/job/job-senior-vice-president-business-development-_193835.aspx",
+      "posted_date": "",
+      "source": "profilsorg"
+    },
+    {
+      "id": "jsp-schneider-electric-in-0cea2fdf356236fd",
+      "company": "Schneider Electric",
+      "company_id": "schneider-electric",
+      "title": "Associate Field Service Representative - Power Distribution/Electrical",
+      "location": "Richmond, VA",
+      "state": "VA",
+      "sector": "Technology & Energy",
+      "seniority": "Mid-level",
+      "url": "https://careers.se.com/jobs/147914/job?utm_source=indeed_integration&iis=Job%20Board&iisn=Indeed&indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f",
+      "posted_date": "2026-12-04",
+      "source": "indeed"
     },
     {
       "id": "jsp-schneider-electric-in-eecb240b9c5b3b9b",
@@ -4930,7 +4800,7 @@
       "source": "indeed"
     },
     {
-      "id": "jsp-transdev-in-19deec748f81fa67",
+      "id": "jsp-transdev-in-687f4bc7bf8e243d",
       "company": "Transdev",
       "company_id": "transdev",
       "title": "Diesel Mechanic Maintenance Trainer",
@@ -4938,8 +4808,8 @@
       "state": "VA",
       "sector": "Transportation & Logistics",
       "seniority": "Mid-level",
-      "url": "https://transdevna.jobs/087E892E662B40299C2471E2DE5B6AE0/job?vs=1554&utm_source=Indeed-DE&utm_medium=Job+Aggregator&utm_campaign=Indeed",
-      "posted_date": "2026-09-18",
+      "url": "https://transdevna.jobs/CAA11D44177F445FB0D08FC79F4F9FA8/job?vs=1554&utm_source=Indeed-DE&utm_medium=Job+Aggregator&utm_campaign=Indeed",
+      "posted_date": "2026-10-31",
       "source": "indeed"
     },
     {
@@ -5747,19 +5617,6 @@
       "url": "https://careers-edf-re.icims.com/jobs/search?ss=1",
       "posted_date": "",
       "source": "manual_link"
-    },
-    {
-      "id": "engie-73005-WV",
-      "company": "Engie",
-      "company_id": "engie",
-      "title": "Project Coord Analyst II_ENPC1H",
-      "location": "Remote (WV)",
-      "state": "WV",
-      "sector": "Energy & Environment",
-      "seniority": "Mid-level",
-      "url": "https://jobs.engie.com/search/?q=Project%20Coord%20Analyst%20II_ENPC1H",
-      "posted_date": "",
-      "source": "engie"
     },
     {
       "id": "ic-sodexo-WV",
