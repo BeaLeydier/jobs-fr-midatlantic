@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-06T15:37:21.815758+00:00",
-  "total": 438,
+  "last_updated": "2026-12-07T19:06:28.783512+00:00",
+  "total": 444,
   "jobs": [
     {
       "id": "sr-744000159225009",
@@ -276,6 +276,45 @@
       "source": "engie"
     },
     {
+      "id": "engie-74153-DC",
+      "company": "Engie",
+      "company_id": "engie",
+      "title": "Contracts Analyst Senior",
+      "location": "Washington, DC",
+      "state": "DC",
+      "sector": "Energy & Environment",
+      "seniority": "Senior",
+      "url": "https://jobs.engie.com/search/?q=Contracts%20Analyst%20Senior",
+      "posted_date": "",
+      "source": "engie"
+    },
+    {
+      "id": "engie-73185-DC",
+      "company": "Engie",
+      "company_id": "engie",
+      "title": "Electrical Distribution Sup",
+      "location": "Washington, DC",
+      "state": "DC",
+      "sector": "Energy & Environment",
+      "seniority": "Mid-level",
+      "url": "https://jobs.engie.com/search/?q=Electrical%20Distribution%20Sup",
+      "posted_date": "",
+      "source": "engie"
+    },
+    {
+      "id": "engie-72921-DC",
+      "company": "Engie",
+      "company_id": "engie",
+      "title": "GU Electrician, High Voltage",
+      "location": "Washington, DC",
+      "state": "DC",
+      "sector": "Energy & Environment",
+      "seniority": "Mid-level",
+      "url": "https://jobs.engie.com/search/?q=GU%20Electrician%2C%20High%20Voltage",
+      "posted_date": "",
+      "source": "engie"
+    },
+    {
       "id": "engie-69136-DC",
       "company": "Engie",
       "company_id": "engie",
@@ -285,6 +324,45 @@
       "sector": "Energy & Environment",
       "seniority": "Mid-level",
       "url": "https://jobs.engie.com/search/?q=Instrument.%20and%20Controls%2C%20Mgr",
+      "posted_date": "",
+      "source": "engie"
+    },
+    {
+      "id": "engie-73916-DC",
+      "company": "Engie",
+      "company_id": "engie",
+      "title": "Intern - Georgetown University",
+      "location": "Washington, DC",
+      "state": "DC",
+      "sector": "Energy & Environment",
+      "seniority": "Internship",
+      "url": "https://jobs.engie.com/search/?q=Intern%20-%20Georgetown%20University",
+      "posted_date": "",
+      "source": "engie"
+    },
+    {
+      "id": "engie-73919-DC",
+      "company": "Engie",
+      "company_id": "engie",
+      "title": "Intern_PTIN5C",
+      "location": "Washington, DC",
+      "state": "DC",
+      "sector": "Energy & Environment",
+      "seniority": "Mid-level",
+      "url": "https://jobs.engie.com/search/?q=Intern_PTIN5C",
+      "posted_date": "",
+      "source": "engie"
+    },
+    {
+      "id": "engie-72160-DC",
+      "company": "Engie",
+      "company_id": "engie",
+      "title": "Mechanical Distribution Sup",
+      "location": "Washington, DC",
+      "state": "DC",
+      "sector": "Energy & Environment",
+      "seniority": "Mid-level",
+      "url": "https://jobs.engie.com/search/?q=Mechanical%20Distribution%20Sup",
       "posted_date": "",
       "source": "engie"
     },
@@ -302,19 +380,6 @@
       "source": "engie"
     },
     {
-      "id": "engie-72590-DC",
-      "company": "Engie",
-      "company_id": "engie",
-      "title": "Project Coord Analyst",
-      "location": "Washington, DC",
-      "state": "DC",
-      "sector": "Energy & Environment",
-      "seniority": "Mid-level",
-      "url": "https://jobs.engie.com/search/?q=Project%20Coord%20Analyst",
-      "posted_date": "",
-      "source": "engie"
-    },
-    {
       "id": "engie-74233-DC",
       "company": "Engie",
       "company_id": "engie",
@@ -324,19 +389,6 @@
       "sector": "Energy & Environment",
       "seniority": "Mid-level",
       "url": "https://jobs.engie.com/search/?q=Project%20Development%20Advisor",
-      "posted_date": "",
-      "source": "engie"
-    },
-    {
-      "id": "engie-74542-DC",
-      "company": "Engie",
-      "company_id": "engie",
-      "title": "Project Management II_EGPM1H",
-      "location": "Washington, DC",
-      "state": "DC",
-      "sector": "Energy & Environment",
-      "seniority": "Manager",
-      "url": "https://jobs.engie.com/search/?q=Project%20Management%20II_EGPM1H",
       "posted_date": "",
       "source": "engie"
     },
@@ -417,6 +469,19 @@
       "url": "https://vinci-groupe.profils.org/job/list-of-all-jobs.aspx?changefacet=1&facet_JobCountry=76",
       "posted_date": "",
       "source": "manual_link"
+    },
+    {
+      "id": "jsp-alstom-in-1afeea79cec61823",
+      "company": "Alstom",
+      "company_id": "alstom",
+      "title": "Executive Assistant",
+      "location": "New Castle, DE",
+      "state": "DE",
+      "sector": "Transportation & Rail",
+      "seniority": "Mid-level",
+      "url": "https://jobsearch.alstom.com/job/New-Castle-Executive-Assistant-DE/1450483133/",
+      "posted_date": "2026-10-23",
+      "source": "indeed"
     },
     {
       "id": "jsp-alstom-in-26e7cf123de931f8",
@@ -887,6 +952,19 @@
       "source": "j2w"
     },
     {
+      "id": "j2w-career-1458990333",
+      "company": "Sonepar",
+      "company_id": "sonepar",
+      "title": "Inbound Admin",
+      "location": "Upper Marlboro, MD",
+      "state": "MD",
+      "sector": "Industrial Distribution",
+      "seniority": "Mid-level",
+      "url": "https://career.sonepar.com/job/Upper-Marlboro-Inbound-Admin-MD-20774/1458990333/",
+      "posted_date": "",
+      "source": "j2w"
+    },
+    {
       "id": "j2w-career-1460245833",
       "company": "Sonepar",
       "company_id": "sonepar",
@@ -1004,7 +1082,7 @@
       "source": "j2w"
     },
     {
-      "id": "j2w-career-1450509233",
+      "id": "j2w-career-1450509833",
       "company": "Sonepar",
       "company_id": "sonepar",
       "title": "Sales, Operations & Supply Chain Rotational Program",
@@ -1012,7 +1090,7 @@
       "state": "MD",
       "sector": "Industrial Distribution",
       "seniority": "Mid-level",
-      "url": "https://career.sonepar.com/job/Upper-Marlboro-Sales%2C-Operations-&-Supply-Chain-Rotational-Program-MD-20774/1450509233/",
+      "url": "https://career.sonepar.com/job/Upper-Marlboro-Sales%2C-Operations-&-Supply-Chain-Rotational-Program-MD-20774/1450509833/",
       "posted_date": "",
       "source": "j2w"
     },
@@ -1039,6 +1117,19 @@
       "sector": "Industrial Distribution",
       "seniority": "Manager",
       "url": "https://career.sonepar.com/job/Upper-Marlboro-Switch-Gear-Project-Manager-MD-20774/1462721033/",
+      "posted_date": "",
+      "source": "j2w"
+    },
+    {
+      "id": "j2w-career-1463667533",
+      "company": "Sonepar",
+      "company_id": "sonepar",
+      "title": "Warehouse Picker",
+      "location": "Upper Marlboro, MD",
+      "state": "MD",
+      "sector": "Industrial Distribution",
+      "seniority": "Mid-level",
+      "url": "https://career.sonepar.com/job/Upper-Marlboro-Warehouse-Picker-MD-20774/1463667533/",
       "posted_date": "",
       "source": "j2w"
     },
@@ -1771,7 +1862,7 @@
       "source": "smartrecruiters"
     },
     {
-      "id": "sr-744000165341340",
+      "id": "sr-744000165807614",
       "company": "Accor",
       "company_id": "accor",
       "title": "Part Time Massage Therapist ",
@@ -1779,8 +1870,8 @@
       "state": "PA",
       "sector": "Hospitality & Services",
       "seniority": "Mid-level",
-      "url": "https://jobs.smartrecruiters.com/AccorHotel/744000165341340",
-      "posted_date": "2026-12-04",
+      "url": "https://jobs.smartrecruiters.com/AccorHotel/744000165807614",
+      "posted_date": "2026-12-07",
       "source": "smartrecruiters"
     },
     {
@@ -2054,19 +2145,6 @@
       "seniority": "Mid-level",
       "url": "https://capgemini.talentnet.community/jobs/63e28011-e852-443f-a9a9-4c00c2031b27",
       "posted_date": "2026-05-14",
-      "source": "indeed"
-    },
-    {
-      "id": "jsp-capgemini-in-5634d67662edf1a8",
-      "company": "Capgemini",
-      "company_id": "capgemini",
-      "title": "Salesforce Marketing Cloud Tech Lead",
-      "location": "Malvern, PA",
-      "state": "PA",
-      "sector": "Technology & IT",
-      "seniority": "Senior",
-      "url": "https://capgemini.talentnet.community/jobs/509bbfe4-81f7-4334-9c4f-fbfda9e37900",
-      "posted_date": "2026-12-01",
       "source": "indeed"
     },
     {
@@ -2434,6 +2512,19 @@
       "source": "indeed"
     },
     {
+      "id": "jsp-snf-in-9718061f6a14fc55",
+      "company": "SNF",
+      "company_id": "snf",
+      "title": "Project Engineer",
+      "location": "Lock Haven, PA",
+      "state": "PA",
+      "sector": "Industrials & Chemicals",
+      "seniority": "Mid-level",
+      "url": "https://uscareers.snf.com/careers-home/jobs/2307?lang=en-us",
+      "posted_date": "2026-10-14",
+      "source": "indeed"
+    },
+    {
       "id": "jsp-snf-in-b17a1a0091cf993a",
       "company": "SNF",
       "company_id": "snf",
@@ -2772,19 +2863,6 @@
       "source": "j2w"
     },
     {
-      "id": "j2w-career-1452573533",
-      "company": "Sonepar",
-      "company_id": "sonepar",
-      "title": "Counter Sales Representative - Bethlehem, PA",
-      "location": "Bethlehem, PA",
-      "state": "PA",
-      "sector": "Industrial Distribution",
-      "seniority": "Mid-level",
-      "url": "https://career.sonepar.com/job/Bethlehem-Counter-Sales-Representative-Bethlehem%2C-PA-PA-18017/1452573533/",
-      "posted_date": "",
-      "source": "j2w"
-    },
-    {
       "id": "j2w-career-1449562233",
       "company": "Sonepar",
       "company_id": "sonepar",
@@ -3110,6 +3188,19 @@
       "source": "indeed"
     },
     {
+      "id": "jsp-transdev-in-4d17691da76c0720",
+      "company": "Transdev",
+      "company_id": "transdev",
+      "title": "Transit Bus Driver - CDL Required",
+      "location": "Canonsburg, PA",
+      "state": "PA",
+      "sector": "Transportation & Logistics",
+      "seniority": "Mid-level",
+      "url": "https://transdevna.jobs/F95FC19191024EFBAABFFB110BB0372F/job?vs=1554&utm_source=Indeed-DE&utm_medium=Job+Aggregator&utm_campaign=Indeed",
+      "posted_date": "2026-11-23",
+      "source": "indeed"
+    },
+    {
       "id": "jsp-transdev-in-f4ca21da70b376a3",
       "company": "Transdev",
       "company_id": "transdev",
@@ -3357,7 +3448,7 @@
       "source": "manual_link"
     },
     {
-      "id": "jsp-capgemini-in-dace482818bbc8a3",
+      "id": "jsp-capgemini-in-b03cd9406ab12410",
       "company": "Capgemini",
       "company_id": "capgemini",
       "title": "Client Director - Banking, Cloud Infrastructure & Technology Services",
@@ -3365,8 +3456,8 @@
       "state": "VA",
       "sector": "Technology & IT",
       "seniority": "Director/VP",
-      "url": "https://www.capgemini.com/jobs/500696-en_US_SAPBTP/",
-      "posted_date": "2026-08-28",
+      "url": "https://www.capgemini.com/jobs/610605-en_US_SAPBTP/",
+      "posted_date": "2026-12-07",
       "source": "indeed"
     },
     {
@@ -3903,19 +3994,6 @@
       "source": "icims"
     },
     {
-      "id": "ic-careers-framatome-jobs-3519-government-affairs-manager--28position-located-in-washington-2c-dc-29-job",
-      "company": "Framatome",
-      "company_id": "framatome",
-      "title": "Government Affairs Manager (Position located in Washington, DC)",
-      "location": "Lynchburg, VA",
-      "state": "VA",
-      "sector": "Energy & Environment",
-      "seniority": "Manager",
-      "url": "https://careers-framatome.icims.com/jobs/3519/government-affairs-manager-%28position-located-in-washington%2c-dc%29/job",
-      "posted_date": "",
-      "source": "icims"
-    },
-    {
       "id": "ic-careers-framatome-jobs-3630-ibo-engineer-job",
       "company": "Framatome",
       "company_id": "framatome",
@@ -4150,15 +4228,15 @@
       "source": "icims"
     },
     {
-      "id": "ic-careers-framatome-jobs-3475-report-and-analytics-manager-job",
+      "id": "ic-careers-framatome-jobs-3475-report--26-analytics-manager-job",
       "company": "Framatome",
       "company_id": "framatome",
-      "title": "Report and Analytics Manager",
+      "title": "Report & Analytics Manager",
       "location": "Christiansburg, VA",
       "state": "VA",
       "sector": "Energy & Environment",
       "seniority": "Manager",
-      "url": "https://careers-framatome.icims.com/jobs/3475/report-and-analytics-manager/job",
+      "url": "https://careers-framatome.icims.com/jobs/3475/report-%26-analytics-manager/job",
       "posted_date": "",
       "source": "icims"
     },
@@ -4185,6 +4263,19 @@
       "sector": "Energy & Environment",
       "seniority": "Mid-level",
       "url": "https://careers-framatome.icims.com/jobs/3522/robotics-electrical-design-supervisor/job",
+      "posted_date": "",
+      "source": "icims"
+    },
+    {
+      "id": "ic-careers-framatome-jobs-3421-robotics-software-engineer-job",
+      "company": "Framatome",
+      "company_id": "framatome",
+      "title": "Robotics Software Engineer",
+      "location": "Lynchburg, VA",
+      "state": "VA",
+      "sector": "Energy & Environment",
+      "seniority": "Mid-level",
+      "url": "https://careers-framatome.icims.com/jobs/3421/robotics-software-engineer/job",
       "posted_date": "",
       "source": "icims"
     },
@@ -4241,15 +4332,15 @@
       "source": "icims"
     },
     {
-      "id": "ic-uscareers-idemia-jobs-8696-business-operations-and-leadership-internship--28business-development-29-job",
+      "id": "ic-uscareers-idemia-jobs-8686-communications-internship---summer-2027-job",
       "company": "IDEMIA",
       "company_id": "idemia",
-      "title": "Business Operations and Leadership Internship (Business Development)",
+      "title": "Communications Internship - Summer 2027",
       "location": "Us-Reston",
       "state": "VA",
       "sector": "Technology & Security",
       "seniority": "Internship",
-      "url": "https://uscareers-idemia.icims.com/jobs/8696/business-operations-and-leadership-internship-%28business-development%29/job",
+      "url": "https://uscareers-idemia.icims.com/jobs/8686/communications-internship---summer-2027/job",
       "posted_date": "",
       "source": "icims"
     },
@@ -4657,6 +4748,19 @@
       "source": "j2w"
     },
     {
+      "id": "j2w-career-1463534433",
+      "company": "Sonepar",
+      "company_id": "sonepar",
+      "title": "Counter Sales Representative II",
+      "location": "Alexandria, VA",
+      "state": "VA",
+      "sector": "Industrial Distribution",
+      "seniority": "Mid-level",
+      "url": "https://career.sonepar.com/job/Alexandria-Counter-Sales-Representative-II-VA-22312/1463534433/",
+      "posted_date": "",
+      "source": "j2w"
+    },
+    {
       "id": "j2w-career-1458009233",
       "company": "Sonepar",
       "company_id": "sonepar",
@@ -4679,19 +4783,6 @@
       "sector": "Industrial Distribution",
       "seniority": "Mid-level",
       "url": "https://career.sonepar.com/job/Richmond-Counter-Sales-Representative-II-VA-23236/1462661533/",
-      "posted_date": "",
-      "source": "j2w"
-    },
-    {
-      "id": "j2w-career-1463534433",
-      "company": "Sonepar",
-      "company_id": "sonepar",
-      "title": "Counter Sales Representative II",
-      "location": "Alexandria, VA",
-      "state": "VA",
-      "sector": "Industrial Distribution",
-      "seniority": "Mid-level",
-      "url": "https://career.sonepar.com/job/Alexandria-Counter-Sales-Representative-II-VA-22312/1463534433/",
       "posted_date": "",
       "source": "j2w"
     },
@@ -4888,19 +4979,6 @@
       "seniority": "Director/VP",
       "url": "https://transdevna.jobs/E4F1EA1C76084990B124841EEAA9A1DA/job?vs=1554&utm_source=Indeed-DE&utm_medium=Job+Aggregator&utm_campaign=Indeed",
       "posted_date": "2026-12-01",
-      "source": "indeed"
-    },
-    {
-      "id": "jsp-transdev-in-9e9fdc541d49a480",
-      "company": "Transdev",
-      "company_id": "transdev",
-      "title": "Director of Maintenance",
-      "location": "Fairfax, VA",
-      "state": "VA",
-      "sector": "Transportation & Logistics",
-      "seniority": "Director/VP",
-      "url": "https://transdevna.jobs/A18A711D4F5F4AF9969C9DD43ED56135/job?vs=1554&utm_source=Indeed-DE&utm_medium=Job+Aggregator&utm_campaign=Indeed",
-      "posted_date": "2026-10-05",
       "source": "indeed"
     },
     {
