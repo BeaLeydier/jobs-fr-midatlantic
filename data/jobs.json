@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-08T18:07:35.093037+00:00",
-  "total": 451,
+  "last_updated": "2026-12-09T20:37:28.500222+00:00",
+  "total": 440,
   "jobs": [
     {
       "id": "sr-744000159225009",
@@ -276,19 +276,6 @@
       "source": "engie"
     },
     {
-      "id": "engie-74153-DC",
-      "company": "Engie",
-      "company_id": "engie",
-      "title": "Contracts Analyst Senior",
-      "location": "Washington, DC",
-      "state": "DC",
-      "sector": "Energy & Environment",
-      "seniority": "Senior",
-      "url": "https://jobs.engie.com/search/?q=Contracts%20Analyst%20Senior",
-      "posted_date": "",
-      "source": "engie"
-    },
-    {
       "id": "engie-73185-DC",
       "company": "Engie",
       "company_id": "engie",
@@ -341,7 +328,7 @@
       "source": "engie"
     },
     {
-      "id": "engie-74883-DC",
+      "id": "engie-72590-DC",
       "company": "Engie",
       "company_id": "engie",
       "title": "Project Coord Analyst",
@@ -354,59 +341,7 @@
       "source": "engie"
     },
     {
-      "id": "engie-73005-DC",
-      "company": "Engie",
-      "company_id": "engie",
-      "title": "Project Coord Analyst II_ENPC1H",
-      "location": "Remote (DC)",
-      "state": "DC",
-      "sector": "Energy & Environment",
-      "seniority": "Mid-level",
-      "url": "https://jobs.engie.com/search/?q=Project%20Coord%20Analyst%20II_ENPC1H",
-      "posted_date": "",
-      "source": "engie"
-    },
-    {
-      "id": "engie-74233-DC",
-      "company": "Engie",
-      "company_id": "engie",
-      "title": "Project Development Advisor",
-      "location": "Remote (DC)",
-      "state": "DC",
-      "sector": "Energy & Environment",
-      "seniority": "Mid-level",
-      "url": "https://jobs.engie.com/search/?q=Project%20Development%20Advisor",
-      "posted_date": "",
-      "source": "engie"
-    },
-    {
-      "id": "engie-74542-DC",
-      "company": "Engie",
-      "company_id": "engie",
-      "title": "Project Management II_EGPM1H",
-      "location": "Washington, DC",
-      "state": "DC",
-      "sector": "Energy & Environment",
-      "seniority": "Manager",
-      "url": "https://jobs.engie.com/search/?q=Project%20Management%20II_EGPM1H",
-      "posted_date": "",
-      "source": "engie"
-    },
-    {
-      "id": "engie-75379-DC",
-      "company": "Engie",
-      "company_id": "engie",
-      "title": "Project Management Manager_EGPM1M",
-      "location": "Washington, DC",
-      "state": "DC",
-      "sector": "Energy & Environment",
-      "seniority": "Manager",
-      "url": "https://jobs.engie.com/search/?q=Project%20Management%20Manager_EGPM1M",
-      "posted_date": "",
-      "source": "engie"
-    },
-    {
-      "id": "engie-70562-DC",
+      "id": "engie-75895-DC",
       "company": "Engie",
       "company_id": "engie",
       "title": "Project Management Senior_EGPM1I",
@@ -549,19 +484,6 @@
       "source": "manual_link"
     },
     {
-      "id": "engie-73005-DE",
-      "company": "Engie",
-      "company_id": "engie",
-      "title": "Project Coord Analyst II_ENPC1H",
-      "location": "Remote (DE)",
-      "state": "DE",
-      "sector": "Energy & Environment",
-      "seniority": "Mid-level",
-      "url": "https://jobs.engie.com/search/?q=Project%20Coord%20Analyst%20II_ENPC1H",
-      "posted_date": "",
-      "source": "engie"
-    },
-    {
       "id": "ic-sodexo-DE",
       "company": "Sodexo",
       "company_id": "sodexo",
@@ -653,32 +575,6 @@
       "source": "indeed"
     },
     {
-      "id": "engie-73005-MD",
-      "company": "Engie",
-      "company_id": "engie",
-      "title": "Project Coord Analyst II_ENPC1H",
-      "location": "Remote (MD)",
-      "state": "MD",
-      "sector": "Energy & Environment",
-      "seniority": "Mid-level",
-      "url": "https://jobs.engie.com/search/?q=Project%20Coord%20Analyst%20II_ENPC1H",
-      "posted_date": "",
-      "source": "engie"
-    },
-    {
-      "id": "engie-74233-MD",
-      "company": "Engie",
-      "company_id": "engie",
-      "title": "Project Development Advisor",
-      "location": "Remote (MD)",
-      "state": "MD",
-      "sector": "Energy & Environment",
-      "seniority": "Mid-level",
-      "url": "https://jobs.engie.com/search/?q=Project%20Development%20Advisor",
-      "posted_date": "",
-      "source": "engie"
-    },
-    {
       "id": "jsp-fives-in-6de4c33c24fbb20d",
       "company": "Fives",
       "company_id": "fives",
@@ -705,15 +601,15 @@
       "source": "indeed"
     },
     {
-      "id": "ic-uscareers-idemia-jobs-8744-field-service-technician-ii-job",
+      "id": "ic-uscareers-idemia-jobs-8744-field-service-technician-ii--maryland-based-job",
       "company": "IDEMIA",
       "company_id": "idemia",
-      "title": "Field Service Technician II",
+      "title": "Field Service Technician II- Maryland Based",
       "location": "Us-Md",
       "state": "MD",
       "sector": "Technology & Security",
       "seniority": "Mid-level",
-      "url": "https://uscareers-idemia.icims.com/jobs/8744/field-service-technician-ii/job",
+      "url": "https://uscareers-idemia.icims.com/jobs/8744/field-service-technician-ii--maryland-based/job",
       "posted_date": "",
       "source": "icims"
     },
@@ -770,19 +666,6 @@
       "source": "profilsorg"
     },
     {
-      "id": "jsp-schneider-electric-in-869268508646430f",
-      "company": "Schneider Electric",
-      "company_id": "schneider-electric",
-      "title": "Director, Finance - SE Federal",
-      "location": "Columbia, MD",
-      "state": "MD",
-      "sector": "Technology & Energy",
-      "seniority": "Director/VP",
-      "url": "https://careers.se.com/jobs/138321/job?utm_source=indeed_integration&iis=Job%20Board&iisn=Indeed&indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f",
-      "posted_date": "2026-10-20",
-      "source": "indeed"
-    },
-    {
       "id": "jsp-schneider-electric-in-106e5aab6dd0a70b",
       "company": "Schneider Electric",
       "company_id": "schneider-electric",
@@ -793,6 +676,32 @@
       "seniority": "Mid-level",
       "url": "https://careers.se.com/jobs/133110/job?utm_source=indeed_integration&iis=Job%20Board&iisn=Indeed&indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f",
       "posted_date": "2026-09-15",
+      "source": "indeed"
+    },
+    {
+      "id": "jsp-schneider-electric-in-b58e812ac2615ba9",
+      "company": "Schneider Electric",
+      "company_id": "schneider-electric",
+      "title": "Field Service Representative - Power Distribution/Electrical",
+      "location": "Baltimore, MD",
+      "state": "MD",
+      "sector": "Technology & Energy",
+      "seniority": "Mid-level",
+      "url": "https://careers.se.com/jobs/156900/job?utm_source=indeed_integration&iis=Job%20Board&iisn=Indeed&indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f",
+      "posted_date": "2026-12-09",
+      "source": "indeed"
+    },
+    {
+      "id": "jsp-schneider-electric-in-e861e4b7afd132d1",
+      "company": "Schneider Electric",
+      "company_id": "schneider-electric",
+      "title": "Field Service Representative - Secure Power/Electronic",
+      "location": "Frederick, MD",
+      "state": "MD",
+      "sector": "Technology & Energy",
+      "seniority": "Mid-level",
+      "url": "https://careers.se.com/jobs/156902/job?utm_source=indeed_integration&iis=Job%20Board&iisn=Indeed&indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f",
+      "posted_date": "2026-12-09",
       "source": "indeed"
     },
     {
@@ -1017,6 +926,19 @@
       "source": "j2w"
     },
     {
+      "id": "j2w-career-1464399033",
+      "company": "Sonepar",
+      "company_id": "sonepar",
+      "title": "Inventory Control Quality Assurance",
+      "location": "Upper Marlboro, MD",
+      "state": "MD",
+      "sector": "Industrial Distribution",
+      "seniority": "Mid-level",
+      "url": "https://career.sonepar.com/job/Upper-Marlboro-Inventory-Control-Quality-Assurance-MD-20774/1464399033/",
+      "posted_date": "",
+      "source": "j2w"
+    },
+    {
       "id": "j2w-career-1451750633",
       "company": "Sonepar",
       "company_id": "sonepar",
@@ -1212,7 +1134,7 @@
       "source": "indeed"
     },
     {
-      "id": "jsp-transdev-in-dc1adbf8caa4a8ee",
+      "id": "jsp-transdev-in-a51d23972cce71b3",
       "company": "Transdev",
       "company_id": "transdev",
       "title": "Automotive Technician",
@@ -1220,8 +1142,8 @@
       "state": "MD",
       "sector": "Transportation & Logistics",
       "seniority": "Mid-level",
-      "url": "https://transdevna.jobs/8D59D07256AF475F824D83A05ED76A31/job?vs=1554&utm_source=Indeed-DE&utm_medium=Job+Aggregator&utm_campaign=Indeed",
-      "posted_date": "2026-09-22",
+      "url": "https://transdevna.jobs/3EB409CFD0D24E1C96907380E4721DC2/job?vs=1554&utm_source=Indeed-DE&utm_medium=Job+Aggregator&utm_campaign=Indeed",
+      "posted_date": "2026-12-09",
       "source": "indeed"
     },
     {
@@ -1524,19 +1446,6 @@
       "source": "indeed"
     },
     {
-      "id": "jsp-transdev-in-b04c3981abffc132",
-      "company": "Transdev",
-      "company_id": "transdev",
-      "title": "Safety Trainer - MTA Wicomico",
-      "location": "Baltimore, MD",
-      "state": "MD",
-      "sector": "Transportation & Logistics",
-      "seniority": "Mid-level",
-      "url": "https://transdevna.jobs/AAEC80C622A648248F42E0C5C37B1DCB/job?vs=1554&utm_source=Indeed-DE&utm_medium=Job+Aggregator&utm_campaign=Indeed",
-      "posted_date": "2026-10-05",
-      "source": "indeed"
-    },
-    {
       "id": "jsp-transdev-in-3e6e4eb3ad0de286",
       "company": "Transdev",
       "company_id": "transdev",
@@ -1716,19 +1625,6 @@
       "seniority": "Mid-level",
       "url": "https://jobs.smartrecruiters.com/AccorHotel/744000166027810",
       "posted_date": "2026-12-08",
-      "source": "smartrecruiters"
-    },
-    {
-      "id": "sr-744000161134949",
-      "company": "Accor",
-      "company_id": "accor",
-      "title": "Cafeteria Cook ",
-      "location": "Pittsburgh, Pa, Us",
-      "state": "PA",
-      "sector": "Hospitality & Services",
-      "seniority": "Mid-level",
-      "url": "https://jobs.smartrecruiters.com/AccorHotel/744000161134949",
-      "posted_date": "2026-11-11",
       "source": "smartrecruiters"
     },
     {
@@ -1927,19 +1823,6 @@
       "source": "smartrecruiters"
     },
     {
-      "id": "sr-744000161175619",
-      "company": "Accor",
-      "company_id": "accor",
-      "title": "Stewarding Supervisor",
-      "location": "Pittsburgh, Pa, Us",
-      "state": "PA",
-      "sector": "Hospitality & Services",
-      "seniority": "Mid-level",
-      "url": "https://jobs.smartrecruiters.com/AccorHotel/744000161175619",
-      "posted_date": "2026-11-11",
-      "source": "smartrecruiters"
-    },
-    {
       "id": "sr-744000157159551",
       "company": "Accor",
       "company_id": "accor",
@@ -2018,6 +1901,19 @@
       "source": "j2w"
     },
     {
+      "id": "j2w-jobs-1463546933",
+      "company": "Arkema",
+      "company_id": "arkema",
+      "title": "Chemical Operator",
+      "location": "West Chester, Pa, United States",
+      "state": "PA",
+      "sector": "Industrials & Chemicals",
+      "seniority": "Mid-level",
+      "url": "https://jobs.arkema.com/job/West-Chester-Chemical-Operator-Job-PA/1463546933/",
+      "posted_date": "",
+      "source": "j2w"
+    },
+    {
       "id": "j2w-jobs-1433572333",
       "company": "Arkema",
       "company_id": "arkema",
@@ -2066,6 +1962,19 @@
       "sector": "Industrials & Chemicals",
       "seniority": "Mid-level",
       "url": "https://jobs.arkema.com/job/King-of-Prussia-Plant-Operations-Technician-Job-PA-19406/1378558733/",
+      "posted_date": "",
+      "source": "j2w"
+    },
+    {
+      "id": "j2w-jobs-1446531933",
+      "company": "Arkema",
+      "company_id": "arkema",
+      "title": "Production Operator",
+      "location": "Birdsboro, Pa, United States",
+      "state": "PA",
+      "sector": "Industrials & Chemicals",
+      "seniority": "Mid-level",
+      "url": "https://jobs.arkema.com/job/Birdsboro-Production-Operator-Job-PA/1446531933/",
       "posted_date": "",
       "source": "j2w"
     },
@@ -2226,32 +2135,6 @@
       "source": "manual_link"
     },
     {
-      "id": "engie-69930-PA",
-      "company": "Engie",
-      "company_id": "engie",
-      "title": "Business Development",
-      "location": "Remote (PA)",
-      "state": "PA",
-      "sector": "Energy & Environment",
-      "seniority": "Mid-level",
-      "url": "https://jobs.engie.com/search/?q=Business%20Development",
-      "posted_date": "",
-      "source": "engie"
-    },
-    {
-      "id": "engie-73005-PA",
-      "company": "Engie",
-      "company_id": "engie",
-      "title": "Project Coord Analyst II_ENPC1H",
-      "location": "Remote (PA)",
-      "state": "PA",
-      "sector": "Energy & Environment",
-      "seniority": "Mid-level",
-      "url": "https://jobs.engie.com/search/?q=Project%20Coord%20Analyst%20II_ENPC1H",
-      "posted_date": "",
-      "source": "engie"
-    },
-    {
       "id": "jsp-eurovia-PA",
       "company": "Eurovia (Vinci)",
       "company_id": "eurovia",
@@ -2352,19 +2235,6 @@
       "sector": "Manufacturing & Materials",
       "seniority": "Mid-level",
       "url": "https://jobs.mersen.com/job/Topton-General-Machinist-PA-19562/1368652855/",
-      "posted_date": "",
-      "source": "j2w"
-    },
-    {
-      "id": "j2w-jobs-1376944755",
-      "company": "Mersen",
-      "company_id": "mersen",
-      "title": "Industrial Custodian & Stockyard Associate",
-      "location": "Topton, PA",
-      "state": "PA",
-      "sector": "Manufacturing & Materials",
-      "seniority": "Mid-level",
-      "url": "https://jobs.mersen.com/job/Topton-Industrial-Custodian-&-Stockyard-Associate-PA-19562/1376944755/",
       "posted_date": "",
       "source": "j2w"
     },
@@ -2525,19 +2395,6 @@
       "source": "indeed"
     },
     {
-      "id": "jsp-snf-in-f2cd3eb9b8acb00a",
-      "company": "SNF",
-      "company_id": "snf",
-      "title": "Human Resources HR/ Payroll Assistant *Healthcare Experience Required",
-      "location": "Mount Penn, PA",
-      "state": "PA",
-      "sector": "Industrials & Chemicals",
-      "seniority": "Mid-level",
-      "url": "https://apply-jobs.apploi.com/job/2ea933dfde409?utm_campaign=integration&utm_medium=job-board-feed&utm_source=indeed-apply-feed",
-      "posted_date": "2026-08-28",
-      "source": "indeed"
-    },
-    {
       "id": "jsp-snf-in-4ebe271d3d5d8230",
       "company": "SNF",
       "company_id": "snf",
@@ -2561,19 +2418,6 @@
       "seniority": "Mid-level",
       "url": "https://apply-jobs.apploi.com/job/1210147?utm_campaign=integration&utm_medium=job-board-feed&utm_source=indeed-apply-feed",
       "posted_date": "2026-11-16",
-      "source": "indeed"
-    },
-    {
-      "id": "jsp-snf-in-9718061f6a14fc55",
-      "company": "SNF",
-      "company_id": "snf",
-      "title": "Project Engineer",
-      "location": "Lock Haven, PA",
-      "state": "PA",
-      "sector": "Industrials & Chemicals",
-      "seniority": "Mid-level",
-      "url": "https://uscareers.snf.com/careers-home/jobs/2307?lang=en-us",
-      "posted_date": "2026-10-14",
       "source": "indeed"
     },
     {
@@ -3045,6 +2889,19 @@
       "source": "indeed"
     },
     {
+      "id": "jsp-transdev-in-4668cc04c82b350c",
+      "company": "Transdev",
+      "company_id": "transdev",
+      "title": "Dispatcher",
+      "location": "Allentown, PA",
+      "state": "PA",
+      "sector": "Transportation & Logistics",
+      "seniority": "Mid-level",
+      "url": "https://transdevna.jobs/A5E5ABA870E34800A2751646575FC5A2/job?vs=1554&utm_source=Indeed-DE&utm_medium=Job+Aggregator&utm_campaign=Indeed",
+      "posted_date": "2026-12-08",
+      "source": "indeed"
+    },
+    {
       "id": "jsp-transdev-in-27210a8b723c659a",
       "company": "Transdev",
       "company_id": "transdev",
@@ -3120,19 +2977,6 @@
       "seniority": "Mid-level",
       "url": "https://transdevna.jobs/9B682AE23EA1428D8B419E0342C74E92/job?vs=1554&utm_source=Indeed-DE&utm_medium=Job+Aggregator&utm_campaign=Indeed",
       "posted_date": "2026-03-01",
-      "source": "indeed"
-    },
-    {
-      "id": "jsp-transdev-in-7a1923810223265b",
-      "company": "Transdev",
-      "company_id": "transdev",
-      "title": "Non CDL Operator",
-      "location": "Philadelphia, PA",
-      "state": "PA",
-      "sector": "Transportation & Logistics",
-      "seniority": "Mid-level",
-      "url": "https://transdevna.jobs/1F013784EDC843C7ABD12FFAFB473D6A/job?vs=1554&utm_source=Indeed-DE&utm_medium=Job+Aggregator&utm_campaign=Indeed",
-      "posted_date": "2026-04-20",
       "source": "indeed"
     },
     {
@@ -3214,19 +3058,6 @@
       "source": "indeed"
     },
     {
-      "id": "jsp-transdev-in-4d17691da76c0720",
-      "company": "Transdev",
-      "company_id": "transdev",
-      "title": "Transit Bus Driver - CDL Required",
-      "location": "Canonsburg, PA",
-      "state": "PA",
-      "sector": "Transportation & Logistics",
-      "seniority": "Mid-level",
-      "url": "https://transdevna.jobs/F95FC19191024EFBAABFFB110BB0372F/job?vs=1554&utm_source=Indeed-DE&utm_medium=Job+Aggregator&utm_campaign=Indeed",
-      "posted_date": "2026-11-23",
-      "source": "indeed"
-    },
-    {
       "id": "jsp-transdev-in-f4ca21da70b376a3",
       "company": "Transdev",
       "company_id": "transdev",
@@ -3250,19 +3081,6 @@
       "seniority": "Manager",
       "url": "https://jobs.smartrecruiters.com/VeoliaEnvironnementSA/744000157235493-account-manager-industrial-chemicals",
       "posted_date": "2026-10-22",
-      "source": "indeed"
-    },
-    {
-      "id": "jsp-veolia-in-f076b0d5dbd87652",
-      "company": "Veolia",
-      "company_id": "veolia",
-      "title": "Contracts and Compliance Manager",
-      "location": "Trevose, PA",
-      "state": "PA",
-      "sector": "Energy & Environment",
-      "seniority": "Manager",
-      "url": "https://jobs.smartrecruiters.com/VeoliaEnvironnementSA/744000165985816-contracts-and-compliance-manager",
-      "posted_date": "2026-12-08",
       "source": "indeed"
     },
     {
@@ -3326,7 +3144,7 @@
       "state": "PA",
       "sector": "Energy & Environment",
       "seniority": "Senior",
-      "url": "https://jobs.smartrecruiters.com/VeoliaEnvironnementSA/744000164333134-lead-electrical-engineer-water-technologies",
+      "url": "https://jobs.smartrecruiters.com/VeoliaEnvironnementSA/744000166292718-lead-electrical-engineer-water-technologies",
       "posted_date": "2026-07-30",
       "source": "indeed"
     },
@@ -3500,6 +3318,19 @@
       "source": "indeed"
     },
     {
+      "id": "jsp-capgemini-in-3d633677e93260cf",
+      "company": "Capgemini",
+      "company_id": "capgemini",
+      "title": "Digital Manufacturing Engineer",
+      "location": "Newport News, VA",
+      "state": "VA",
+      "sector": "Technology & IT",
+      "seniority": "Mid-level",
+      "url": "https://capgemini.talentnet.community/jobs/c949e9d8-c485-461a-ac67-8bdd7af1e019",
+      "posted_date": "2026-11-06",
+      "source": "indeed"
+    },
+    {
       "id": "jsp-capgemini-in-a383cb92bd6145e6",
       "company": "Capgemini",
       "company_id": "capgemini",
@@ -3565,19 +3396,6 @@
       "source": "manual_link"
     },
     {
-      "id": "ic-enusapply-danone-jobs-30392-process-engineer-job",
-      "company": "Danone",
-      "company_id": "danone",
-      "title": "Process Engineer",
-      "location": "Mount Crawford, VA",
-      "state": "VA",
-      "sector": "Food & Beverage",
-      "seniority": "Mid-level",
-      "url": "https://enusapply-danone.icims.com/jobs/30392/process-engineer/job",
-      "posted_date": "",
-      "source": "icims"
-    },
-    {
       "id": "ic-enusapply-danone-jobs-32472-production-supervisor--28nights-29-job",
       "company": "Danone",
       "company_id": "danone",
@@ -3628,19 +3446,6 @@
       "url": "https://careers-edf-re.icims.com/jobs/search?ss=1",
       "posted_date": "",
       "source": "manual_link"
-    },
-    {
-      "id": "engie-73005-VA",
-      "company": "Engie",
-      "company_id": "engie",
-      "title": "Project Coord Analyst II_ENPC1H",
-      "location": "Remote (VA)",
-      "state": "VA",
-      "sector": "Energy & Environment",
-      "seniority": "Mid-level",
-      "url": "https://jobs.engie.com/search/?q=Project%20Coord%20Analyst%20II_ENPC1H",
-      "posted_date": "",
-      "source": "engie"
     },
     {
       "id": "jsp-eurovia-VA",
@@ -3916,19 +3721,6 @@
       "source": "indeed"
     },
     {
-      "id": "ic-careers-framatome-jobs-3456-ai-and-software-innovation-engineer-iv-job",
-      "company": "Framatome",
-      "company_id": "framatome",
-      "title": "AI and Software Innovation Engineer IV",
-      "location": "Lynchburg, VA",
-      "state": "VA",
-      "sector": "Energy & Environment",
-      "seniority": "Mid-level",
-      "url": "https://careers-framatome.icims.com/jobs/3456/ai-and-software-innovation-engineer-iv/job",
-      "posted_date": "",
-      "source": "icims"
-    },
-    {
       "id": "ic-careers-framatome-jobs-3427-academy-technician---28summer-2027-29-job",
       "company": "Framatome",
       "company_id": "framatome",
@@ -3958,7 +3750,7 @@
       "id": "ic-careers-framatome-jobs-3534-bop-heat-exchange-engineer-job",
       "company": "Framatome",
       "company_id": "framatome",
-      "title": "BOP Heat Exchange Engineer",
+      "title": "BOP Heat Exchanger Engineer",
       "location": "Lynchburg, VA",
       "state": "VA",
       "sector": "Energy & Environment",
@@ -3977,6 +3769,19 @@
       "sector": "Energy & Environment",
       "seniority": "Mid-level",
       "url": "https://careers-framatome.icims.com/jobs/3454/buyer/job",
+      "posted_date": "",
+      "source": "icims"
+    },
+    {
+      "id": "ic-careers-framatome-jobs-3420-engineer-ii---nuclear-materials-engineer-job",
+      "company": "Framatome",
+      "company_id": "framatome",
+      "title": "Engineer II - Nuclear Materials Engineer",
+      "location": "Lynchburg, VA",
+      "state": "VA",
+      "sector": "Energy & Environment",
+      "seniority": "Mid-level",
+      "url": "https://careers-framatome.icims.com/jobs/3420/engineer-ii---nuclear-materials-engineer/job",
       "posted_date": "",
       "source": "icims"
     },
@@ -4055,19 +3860,6 @@
       "sector": "Energy & Environment",
       "seniority": "Mid-level",
       "url": "https://careers-framatome.icims.com/jobs/3630/ibo-engineer/job",
-      "posted_date": "",
-      "source": "icims"
-    },
-    {
-      "id": "ic-careers-framatome-jobs-3547-intern---univ-non-tech--28finance-intern-project-controls--26-invoicing-29-job",
-      "company": "Framatome",
-      "company_id": "framatome",
-      "title": "Intern - Univ Non-Tech (Finance Intern-Project Controls & Invoicing)",
-      "location": "Lynchburg, VA",
-      "state": "VA",
-      "sector": "Energy & Environment",
-      "seniority": "Internship",
-      "url": "https://careers-framatome.icims.com/jobs/3547/intern---univ-non-tech-%28finance-intern-project-controls-%26-invoicing%29/job",
       "posted_date": "",
       "source": "icims"
     },
@@ -4332,6 +4124,19 @@
       "source": "icims"
     },
     {
+      "id": "ic-careers-framatome-jobs-3421-robotics-software-engineer-job",
+      "company": "Framatome",
+      "company_id": "framatome",
+      "title": "Robotics Software Engineer",
+      "location": "Lynchburg, VA",
+      "state": "VA",
+      "sector": "Energy & Environment",
+      "seniority": "Mid-level",
+      "url": "https://careers-framatome.icims.com/jobs/3421/robotics-software-engineer/job",
+      "posted_date": "",
+      "source": "icims"
+    },
+    {
       "id": "ic-careers-framatome-jobs-3536-sap-business-systems-analyst---purchase-to-pay--28p2p-29-job",
       "company": "Framatome",
       "company_id": "framatome",
@@ -4341,6 +4146,19 @@
       "sector": "Energy & Environment",
       "seniority": "Mid-level",
       "url": "https://careers-framatome.icims.com/jobs/3536/sap-business-systems-analyst---purchase-to-pay-%28p2p%29/job",
+      "posted_date": "",
+      "source": "icims"
+    },
+    {
+      "id": "ic-careers-framatome-jobs-3692-smarteam-application-administrator-job",
+      "company": "Framatome",
+      "company_id": "framatome",
+      "title": "SmarTeam Application Administrator",
+      "location": "Lynchburg, VA",
+      "state": "VA",
+      "sector": "Energy & Environment",
+      "seniority": "Mid-level",
+      "url": "https://careers-framatome.icims.com/jobs/3692/smarteam-application-administrator/job",
       "posted_date": "",
       "source": "icims"
     },
@@ -4371,28 +4189,15 @@
       "source": "icims"
     },
     {
-      "id": "ic-uscareers-idemia-jobs-8701-business-operations-and-leadership-internship-job",
+      "id": "ic-uscareers-idemia-jobs-8910-deal-desk-analyst-i-job",
       "company": "IDEMIA",
       "company_id": "idemia",
-      "title": "Business Operations and Leadership Internship",
-      "location": "Us-Reston | Us-Mn-Eden Prairie",
-      "state": "VA",
-      "sector": "Technology & Security",
-      "seniority": "Internship",
-      "url": "https://uscareers-idemia.icims.com/jobs/8701/business-operations-and-leadership-internship/job",
-      "posted_date": "",
-      "source": "icims"
-    },
-    {
-      "id": "ic-uscareers-idemia-jobs-8686-communications-internship---summer-2027-job",
-      "company": "IDEMIA",
-      "company_id": "idemia",
-      "title": "Communications Internship - Summer 2027",
+      "title": "Deal Desk Analyst I",
       "location": "Us-Reston",
       "state": "VA",
       "sector": "Technology & Security",
-      "seniority": "Internship",
-      "url": "https://uscareers-idemia.icims.com/jobs/8686/communications-internship---summer-2027/job",
+      "seniority": "Mid-level",
+      "url": "https://uscareers-idemia.icims.com/jobs/8910/deal-desk-analyst-i/job",
       "posted_date": "",
       "source": "icims"
     },
@@ -4434,19 +4239,6 @@
       "url": "https://uscareers-idemia.icims.com/jobs/8877/user-interface-design-engineer-ii/job",
       "posted_date": "",
       "source": "icims"
-    },
-    {
-      "id": "jsp-keolis-in-4a0a65ffe2a24b37",
-      "company": "Keolis",
-      "company_id": "keolis",
-      "title": "Apprentice",
-      "location": "Woodbridge, VA",
-      "state": "VA",
-      "sector": "Transportation & Logistics",
-      "seniority": "Internship",
-      "url": "https://recruiting.ultipro.com/KEO1000KCS/JobBoard/1e6b743f-ed4b-4dd4-9c03-44d18e048af1/OpportunityDetail?opportunityId=864c5ec3-8af9-4472-b6d0-3965e9afc145&postingId=f1dc3747-9ecf-45aa-b780-843e7c481598",
-      "posted_date": "2026-11-06",
-      "source": "indeed"
     },
     {
       "id": "jsp-keolis-in-7d6a88e51f5966ff",
@@ -4514,7 +4306,7 @@
       "source": "indeed"
     },
     {
-      "id": "jsp-keolis-in-48d38762a64596a1",
+      "id": "jsp-keolis-in-5eeabf98a8b371fd",
       "company": "Keolis",
       "company_id": "keolis",
       "title": "Road Supervisor",
@@ -4522,8 +4314,8 @@
       "state": "VA",
       "sector": "Transportation & Logistics",
       "seniority": "Mid-level",
-      "url": "https://recruiting.ultipro.com/KEO1000KCS/JobBoard/1e6b743f-ed4b-4dd4-9c03-44d18e048af1/OpportunityDetail?opportunityId=bd5f1c77-8792-4bb0-abbc-725a9b99e243&postingId=f99d938d-0a12-431d-b396-228fb8c9237d",
-      "posted_date": "2026-11-16",
+      "url": "https://recruiting.ultipro.com/KEO1000KCS/JobBoard/1e6b743f-ed4b-4dd4-9c03-44d18e048af1/OpportunityDetail?opportunityId=64cbed79-63c6-4b52-b553-95151890ad4b&postingId=42ddee7f-3378-4b5b-ba4b-77ccb47d81b4",
+      "posted_date": "2026-12-09",
       "source": "indeed"
     },
     {
@@ -4654,6 +4446,19 @@
       "seniority": "Mid-level",
       "url": "https://careers.se.com/jobs/132226/job?utm_source=indeed_integration&iis=Job%20Board&iisn=Indeed&indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f",
       "posted_date": "2026-10-23",
+      "source": "indeed"
+    },
+    {
+      "id": "jsp-schneider-electric-in-3810d23c85885f6e",
+      "company": "Schneider Electric",
+      "company_id": "schneider-electric",
+      "title": "Field Service Representative - Secure Power/Electronic",
+      "location": "Ashburn, VA",
+      "state": "VA",
+      "sector": "Technology & Energy",
+      "seniority": "Mid-level",
+      "url": "https://careers.se.com/jobs/156903/job?utm_source=indeed_integration&iis=Job%20Board&iisn=Indeed&indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f",
+      "posted_date": "2026-12-09",
       "source": "indeed"
     },
     {
@@ -4865,6 +4670,19 @@
       "source": "j2w"
     },
     {
+      "id": "j2w-career-1464770833",
+      "company": "Sonepar",
+      "company_id": "sonepar",
+      "title": "Inside Sales Representative II",
+      "location": "Lynchburg, VA",
+      "state": "VA",
+      "sector": "Industrial Distribution",
+      "seniority": "Mid-level",
+      "url": "https://career.sonepar.com/job/Lynchburg-Inside-Sales-Representative-II-VA-24501/1464770833/",
+      "posted_date": "",
+      "source": "j2w"
+    },
+    {
       "id": "j2w-career-1460451033",
       "company": "Sonepar",
       "company_id": "sonepar",
@@ -4914,6 +4732,19 @@
       "seniority": "Mid-level",
       "url": "https://transdevna.jobs/ACC33D8F79AA4098AB1F07E6A7899401/job?vs=1554&utm_source=Indeed-DE&utm_medium=Job+Aggregator&utm_campaign=Indeed",
       "posted_date": "2026-03-01",
+      "source": "indeed"
+    },
+    {
+      "id": "jsp-transdev-in-b8e2c73e5a0a1bc5",
+      "company": "Transdev",
+      "company_id": "transdev",
+      "title": "Bus Driver - Fairfax Connector",
+      "location": "Fairfax, VA",
+      "state": "VA",
+      "sector": "Transportation & Logistics",
+      "seniority": "Mid-level",
+      "url": "https://transdevna.jobs/839E97591931453C949E4B78AF1F0632/job?vs=1554&utm_source=Indeed-DE&utm_medium=Job+Aggregator&utm_campaign=Indeed",
+      "posted_date": "2026-03-05",
       "source": "indeed"
     },
     {
@@ -5083,6 +4914,32 @@
       "seniority": "Mid-level",
       "url": "https://transdevna.jobs/7D7FC094568446DFB541CD17CDA44756/job?vs=1554&utm_source=Indeed-DE&utm_medium=Job+Aggregator&utm_campaign=Indeed",
       "posted_date": "2026-05-01",
+      "source": "indeed"
+    },
+    {
+      "id": "jsp-transdev-in-a2dca7ad31fc07a7",
+      "company": "Transdev",
+      "company_id": "transdev",
+      "title": "Field Supervisor - Fairfax",
+      "location": "Lorton, VA",
+      "state": "VA",
+      "sector": "Transportation & Logistics",
+      "seniority": "Mid-level",
+      "url": "https://transdevna.jobs/9CE865F39C2E48F9978FFA067120C1F2/job?vs=1554&utm_source=Indeed-DE&utm_medium=Job+Aggregator&utm_campaign=Indeed",
+      "posted_date": "2026-11-11",
+      "source": "indeed"
+    },
+    {
+      "id": "jsp-transdev-in-df50f9942dc725ba",
+      "company": "Transdev",
+      "company_id": "transdev",
+      "title": "Fleet Care Worker",
+      "location": "Arlington, VA",
+      "state": "VA",
+      "sector": "Transportation & Logistics",
+      "seniority": "Mid-level",
+      "url": "https://transdevna.jobs/18BC9EBE7FC6455B860DC7CBE020B3F8/job?vs=1554&utm_source=Indeed-DE&utm_medium=Job+Aggregator&utm_campaign=Indeed",
+      "posted_date": "2026-12-09",
       "source": "indeed"
     },
     {
@@ -5263,7 +5120,7 @@
       "state": "VA",
       "sector": "Energy & Environment",
       "seniority": "Senior",
-      "url": "https://jobs.smartrecruiters.com/VeoliaEnvironnementSA/744000151661238-lead-applications-technologist",
+      "url": "https://jobs.smartrecruiters.com/VeoliaEnvironnementSA/744000166291726-lead-applications-technologist",
       "posted_date": "2026-09-23",
       "source": "indeed"
     },
@@ -5278,6 +5135,19 @@
       "seniority": "Senior",
       "url": "https://jobs.smartrecruiters.com/VeoliaEnvironnementSA/744000161343739-lead-electrical-engineer-water-technologies",
       "posted_date": "2026-07-30",
+      "source": "indeed"
+    },
+    {
+      "id": "jsp-veolia-in-152e0d8244dfe6fb",
+      "company": "Veolia",
+      "company_id": "veolia",
+      "title": "Lead Engineer - Aftermarket",
+      "location": "Glen Allen, VA",
+      "state": "VA",
+      "sector": "Energy & Environment",
+      "seniority": "Senior",
+      "url": "https://jobs.smartrecruiters.com/VeoliaEnvironnementSA/744000166285609-lead-engineer-aftermarket",
+      "posted_date": "2026-12-09",
       "source": "indeed"
     },
     {
@@ -5812,19 +5682,6 @@
       "url": "https://careers-edf-re.icims.com/jobs/search?ss=1",
       "posted_date": "",
       "source": "manual_link"
-    },
-    {
-      "id": "engie-73005-WV",
-      "company": "Engie",
-      "company_id": "engie",
-      "title": "Project Coord Analyst II_ENPC1H",
-      "location": "Remote (WV)",
-      "state": "WV",
-      "sector": "Energy & Environment",
-      "seniority": "Mid-level",
-      "url": "https://jobs.engie.com/search/?q=Project%20Coord%20Analyst%20II_ENPC1H",
-      "posted_date": "",
-      "source": "engie"
     },
     {
       "id": "ic-sodexo-WV",
