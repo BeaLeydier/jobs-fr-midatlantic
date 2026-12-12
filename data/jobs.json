@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-11T23:19:06.829347+00:00",
-  "total": 430,
+  "last_updated": "2026-12-12T22:03:33.920616+00:00",
+  "total": 447,
   "jobs": [
     {
       "id": "sr-744000159225009",
@@ -263,17 +263,173 @@
       "source": "manual_link"
     },
     {
-      "id": "engie-engie-DC",
+      "id": "engie-72589-DC",
       "company": "Engie",
       "company_id": "engie",
-      "title": "Voir les offres d'emploi →",
-      "location": "DC",
+      "title": "Construction Management Senior",
+      "location": "Washington, DC",
       "state": "DC",
       "sector": "Energy & Environment",
-      "seniority": "N/A",
-      "url": "https://jobs.engie.com/search/?q=",
+      "seniority": "Manager",
+      "url": "https://jobs.engie.com/search/?q=Construction%20Management%20Senior",
       "posted_date": "",
-      "source": "manual_link"
+      "source": "engie"
+    },
+    {
+      "id": "engie-74153-DC",
+      "company": "Engie",
+      "company_id": "engie",
+      "title": "Contracts Analyst Senior",
+      "location": "Washington, DC",
+      "state": "DC",
+      "sector": "Energy & Environment",
+      "seniority": "Senior",
+      "url": "https://jobs.engie.com/search/?q=Contracts%20Analyst%20Senior",
+      "posted_date": "",
+      "source": "engie"
+    },
+    {
+      "id": "engie-73185-DC",
+      "company": "Engie",
+      "company_id": "engie",
+      "title": "Electrical Distribution Sup",
+      "location": "Washington, DC",
+      "state": "DC",
+      "sector": "Energy & Environment",
+      "seniority": "Mid-level",
+      "url": "https://jobs.engie.com/search/?q=Electrical%20Distribution%20Sup",
+      "posted_date": "",
+      "source": "engie"
+    },
+    {
+      "id": "engie-72921-DC",
+      "company": "Engie",
+      "company_id": "engie",
+      "title": "GU Electrician, High Voltage",
+      "location": "Washington, DC",
+      "state": "DC",
+      "sector": "Energy & Environment",
+      "seniority": "Mid-level",
+      "url": "https://jobs.engie.com/search/?q=GU%20Electrician%2C%20High%20Voltage",
+      "posted_date": "",
+      "source": "engie"
+    },
+    {
+      "id": "engie-69136-DC",
+      "company": "Engie",
+      "company_id": "engie",
+      "title": "Instrument. and Controls, Mgr",
+      "location": "Washington, DC",
+      "state": "DC",
+      "sector": "Energy & Environment",
+      "seniority": "Mid-level",
+      "url": "https://jobs.engie.com/search/?q=Instrument.%20and%20Controls%2C%20Mgr",
+      "posted_date": "",
+      "source": "engie"
+    },
+    {
+      "id": "engie-73916-DC",
+      "company": "Engie",
+      "company_id": "engie",
+      "title": "Intern - Georgetown University",
+      "location": "Washington, DC",
+      "state": "DC",
+      "sector": "Energy & Environment",
+      "seniority": "Internship",
+      "url": "https://jobs.engie.com/search/?q=Intern%20-%20Georgetown%20University",
+      "posted_date": "",
+      "source": "engie"
+    },
+    {
+      "id": "engie-73919-DC",
+      "company": "Engie",
+      "company_id": "engie",
+      "title": "Intern_PTIN5C",
+      "location": "Washington, DC",
+      "state": "DC",
+      "sector": "Energy & Environment",
+      "seniority": "Mid-level",
+      "url": "https://jobs.engie.com/search/?q=Intern_PTIN5C",
+      "posted_date": "",
+      "source": "engie"
+    },
+    {
+      "id": "engie-72160-DC",
+      "company": "Engie",
+      "company_id": "engie",
+      "title": "Mechanical Distribution Sup",
+      "location": "Washington, DC",
+      "state": "DC",
+      "sector": "Energy & Environment",
+      "seniority": "Mid-level",
+      "url": "https://jobs.engie.com/search/?q=Mechanical%20Distribution%20Sup",
+      "posted_date": "",
+      "source": "engie"
+    },
+    {
+      "id": "engie-72177-DC",
+      "company": "Engie",
+      "company_id": "engie",
+      "title": "Ops, Maintenance Tech 2",
+      "location": "Washington, DC",
+      "state": "DC",
+      "sector": "Energy & Environment",
+      "seniority": "Mid-level",
+      "url": "https://jobs.engie.com/search/?q=Ops%2C%20Maintenance%20Tech%202",
+      "posted_date": "",
+      "source": "engie"
+    },
+    {
+      "id": "engie-72590-DC",
+      "company": "Engie",
+      "company_id": "engie",
+      "title": "Project Coord Analyst",
+      "location": "Washington, DC",
+      "state": "DC",
+      "sector": "Energy & Environment",
+      "seniority": "Mid-level",
+      "url": "https://jobs.engie.com/search/?q=Project%20Coord%20Analyst",
+      "posted_date": "",
+      "source": "engie"
+    },
+    {
+      "id": "engie-73005-DC",
+      "company": "Engie",
+      "company_id": "engie",
+      "title": "Project Coord Analyst II_ENPC1H",
+      "location": "Remote (DC)",
+      "state": "DC",
+      "sector": "Energy & Environment",
+      "seniority": "Mid-level",
+      "url": "https://jobs.engie.com/search/?q=Project%20Coord%20Analyst%20II_ENPC1H",
+      "posted_date": "",
+      "source": "engie"
+    },
+    {
+      "id": "engie-74542-DC",
+      "company": "Engie",
+      "company_id": "engie",
+      "title": "Project Management II_EGPM1H",
+      "location": "Washington, DC",
+      "state": "DC",
+      "sector": "Energy & Environment",
+      "seniority": "Manager",
+      "url": "https://jobs.engie.com/search/?q=Project%20Management%20II_EGPM1H",
+      "posted_date": "",
+      "source": "engie"
+    },
+    {
+      "id": "engie-75895-DC",
+      "company": "Engie",
+      "company_id": "engie",
+      "title": "Project Management Senior_EGPM1I",
+      "location": "Washington, DC",
+      "state": "DC",
+      "sector": "Energy & Environment",
+      "seniority": "Manager",
+      "url": "https://jobs.engie.com/search/?q=Project%20Management%20Senior_EGPM1I",
+      "posted_date": "",
+      "source": "engie"
     },
     {
       "id": "tt-free2move-DC",
@@ -380,17 +536,17 @@
       "source": "manual_link"
     },
     {
-      "id": "engie-engie-DE",
+      "id": "engie-73005-DE",
       "company": "Engie",
       "company_id": "engie",
-      "title": "Voir les offres d'emploi →",
-      "location": "DE",
+      "title": "Project Coord Analyst II_ENPC1H",
+      "location": "Remote (DE)",
       "state": "DE",
       "sector": "Energy & Environment",
-      "seniority": "N/A",
-      "url": "https://jobs.engie.com/search/?q=",
+      "seniority": "Mid-level",
+      "url": "https://jobs.engie.com/search/?q=Project%20Coord%20Analyst%20II_ENPC1H",
       "posted_date": "",
-      "source": "manual_link"
+      "source": "engie"
     },
     {
       "id": "ic-sodexo-DE",
@@ -471,17 +627,17 @@
       "source": "indeed"
     },
     {
-      "id": "engie-engie-MD",
+      "id": "engie-73005-MD",
       "company": "Engie",
       "company_id": "engie",
-      "title": "Voir les offres d'emploi →",
-      "location": "MD",
+      "title": "Project Coord Analyst II_ENPC1H",
+      "location": "Remote (MD)",
       "state": "MD",
       "sector": "Energy & Environment",
-      "seniority": "N/A",
-      "url": "https://jobs.engie.com/search/?q=",
+      "seniority": "Mid-level",
+      "url": "https://jobs.engie.com/search/?q=Project%20Coord%20Analyst%20II_ENPC1H",
       "posted_date": "",
-      "source": "manual_link"
+      "source": "engie"
     },
     {
       "id": "jsp-fives-in-6de4c33c24fbb20d",
@@ -588,6 +744,19 @@
       "source": "indeed"
     },
     {
+      "id": "jsp-schneider-electric-in-efd9b9e27563d369",
+      "company": "Schneider Electric",
+      "company_id": "schneider-electric",
+      "title": "Field Service Representative",
+      "location": "Frederick, MD",
+      "state": "MD",
+      "sector": "Technology & Energy",
+      "seniority": "Mid-level",
+      "url": "https://careers.se.com/jobs/156841/job?utm_source=indeed_integration&iis=Job%20Board&iisn=Indeed&indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f",
+      "posted_date": "2026-12-12",
+      "source": "indeed"
+    },
+    {
       "id": "jsp-schneider-electric-in-b58e812ac2615ba9",
       "company": "Schneider Electric",
       "company_id": "schneider-electric",
@@ -611,19 +780,6 @@
       "seniority": "Mid-level",
       "url": "https://careers.se.com/jobs/156902/job?utm_source=indeed_integration&iis=Job%20Board&iisn=Indeed&indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f",
       "posted_date": "2026-12-09",
-      "source": "indeed"
-    },
-    {
-      "id": "jsp-schneider-electric-in-7bac8437f295f72a",
-      "company": "Schneider Electric",
-      "company_id": "schneider-electric",
-      "title": "Field Service Representative I",
-      "location": "Frederick, MD",
-      "state": "MD",
-      "sector": "Technology & Energy",
-      "seniority": "Mid-level",
-      "url": "https://careers.se.com/jobs/108273/job?utm_source=indeed_integration&iis=Job%20Board&iisn=Indeed&indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f",
-      "posted_date": "2026-09-24",
       "source": "indeed"
     },
     {
@@ -1511,6 +1667,19 @@
       "source": "smartrecruiters"
     },
     {
+      "id": "sr-744000166753157",
+      "company": "Accor",
+      "company_id": "accor",
+      "title": "Director of Revenue Management, e-Commerce and Reservations",
+      "location": "Philadelphia, Pa, Us",
+      "state": "PA",
+      "sector": "Hospitality & Services",
+      "seniority": "Director/VP",
+      "url": "https://jobs.smartrecruiters.com/AccorHotel/744000166753157",
+      "posted_date": "2026-12-11",
+      "source": "smartrecruiters"
+    },
+    {
       "id": "sr-744000156337560",
       "company": "Accor",
       "company_id": "accor",
@@ -2005,17 +2174,30 @@
       "source": "manual_link"
     },
     {
-      "id": "engie-engie-PA",
+      "id": "engie-69930-PA",
       "company": "Engie",
       "company_id": "engie",
-      "title": "Voir les offres d'emploi →",
-      "location": "PA",
+      "title": "Business Development",
+      "location": "Remote (PA)",
       "state": "PA",
       "sector": "Energy & Environment",
-      "seniority": "N/A",
-      "url": "https://jobs.engie.com/search/?q=",
+      "seniority": "Mid-level",
+      "url": "https://jobs.engie.com/search/?q=Business%20Development",
       "posted_date": "",
-      "source": "manual_link"
+      "source": "engie"
+    },
+    {
+      "id": "engie-73005-PA",
+      "company": "Engie",
+      "company_id": "engie",
+      "title": "Project Coord Analyst II_ENPC1H",
+      "location": "Remote (PA)",
+      "state": "PA",
+      "sector": "Energy & Environment",
+      "seniority": "Mid-level",
+      "url": "https://jobs.engie.com/search/?q=Project%20Coord%20Analyst%20II_ENPC1H",
+      "posted_date": "",
+      "source": "engie"
     },
     {
       "id": "jsp-eurovia-PA",
@@ -2041,6 +2223,19 @@
       "seniority": "Mid-level",
       "url": "https://forvis.avature.net/experiencedcareers/JobDetail/Business-Development-Executive-Pittsburgh/15905",
       "posted_date": "2026-11-25",
+      "source": "indeed"
+    },
+    {
+      "id": "jsp-mazars-in-ed2ae669a94de9e6",
+      "company": "Forvis Mazars",
+      "company_id": "mazars",
+      "title": "Client Acquisition Enablement & Technology Senior Manager",
+      "location": "Fort Washington, PA",
+      "state": "PA",
+      "sector": "Consulting & Professional Services",
+      "seniority": "Manager",
+      "url": "https://forvis.avature.net/experiencedcareers/JobDetail/Client-Acquisition-Enablement-Technology-Senior-Manager/15793",
+      "posted_date": "2026-11-10",
       "source": "indeed"
     },
     {
@@ -2304,6 +2499,32 @@
       "source": "indeed"
     },
     {
+      "id": "jsp-snf-in-477a0604f604ec3a",
+      "company": "SNF",
+      "company_id": "snf",
+      "title": "Production Operator - I",
+      "location": "Lock Haven, PA",
+      "state": "PA",
+      "sector": "Industrials & Chemicals",
+      "seniority": "Mid-level",
+      "url": "https://uscareers.snf.com/jobs/2220/job?utm_source=indeed_integration&iis=Job%20Board&iisn=Indeed&indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f",
+      "posted_date": "2026-08-29",
+      "source": "indeed"
+    },
+    {
+      "id": "jsp-snf-in-9718061f6a14fc55",
+      "company": "SNF",
+      "company_id": "snf",
+      "title": "Project Engineer",
+      "location": "Lock Haven, PA",
+      "state": "PA",
+      "sector": "Industrials & Chemicals",
+      "seniority": "Mid-level",
+      "url": "https://uscareers.snf.com/careers-home/jobs/2307?lang=en-us",
+      "posted_date": "2026-10-14",
+      "source": "indeed"
+    },
+    {
       "id": "jsp-snf-in-b17a1a0091cf993a",
       "company": "SNF",
       "company_id": "snf",
@@ -2444,19 +2665,6 @@
       "seniority": "Director/VP",
       "url": "https://eoct.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2005/requisitions/preview/5909",
       "posted_date": "2026-06-29",
-      "source": "indeed"
-    },
-    {
-      "id": "jsp-schneider-electric-in-f9f33ca6227c0297",
-      "company": "Schneider Electric",
-      "company_id": "schneider-electric",
-      "title": "Field Service Representative",
-      "location": "Horsham, PA",
-      "state": "PA",
-      "sector": "Technology & Energy",
-      "seniority": "Mid-level",
-      "url": "https://careers.se.com/jobs/115296/job?utm_source=indeed_integration&iis=Job%20Board&iisn=Indeed&indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f",
-      "posted_date": "2026-04-21",
       "source": "indeed"
     },
     {
@@ -3292,17 +3500,17 @@
       "source": "manual_link"
     },
     {
-      "id": "engie-engie-VA",
+      "id": "engie-73005-VA",
       "company": "Engie",
       "company_id": "engie",
-      "title": "Voir les offres d'emploi →",
-      "location": "VA",
+      "title": "Project Coord Analyst II_ENPC1H",
+      "location": "Remote (VA)",
       "state": "VA",
       "sector": "Energy & Environment",
-      "seniority": "N/A",
-      "url": "https://jobs.engie.com/search/?q=",
+      "seniority": "Mid-level",
+      "url": "https://jobs.engie.com/search/?q=Project%20Coord%20Analyst%20II_ENPC1H",
       "posted_date": "",
-      "source": "manual_link"
+      "source": "engie"
     },
     {
       "id": "jsp-eurovia-VA",
@@ -4254,7 +4462,7 @@
       "source": "indeed"
     },
     {
-      "id": "jsp-schneider-electric-in-360460e74c836cff",
+      "id": "jsp-schneider-electric-in-5eae7e0e56f4a86f",
       "company": "Schneider Electric",
       "company_id": "schneider-electric",
       "title": "Field Service Representative - HVAC/Cooling",
@@ -4262,8 +4470,8 @@
       "state": "VA",
       "sector": "Technology & Energy",
       "seniority": "Mid-level",
-      "url": "https://careers.se.com/jobs/124362/job?utm_source=indeed_integration&iis=Job%20Board&iisn=Indeed&indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f",
-      "posted_date": "2026-07-09",
+      "url": "https://careers.se.com/jobs/127489/job?utm_source=indeed_integration&iis=Job%20Board&iisn=Indeed&indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f",
+      "posted_date": "2026-09-24",
       "source": "indeed"
     },
     {
@@ -4280,16 +4488,29 @@
       "source": "indeed"
     },
     {
-      "id": "jsp-schneider-electric-in-3810d23c85885f6e",
+      "id": "jsp-schneider-electric-in-5bdf3b99467c1f8d",
       "company": "Schneider Electric",
       "company_id": "schneider-electric",
-      "title": "Field Service Representative - Secure Power/Electronic",
-      "location": "Ashburn, VA",
+      "title": "Field Service Representative - Secure Power/Electrical",
+      "location": "Leesburg, VA",
       "state": "VA",
       "sector": "Technology & Energy",
       "seniority": "Mid-level",
-      "url": "https://careers.se.com/jobs/156903/job?utm_source=indeed_integration&iis=Job%20Board&iisn=Indeed&indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f",
-      "posted_date": "2026-12-09",
+      "url": "https://careers.se.com/jobs/156842/job?utm_source=indeed_integration&iis=Job%20Board&iisn=Indeed&indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f",
+      "posted_date": "2026-12-12",
+      "source": "indeed"
+    },
+    {
+      "id": "jsp-schneider-electric-in-f281322133ec3eb7",
+      "company": "Schneider Electric",
+      "company_id": "schneider-electric",
+      "title": "Field Service Representative - Secure Power/Electronic",
+      "location": "Fairfax, VA",
+      "state": "VA",
+      "sector": "Technology & Energy",
+      "seniority": "Mid-level",
+      "url": "https://careers.se.com/jobs/156831/job?utm_source=indeed_integration&iis=Job%20Board&iisn=Indeed&indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f",
+      "posted_date": "2026-12-12",
       "source": "indeed"
     },
     {
@@ -4462,19 +4683,6 @@
       "source": "j2w"
     },
     {
-      "id": "j2w-career-1462661533",
-      "company": "Sonepar",
-      "company_id": "sonepar",
-      "title": "Counter Sales Representative II",
-      "location": "Richmond, VA",
-      "state": "VA",
-      "sector": "Industrial Distribution",
-      "seniority": "Mid-level",
-      "url": "https://career.sonepar.com/job/Richmond-Counter-Sales-Representative-II-VA-23236/1462661533/",
-      "posted_date": "",
-      "source": "j2w"
-    },
-    {
       "id": "j2w-career-1463534433",
       "company": "Sonepar",
       "company_id": "sonepar",
@@ -4484,6 +4692,19 @@
       "sector": "Industrial Distribution",
       "seniority": "Mid-level",
       "url": "https://career.sonepar.com/job/Alexandria-Counter-Sales-Representative-II-VA-22312/1463534433/",
+      "posted_date": "",
+      "source": "j2w"
+    },
+    {
+      "id": "j2w-career-1462661533",
+      "company": "Sonepar",
+      "company_id": "sonepar",
+      "title": "Counter Sales Representative II",
+      "location": "Richmond, VA",
+      "state": "VA",
+      "sector": "Industrial Distribution",
+      "seniority": "Mid-level",
+      "url": "https://career.sonepar.com/job/Richmond-Counter-Sales-Representative-II-VA-23236/1462661533/",
       "posted_date": "",
       "source": "j2w"
     },
@@ -4592,6 +4813,19 @@
       "source": "indeed"
     },
     {
+      "id": "jsp-transdev-in-6b71111ce4fe7f28",
+      "company": "Transdev",
+      "company_id": "transdev",
+      "title": "Diesel Mechanic",
+      "location": "Fairfax, VA",
+      "state": "VA",
+      "sector": "Transportation & Logistics",
+      "seniority": "Mid-level",
+      "url": "https://transdevna.jobs/F8FBE021D2D846CFBE63A04491A24D86/job?vs=1554&utm_source=Indeed-DE&utm_medium=Job+Aggregator&utm_campaign=Indeed",
+      "posted_date": "2026-10-03",
+      "source": "indeed"
+    },
+    {
       "id": "jsp-transdev-in-bfb77155525e4868",
       "company": "Transdev",
       "company_id": "transdev",
@@ -4615,19 +4849,6 @@
       "seniority": "Mid-level",
       "url": "https://transdevna.jobs/136D85FE52AF4D178D71959C0E9E7D2B/job?vs=1554&utm_source=Indeed-DE&utm_medium=Job+Aggregator&utm_campaign=Indeed",
       "posted_date": "2026-09-22",
-      "source": "indeed"
-    },
-    {
-      "id": "jsp-transdev-in-cfdecce143f91015",
-      "company": "Transdev",
-      "company_id": "transdev",
-      "title": "Diesel Mechanic",
-      "location": "Williamsburg, VA",
-      "state": "VA",
-      "sector": "Transportation & Logistics",
-      "seniority": "Mid-level",
-      "url": "https://transdevna.jobs/84A036EF659A40B6910BADCBC3470B75/job?vs=1554&utm_source=Indeed-DE&utm_medium=Job+Aggregator&utm_campaign=Indeed",
-      "posted_date": "2026-08-19",
       "source": "indeed"
     },
     {
@@ -5541,17 +5762,17 @@
       "source": "manual_link"
     },
     {
-      "id": "engie-engie-WV",
+      "id": "engie-73005-WV",
       "company": "Engie",
       "company_id": "engie",
-      "title": "Voir les offres d'emploi →",
-      "location": "WV",
+      "title": "Project Coord Analyst II_ENPC1H",
+      "location": "Remote (WV)",
       "state": "WV",
       "sector": "Energy & Environment",
-      "seniority": "N/A",
-      "url": "https://jobs.engie.com/search/?q=",
+      "seniority": "Mid-level",
+      "url": "https://jobs.engie.com/search/?q=Project%20Coord%20Analyst%20II_ENPC1H",
       "posted_date": "",
-      "source": "manual_link"
+      "source": "engie"
     },
     {
       "id": "ic-sodexo-WV",
