@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-12T22:03:33.920616+00:00",
-  "total": 447,
+  "last_updated": "2026-12-13T21:21:30.367398+00:00",
+  "total": 455,
   "jobs": [
     {
       "id": "sr-744000159225009",
@@ -117,6 +117,19 @@
       "seniority": "Mid-level",
       "url": "https://jobs.smartrecruiters.com/AccorHotel/744000162563421",
       "posted_date": "2026-11-19",
+      "source": "smartrecruiters"
+    },
+    {
+      "id": "sr-744000166830479",
+      "company": "Accor",
+      "company_id": "accor",
+      "title": "Fairmont Gold Executive Lounge Supervisor",
+      "location": "Washington, Dc, Us",
+      "state": "DC",
+      "sector": "Hospitality & Services",
+      "seniority": "Mid-level",
+      "url": "https://jobs.smartrecruiters.com/AccorHotel/744000166830479",
+      "posted_date": "2026-12-13",
       "source": "smartrecruiters"
     },
     {
@@ -263,32 +276,6 @@
       "source": "manual_link"
     },
     {
-      "id": "engie-72589-DC",
-      "company": "Engie",
-      "company_id": "engie",
-      "title": "Construction Management Senior",
-      "location": "Washington, DC",
-      "state": "DC",
-      "sector": "Energy & Environment",
-      "seniority": "Manager",
-      "url": "https://jobs.engie.com/search/?q=Construction%20Management%20Senior",
-      "posted_date": "",
-      "source": "engie"
-    },
-    {
-      "id": "engie-74153-DC",
-      "company": "Engie",
-      "company_id": "engie",
-      "title": "Contracts Analyst Senior",
-      "location": "Washington, DC",
-      "state": "DC",
-      "sector": "Energy & Environment",
-      "seniority": "Senior",
-      "url": "https://jobs.engie.com/search/?q=Contracts%20Analyst%20Senior",
-      "posted_date": "",
-      "source": "engie"
-    },
-    {
       "id": "engie-73185-DC",
       "company": "Engie",
       "company_id": "engie",
@@ -406,6 +393,19 @@
       "source": "engie"
     },
     {
+      "id": "engie-74233-DC",
+      "company": "Engie",
+      "company_id": "engie",
+      "title": "Project Development Advisor",
+      "location": "Remote (DC)",
+      "state": "DC",
+      "sector": "Energy & Environment",
+      "seniority": "Mid-level",
+      "url": "https://jobs.engie.com/search/?q=Project%20Development%20Advisor",
+      "posted_date": "",
+      "source": "engie"
+    },
+    {
       "id": "engie-74542-DC",
       "company": "Engie",
       "company_id": "engie",
@@ -415,6 +415,19 @@
       "sector": "Energy & Environment",
       "seniority": "Manager",
       "url": "https://jobs.engie.com/search/?q=Project%20Management%20II_EGPM1H",
+      "posted_date": "",
+      "source": "engie"
+    },
+    {
+      "id": "engie-75379-DC",
+      "company": "Engie",
+      "company_id": "engie",
+      "title": "Project Management Manager_EGPM1M",
+      "location": "Washington, DC",
+      "state": "DC",
+      "sector": "Energy & Environment",
+      "seniority": "Manager",
+      "url": "https://jobs.engie.com/search/?q=Project%20Management%20Manager_EGPM1M",
       "posted_date": "",
       "source": "engie"
     },
@@ -636,6 +649,19 @@
       "sector": "Energy & Environment",
       "seniority": "Mid-level",
       "url": "https://jobs.engie.com/search/?q=Project%20Coord%20Analyst%20II_ENPC1H",
+      "posted_date": "",
+      "source": "engie"
+    },
+    {
+      "id": "engie-74233-MD",
+      "company": "Engie",
+      "company_id": "engie",
+      "title": "Project Development Advisor",
+      "location": "Remote (MD)",
+      "state": "MD",
+      "sector": "Energy & Environment",
+      "seniority": "Mid-level",
+      "url": "https://jobs.engie.com/search/?q=Project%20Development%20Advisor",
       "posted_date": "",
       "source": "engie"
     },
@@ -1199,6 +1225,19 @@
       "source": "indeed"
     },
     {
+      "id": "jsp-transdev-in-ad3e9f6f981d9556",
+      "company": "Transdev",
+      "company_id": "transdev",
+      "title": "CDL Bus Driver - BWI Airport",
+      "location": "Baltimore, MD",
+      "state": "MD",
+      "sector": "Transportation & Logistics",
+      "seniority": "Mid-level",
+      "url": "https://transdevna.jobs/572CA88C308E463098CCFEFA20C6834B/job?vs=1554&utm_source=Indeed-DE&utm_medium=Job+Aggregator&utm_campaign=Indeed",
+      "posted_date": "2026-03-05",
+      "source": "indeed"
+    },
+    {
       "id": "jsp-transdev-in-a8ddfeb04a0ebc82",
       "company": "Transdev",
       "company_id": "transdev",
@@ -1209,19 +1248,6 @@
       "seniority": "Mid-level",
       "url": "https://transdevna.jobs/B0DB6EF837434A318B6D6251499D9CA5/job?vs=1554&utm_source=Indeed-DE&utm_medium=Job+Aggregator&utm_campaign=Indeed",
       "posted_date": "2026-03-05",
-      "source": "indeed"
-    },
-    {
-      "id": "jsp-transdev-in-192152df30eaa237",
-      "company": "Transdev",
-      "company_id": "transdev",
-      "title": "CDL Driver",
-      "location": "Silver Spring, MD",
-      "state": "MD",
-      "sector": "Transportation & Logistics",
-      "seniority": "Mid-level",
-      "url": "https://transdevna.jobs/244C239E14F04806AACAFA100CED71E8/job?vs=1554&utm_source=Indeed-DE&utm_medium=Job+Aggregator&utm_campaign=Indeed",
-      "posted_date": "2026-10-06",
       "source": "indeed"
     },
     {
@@ -1394,6 +1420,19 @@
       "source": "indeed"
     },
     {
+      "id": "jsp-transdev-in-b66e876b590680e5",
+      "company": "Transdev",
+      "company_id": "transdev",
+      "title": "Part Time CDL Driver",
+      "location": "Silver Spring, MD",
+      "state": "MD",
+      "sector": "Transportation & Logistics",
+      "seniority": "Mid-level",
+      "url": "https://transdevna.jobs/7AD4DAB3FC654D01B43D4CD2F3008966/job?vs=1554&utm_source=Indeed-DE&utm_medium=Job+Aggregator&utm_campaign=Indeed",
+      "posted_date": "2026-07-21",
+      "source": "indeed"
+    },
+    {
       "id": "jsp-transdev-in-ae479ae9aa52beee",
       "company": "Transdev",
       "company_id": "transdev",
@@ -1443,6 +1482,19 @@
       "seniority": "Mid-level",
       "url": "https://transdevna.jobs/3F76E5E823C743E68ECCC24EFDFB144D/job?vs=1554&utm_source=Indeed-DE&utm_medium=Job+Aggregator&utm_campaign=Indeed",
       "posted_date": "2026-12-01",
+      "source": "indeed"
+    },
+    {
+      "id": "jsp-transdev-in-3aef9aa8009950ce",
+      "company": "Transdev",
+      "company_id": "transdev",
+      "title": "Safety Manager",
+      "location": "Baltimore, MD",
+      "state": "MD",
+      "sector": "Transportation & Logistics",
+      "seniority": "Manager",
+      "url": "https://transdevna.jobs/5F2FD029C95540B49067739340B9485D/job?vs=1554&utm_source=Indeed-DE&utm_medium=Job+Aggregator&utm_campaign=Indeed",
+      "posted_date": "2026-08-18",
       "source": "indeed"
     },
     {
@@ -1524,7 +1576,7 @@
       "source": "indeed"
     },
     {
-      "id": "jsp-transdev-in-f1b974406ae54408",
+      "id": "jsp-transdev-in-5254cbca9306df99",
       "company": "Transdev",
       "company_id": "transdev",
       "title": "Utility Worker - Baltimore MTA",
@@ -1532,7 +1584,7 @@
       "state": "MD",
       "sector": "Transportation & Logistics",
       "seniority": "Mid-level",
-      "url": "https://transdevna.jobs/8F0E540C35E047CCAA218D9DB74B22B7/job?vs=1554&utm_source=Indeed-DE&utm_medium=Job+Aggregator&utm_campaign=Indeed",
+      "url": "https://transdevna.jobs/BDF2CDA4585C451D88394F3B18EE9BF6/job?vs=1554&utm_source=Indeed-DE&utm_medium=Job+Aggregator&utm_campaign=Indeed",
       "posted_date": "2026-09-23",
       "source": "indeed"
     },
@@ -1862,16 +1914,16 @@
       "source": "indeed"
     },
     {
-      "id": "jsp-addev-materials-in-1a098b6aa1ed27b2",
+      "id": "jsp-addev-materials-in-d7eb24df35523753",
       "company": "Addev Materials",
       "company_id": "addev-materials",
-      "title": "Machine Operator - 1st Shift!",
+      "title": "Machine Operator",
       "location": "Glenshaw, PA",
       "state": "PA",
       "sector": "Manufacturing & Materials",
       "seniority": "Mid-level",
-      "url": "https://recruitingbypaycor.com/career/JobIntroduction.action?id=8a7887b2a0f424b101a0ffebbfc56180&source=Indeed+Free",
-      "posted_date": "2026-10-05",
+      "url": "https://www.indeed.com/viewjob?jk=d7eb24df35523753",
+      "posted_date": "2026-12-01",
       "source": "indeed"
     },
     {
@@ -2236,6 +2288,19 @@
       "seniority": "Manager",
       "url": "https://forvis.avature.net/experiencedcareers/JobDetail/Client-Acquisition-Enablement-Technology-Senior-Manager/15793",
       "posted_date": "2026-11-10",
+      "source": "indeed"
+    },
+    {
+      "id": "jsp-mazars-in-50c4ba5dc46d9a85",
+      "company": "Forvis Mazars",
+      "company_id": "mazars",
+      "title": "Compensation Senior Manager",
+      "location": "Fort Washington, PA",
+      "state": "PA",
+      "sector": "Consulting & Professional Services",
+      "seniority": "Manager",
+      "url": "https://forvis.avature.net/experiencedcareers/JobDetail/Compensation-Senior-Manager/15628",
+      "posted_date": "2026-10-13",
       "source": "indeed"
     },
     {
@@ -3006,6 +3071,19 @@
       "source": "indeed"
     },
     {
+      "id": "jsp-transdev-in-171f7303d0177ad0",
+      "company": "Transdev",
+      "company_id": "transdev",
+      "title": "Fleet Auto Mechanic - Level B",
+      "location": "Allentown, PA",
+      "state": "PA",
+      "sector": "Transportation & Logistics",
+      "seniority": "Mid-level",
+      "url": "https://transdevna.jobs/FDBA4EFB221D42DDA59329DA245EE4DF/job?vs=1554&utm_source=Indeed-DE&utm_medium=Job+Aggregator&utm_campaign=Indeed",
+      "posted_date": "2026-11-26",
+      "source": "indeed"
+    },
+    {
       "id": "jsp-transdev-in-c1722fd70484bcc4",
       "company": "Transdev",
       "company_id": "transdev",
@@ -3029,6 +3107,19 @@
       "seniority": "Mid-level",
       "url": "https://transdevna.jobs/223FAB06AA014B708DB32A13D10102C6/job?vs=1554&utm_source=Indeed-DE&utm_medium=Job+Aggregator&utm_campaign=Indeed",
       "posted_date": "2026-11-03",
+      "source": "indeed"
+    },
+    {
+      "id": "jsp-transdev-in-7791016c439efc08",
+      "company": "Transdev",
+      "company_id": "transdev",
+      "title": "Non CDL Driver",
+      "location": "Allentown, PA",
+      "state": "PA",
+      "sector": "Transportation & Logistics",
+      "seniority": "Mid-level",
+      "url": "https://transdevna.jobs/9B682AE23EA1428D8B419E0342C74E92/job?vs=1554&utm_source=Indeed-DE&utm_medium=Job+Aggregator&utm_campaign=Indeed",
+      "posted_date": "2026-03-01",
       "source": "indeed"
     },
     {
@@ -3068,6 +3159,19 @@
       "seniority": "Mid-level",
       "url": "https://transdevna.jobs/F6333FBC7EE84214A0D990D887610B07/job?vs=1554&utm_source=Indeed-DE&utm_medium=Job+Aggregator&utm_campaign=Indeed",
       "posted_date": "2026-11-05",
+      "source": "indeed"
+    },
+    {
+      "id": "jsp-transdev-in-bfc71ff0e3783bcd",
+      "company": "Transdev",
+      "company_id": "transdev",
+      "title": "Road Supervisor",
+      "location": "Philadelphia, PA",
+      "state": "PA",
+      "sector": "Transportation & Logistics",
+      "seniority": "Mid-level",
+      "url": "https://transdevna.jobs/111BA039AFB040FAB99BECD83507287F/job?vs=1554&utm_source=Indeed-DE&utm_medium=Job+Aggregator&utm_campaign=Indeed",
+      "posted_date": "2026-12-13",
       "source": "indeed"
     },
     {
@@ -5034,7 +5138,7 @@
       "source": "indeed"
     },
     {
-      "id": "jsp-transdev-in-e6a55bf6e46f2429",
+      "id": "jsp-transdev-in-a55c98c64b350b92",
       "company": "Transdev",
       "company_id": "transdev",
       "title": "Light Duty Mechanic",
@@ -5042,8 +5146,8 @@
       "state": "VA",
       "sector": "Transportation & Logistics",
       "seniority": "Mid-level",
-      "url": "https://transdevna.jobs/5449A0FBA43E440D8BA9F5CCC37471CB/job?vs=1554&utm_source=Indeed-DE&utm_medium=Job+Aggregator&utm_campaign=Indeed",
-      "posted_date": "2026-12-02",
+      "url": "https://transdevna.jobs/749659A756634212BCB727B8B66E2FA1/job?vs=1554&utm_source=Indeed-DE&utm_medium=Job+Aggregator&utm_campaign=Indeed",
+      "posted_date": "2026-12-09",
       "source": "indeed"
     },
     {
