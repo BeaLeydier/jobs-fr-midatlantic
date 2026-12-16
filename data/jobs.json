@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-15T01:25:03.193002+00:00",
-  "total": 449,
+  "last_updated": "2026-12-16T02:16:50.578634+00:00",
+  "total": 448,
   "jobs": [
     {
       "id": "sr-744000159225009",
@@ -289,15 +289,15 @@
       "source": "engie"
     },
     {
-      "id": "engie-73185-DC",
+      "id": "engie-74153-DC",
       "company": "Engie",
       "company_id": "engie",
-      "title": "Electrical Distribution Sup",
+      "title": "Contracts Analyst Senior",
       "location": "Washington, DC",
       "state": "DC",
       "sector": "Energy & Environment",
-      "seniority": "Mid-level",
-      "url": "https://jobs.engie.com/search/?q=Electrical%20Distribution%20Sup",
+      "seniority": "Senior",
+      "url": "https://jobs.engie.com/search/?q=Contracts%20Analyst%20Senior",
       "posted_date": "",
       "source": "engie"
     },
@@ -328,32 +328,6 @@
       "source": "engie"
     },
     {
-      "id": "engie-73916-DC",
-      "company": "Engie",
-      "company_id": "engie",
-      "title": "Intern - Georgetown University",
-      "location": "Washington, DC",
-      "state": "DC",
-      "sector": "Energy & Environment",
-      "seniority": "Internship",
-      "url": "https://jobs.engie.com/search/?q=Intern%20-%20Georgetown%20University",
-      "posted_date": "",
-      "source": "engie"
-    },
-    {
-      "id": "engie-73919-DC",
-      "company": "Engie",
-      "company_id": "engie",
-      "title": "Intern_PTIN5C",
-      "location": "Washington, DC",
-      "state": "DC",
-      "sector": "Energy & Environment",
-      "seniority": "Mid-level",
-      "url": "https://jobs.engie.com/search/?q=Intern_PTIN5C",
-      "posted_date": "",
-      "source": "engie"
-    },
-    {
       "id": "engie-72177-DC",
       "company": "Engie",
       "company_id": "engie",
@@ -367,7 +341,7 @@
       "source": "engie"
     },
     {
-      "id": "engie-72590-DC",
+      "id": "engie-74883-DC",
       "company": "Engie",
       "company_id": "engie",
       "title": "Project Coord Analyst",
@@ -393,6 +367,19 @@
       "source": "engie"
     },
     {
+      "id": "engie-74233-DC",
+      "company": "Engie",
+      "company_id": "engie",
+      "title": "Project Development Advisor",
+      "location": "Remote (DC)",
+      "state": "DC",
+      "sector": "Energy & Environment",
+      "seniority": "Mid-level",
+      "url": "https://jobs.engie.com/search/?q=Project%20Development%20Advisor",
+      "posted_date": "",
+      "source": "engie"
+    },
+    {
       "id": "engie-74542-DC",
       "company": "Engie",
       "company_id": "engie",
@@ -402,19 +389,6 @@
       "sector": "Energy & Environment",
       "seniority": "Manager",
       "url": "https://jobs.engie.com/search/?q=Project%20Management%20II_EGPM1H",
-      "posted_date": "",
-      "source": "engie"
-    },
-    {
-      "id": "engie-75895-DC",
-      "company": "Engie",
-      "company_id": "engie",
-      "title": "Project Management Senior_EGPM1I",
-      "location": "Washington, DC",
-      "state": "DC",
-      "sector": "Energy & Environment",
-      "seniority": "Manager",
-      "url": "https://jobs.engie.com/search/?q=Project%20Management%20Senior_EGPM1I",
       "posted_date": "",
       "source": "engie"
     },
@@ -623,6 +597,19 @@
       "sector": "Energy & Environment",
       "seniority": "Mid-level",
       "url": "https://jobs.engie.com/search/?q=Project%20Coord%20Analyst%20II_ENPC1H",
+      "posted_date": "",
+      "source": "engie"
+    },
+    {
+      "id": "engie-74233-MD",
+      "company": "Engie",
+      "company_id": "engie",
+      "title": "Project Development Advisor",
+      "location": "Remote (MD)",
+      "state": "MD",
+      "sector": "Energy & Environment",
+      "seniority": "Mid-level",
+      "url": "https://jobs.engie.com/search/?q=Project%20Development%20Advisor",
       "posted_date": "",
       "source": "engie"
     },
@@ -844,6 +831,19 @@
       "sector": "Industrial Distribution",
       "seniority": "Manager",
       "url": "https://career.sonepar.com/job/Upper-Marlboro-Commodity-Product-Manager-MD-20774/1456207533/",
+      "posted_date": "",
+      "source": "j2w"
+    },
+    {
+      "id": "j2w-career-1466505133",
+      "company": "Sonepar",
+      "company_id": "sonepar",
+      "title": "Counter Sales Representative - White Plains",
+      "location": "White Plains, MD",
+      "state": "MD",
+      "sector": "Industrial Distribution",
+      "seniority": "Mid-level",
+      "url": "https://career.sonepar.com/job/White-Plains-Counter-Sales-Representative-White-Plains-MD-20695/1466505133/",
       "posted_date": "",
       "source": "j2w"
     },
@@ -1160,16 +1160,16 @@
       "source": "indeed"
     },
     {
-      "id": "jsp-transdev-in-a51d23972cce71b3",
+      "id": "jsp-transdev-in-db0d55c61093e97b",
       "company": "Transdev",
       "company_id": "transdev",
       "title": "Automotive Technician",
-      "location": "Rockville, MD",
+      "location": "Elkton, MD",
       "state": "MD",
       "sector": "Transportation & Logistics",
       "seniority": "Mid-level",
-      "url": "https://transdevna.jobs/3EB409CFD0D24E1C96907380E4721DC2/job?vs=1554&utm_source=Indeed-DE&utm_medium=Job+Aggregator&utm_campaign=Indeed",
-      "posted_date": "2026-12-09",
+      "url": "https://transdevna.jobs/74050E56ED0D4C7A8279AB874020C15A/job?vs=1554&utm_source=Indeed-DE&utm_medium=Job+Aggregator&utm_campaign=Indeed",
+      "posted_date": "2026-07-29",
       "source": "indeed"
     },
     {
@@ -1209,6 +1209,19 @@
       "seniority": "Mid-level",
       "url": "https://transdevna.jobs/B0DB6EF837434A318B6D6251499D9CA5/job?vs=1554&utm_source=Indeed-DE&utm_medium=Job+Aggregator&utm_campaign=Indeed",
       "posted_date": "2026-03-05",
+      "source": "indeed"
+    },
+    {
+      "id": "jsp-transdev-in-192152df30eaa237",
+      "company": "Transdev",
+      "company_id": "transdev",
+      "title": "CDL Driver",
+      "location": "Silver Spring, MD",
+      "state": "MD",
+      "sector": "Transportation & Logistics",
+      "seniority": "Mid-level",
+      "url": "https://transdevna.jobs/244C239E14F04806AACAFA100CED71E8/job?vs=1554&utm_source=Indeed-DE&utm_medium=Job+Aggregator&utm_campaign=Indeed",
+      "posted_date": "2026-10-06",
       "source": "indeed"
     },
     {
@@ -1261,19 +1274,6 @@
       "seniority": "Mid-level",
       "url": "https://transdevna.jobs/3D2C1A9EE6504A2E915C6249228DD3F7/job?vs=1554&utm_source=Indeed-DE&utm_medium=Job+Aggregator&utm_campaign=Indeed",
       "posted_date": "2026-05-22",
-      "source": "indeed"
-    },
-    {
-      "id": "jsp-transdev-in-e8b73b5ebf26ff25",
-      "company": "Transdev",
-      "company_id": "transdev",
-      "title": "HR Generalist",
-      "location": "Capitol Heights, MD",
-      "state": "MD",
-      "sector": "Transportation & Logistics",
-      "seniority": "Mid-level",
-      "url": "https://transdevna.jobs/C1E8C73E90B0487A8EF0E60AA8678586/job?vs=1554&utm_source=Indeed-DE&utm_medium=Job+Aggregator&utm_campaign=Indeed",
-      "posted_date": "2026-11-26",
       "source": "indeed"
     },
     {
@@ -1381,19 +1381,6 @@
       "source": "indeed"
     },
     {
-      "id": "jsp-transdev-in-b66e876b590680e5",
-      "company": "Transdev",
-      "company_id": "transdev",
-      "title": "Part Time CDL Driver",
-      "location": "Silver Spring, MD",
-      "state": "MD",
-      "sector": "Transportation & Logistics",
-      "seniority": "Mid-level",
-      "url": "https://transdevna.jobs/7AD4DAB3FC654D01B43D4CD2F3008966/job?vs=1554&utm_source=Indeed-DE&utm_medium=Job+Aggregator&utm_campaign=Indeed",
-      "posted_date": "2026-07-21",
-      "source": "indeed"
-    },
-    {
       "id": "jsp-transdev-in-ae479ae9aa52beee",
       "company": "Transdev",
       "company_id": "transdev",
@@ -1443,19 +1430,6 @@
       "seniority": "Mid-level",
       "url": "https://transdevna.jobs/3F76E5E823C743E68ECCC24EFDFB144D/job?vs=1554&utm_source=Indeed-DE&utm_medium=Job+Aggregator&utm_campaign=Indeed",
       "posted_date": "2026-12-01",
-      "source": "indeed"
-    },
-    {
-      "id": "jsp-transdev-in-3aef9aa8009950ce",
-      "company": "Transdev",
-      "company_id": "transdev",
-      "title": "Safety Manager",
-      "location": "Baltimore, MD",
-      "state": "MD",
-      "sector": "Transportation & Logistics",
-      "seniority": "Manager",
-      "url": "https://transdevna.jobs/5F2FD029C95540B49067739340B9485D/job?vs=1554&utm_source=Indeed-DE&utm_medium=Job+Aggregator&utm_campaign=Indeed",
-      "posted_date": "2026-08-18",
       "source": "indeed"
     },
     {
@@ -1511,7 +1485,7 @@
       "source": "indeed"
     },
     {
-      "id": "jsp-transdev-in-b95b798a3edf5642",
+      "id": "jsp-transdev-in-37446f6faea04ed3",
       "company": "Transdev",
       "company_id": "transdev",
       "title": "Technician I - MTA Lombard/Sisson",
@@ -1519,7 +1493,7 @@
       "state": "MD",
       "sector": "Transportation & Logistics",
       "seniority": "Mid-level",
-      "url": "https://transdevna.jobs/6C0CD0218171422EA22AEA335CF76932/job?vs=1554&utm_source=Indeed-DE&utm_medium=Job+Aggregator&utm_campaign=Indeed",
+      "url": "https://transdevna.jobs/683439330EDD48A1AAAF71D75FC8CBF4/job?vs=1554&utm_source=Indeed-DE&utm_medium=Job+Aggregator&utm_campaign=Indeed",
       "posted_date": "2026-09-23",
       "source": "indeed"
     },
@@ -1823,19 +1797,6 @@
       "source": "smartrecruiters"
     },
     {
-      "id": "sr-744000158782750",
-      "company": "Accor",
-      "company_id": "accor",
-      "title": "Sales & Catering Coordinator ",
-      "location": "Philadelphia, Pa, Us",
-      "state": "PA",
-      "sector": "Hospitality & Services",
-      "seniority": "Mid-level",
-      "url": "https://jobs.smartrecruiters.com/AccorHotel/744000158782750",
-      "posted_date": "2026-10-30",
-      "source": "smartrecruiters"
-    },
-    {
       "id": "sr-744000160931290",
       "company": "Accor",
       "company_id": "accor",
@@ -1875,16 +1836,16 @@
       "source": "indeed"
     },
     {
-      "id": "jsp-addev-materials-in-d7eb24df35523753",
+      "id": "jsp-addev-materials-in-1a098b6aa1ed27b2",
       "company": "Addev Materials",
       "company_id": "addev-materials",
-      "title": "Machine Operator",
+      "title": "Machine Operator - 1st Shift!",
       "location": "Glenshaw, PA",
       "state": "PA",
       "sector": "Manufacturing & Materials",
       "seniority": "Mid-level",
-      "url": "https://www.indeed.com/viewjob?jk=d7eb24df35523753",
-      "posted_date": "2026-12-01",
+      "url": "https://recruitingbypaycor.com/career/JobIntroduction.action?id=8a7887b2a0f424b101a0ffebbfc56180&source=Indeed+Free",
+      "posted_date": "2026-10-05",
       "source": "indeed"
     },
     {
@@ -2005,15 +1966,15 @@
       "source": "j2w"
     },
     {
-      "id": "j2w-jobs-1446531933",
+      "id": "j2w-jobs-1466459233",
       "company": "Arkema",
       "company_id": "arkema",
-      "title": "Production Operator",
+      "title": "Quality Improvement Specialist",
       "location": "Birdsboro, Pa, United States",
       "state": "PA",
       "sector": "Industrials & Chemicals",
       "seniority": "Mid-level",
-      "url": "https://jobs.arkema.com/job/Birdsboro-Production-Operator-Job-PA/1446531933/",
+      "url": "https://jobs.arkema.com/job/Birdsboro-Quality-Improvement-Specialist-Job-PA/1466459233/",
       "posted_date": "",
       "source": "j2w"
     },
@@ -2236,6 +2197,19 @@
       "seniority": "Mid-level",
       "url": "https://forvis.avature.net/experiencedcareers/JobDetail/Business-Development-Executive-Pittsburgh/15905",
       "posted_date": "2026-11-25",
+      "source": "indeed"
+    },
+    {
+      "id": "jsp-mazars-in-26d09ef0e54efbd9",
+      "company": "Forvis Mazars",
+      "company_id": "mazars",
+      "title": "Director, Enterprise Records Disposition eDiscovery",
+      "location": "Fort Washington, PA",
+      "state": "PA",
+      "sector": "Consulting & Professional Services",
+      "seniority": "Director/VP",
+      "url": "https://forvis.avature.net/experiencedcareers/JobDetail/Director-Enterprise-Records-Disposition-eDiscovery/15645",
+      "posted_date": "2026-10-09",
       "source": "indeed"
     },
     {
@@ -2499,6 +2473,19 @@
       "source": "indeed"
     },
     {
+      "id": "jsp-snf-in-477a0604f604ec3a",
+      "company": "SNF",
+      "company_id": "snf",
+      "title": "Production Operator - I",
+      "location": "Lock Haven, PA",
+      "state": "PA",
+      "sector": "Industrials & Chemicals",
+      "seniority": "Mid-level",
+      "url": "https://uscareers.snf.com/jobs/2220/job?utm_source=indeed_integration&iis=Job%20Board&iisn=Indeed&indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f",
+      "posted_date": "2026-08-29",
+      "source": "indeed"
+    },
+    {
       "id": "jsp-snf-in-b17a1a0091cf993a",
       "company": "SNF",
       "company_id": "snf",
@@ -2681,6 +2668,19 @@
       "source": "indeed"
     },
     {
+      "id": "jsp-schneider-electric-in-4dc5d9b130d96555",
+      "company": "Schneider Electric",
+      "company_id": "schneider-electric",
+      "title": "Quality Engineer",
+      "location": "Middletown, PA",
+      "state": "PA",
+      "sector": "Technology & Energy",
+      "seniority": "Mid-level",
+      "url": "https://careers.se.com/jobs/153560/job?utm_source=indeed_integration&iis=Job%20Board&iisn=Indeed&indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f",
+      "posted_date": "2026-12-15",
+      "source": "indeed"
+    },
+    {
       "id": "jsp-schneider-electric-in-a39221ca1656e00c",
       "company": "Schneider Electric",
       "company_id": "schneider-electric",
@@ -2807,6 +2807,19 @@
       "sector": "Industrial Distribution",
       "seniority": "Mid-level",
       "url": "https://career.sonepar.com/job/York-Cross-Dock-Supervisor-PA-17402/1456172533/",
+      "posted_date": "",
+      "source": "j2w"
+    },
+    {
+      "id": "j2w-career-1466488733",
+      "company": "Sonepar",
+      "company_id": "sonepar",
+      "title": "Driver- Bethlehem, PA",
+      "location": "Bethlehem, PA",
+      "state": "PA",
+      "sector": "Industrial Distribution",
+      "seniority": "Mid-level",
+      "url": "https://career.sonepar.com/job/Bethlehem-Driver-Bethlehem%2C-PA-PA-18017/1466488733/",
       "posted_date": "",
       "source": "j2w"
     },
@@ -3019,19 +3032,6 @@
       "source": "indeed"
     },
     {
-      "id": "jsp-transdev-in-7791016c439efc08",
-      "company": "Transdev",
-      "company_id": "transdev",
-      "title": "Non CDL Driver",
-      "location": "Allentown, PA",
-      "state": "PA",
-      "sector": "Transportation & Logistics",
-      "seniority": "Mid-level",
-      "url": "https://transdevna.jobs/9B682AE23EA1428D8B419E0342C74E92/job?vs=1554&utm_source=Indeed-DE&utm_medium=Job+Aggregator&utm_campaign=Indeed",
-      "posted_date": "2026-03-01",
-      "source": "indeed"
-    },
-    {
       "id": "jsp-transdev-in-0dabe35940d0e6b3",
       "company": "Transdev",
       "company_id": "transdev",
@@ -3149,7 +3149,7 @@
       "source": "indeed"
     },
     {
-      "id": "jsp-veolia-in-221415525f5f68e6",
+      "id": "jsp-veolia-in-378593d3f99b8edc",
       "company": "Veolia",
       "company_id": "veolia",
       "title": "Account Manager - Industrial Chemicals",
@@ -3157,12 +3157,12 @@
       "state": "PA",
       "sector": "Energy & Environment",
       "seniority": "Manager",
-      "url": "https://jobs.smartrecruiters.com/VeoliaEnvironnementSA/744000157235493-account-manager-industrial-chemicals",
-      "posted_date": "2026-10-22",
+      "url": "https://jobs.smartrecruiters.com/Veolia/744000167282538-account-manager-industrial-chemicals",
+      "posted_date": "2026-12-15",
       "source": "indeed"
     },
     {
-      "id": "jsp-veolia-in-9c07900d01a5038b",
+      "id": "jsp-veolia-in-1eef63cb4ee6e8b4",
       "company": "Veolia",
       "company_id": "veolia",
       "title": "Field Service Representative (Resident)",
@@ -3170,12 +3170,12 @@
       "state": "PA",
       "sector": "Energy & Environment",
       "seniority": "Mid-level",
-      "url": "https://jobs.smartrecruiters.com/VeoliaEnvironnementSA/744000159505568-field-service-representative-resident-",
-      "posted_date": "2026-11-03",
+      "url": "https://jobs.smartrecruiters.com/Veolia/744000167135960-field-service-representative-resident-",
+      "posted_date": "2026-12-15",
       "source": "indeed"
     },
     {
-      "id": "jsp-veolia-in-6dde971137e2cd6a",
+      "id": "jsp-veolia-in-4a301682a4050e67",
       "company": "Veolia",
       "company_id": "veolia",
       "title": "Field Service Specialty Ops (Dispatchable)",
@@ -3183,12 +3183,12 @@
       "state": "PA",
       "sector": "Energy & Environment",
       "seniority": "Mid-level",
-      "url": "https://jobs.smartrecruiters.com/VeoliaEnvironnementSA/744000152756009-field-service-specialty-ops-dispatchable-",
-      "posted_date": "2026-09-16",
+      "url": "https://jobs.smartrecruiters.com/Veolia/744000167151084-field-service-specialty-ops-dispatchable-",
+      "posted_date": "2026-12-15",
       "source": "indeed"
     },
     {
-      "id": "jsp-veolia-in-01acfa9509d94b9c",
+      "id": "jsp-veolia-in-be0e1f0e815f1867",
       "company": "Veolia",
       "company_id": "veolia",
       "title": "I&C Field Service Representative - Specialty Ops",
@@ -3196,12 +3196,12 @@
       "state": "PA",
       "sector": "Energy & Environment",
       "seniority": "Mid-level",
-      "url": "https://jobs.smartrecruiters.com/VeoliaEnvironnementSA/744000151719868-i-c-field-service-representative-specialty-ops",
-      "posted_date": "2026-06-30",
+      "url": "https://jobs.smartrecruiters.com/Veolia/744000167154474-i-c-field-service-representative-specialty-ops",
+      "posted_date": "2026-12-15",
       "source": "indeed"
     },
     {
-      "id": "jsp-veolia-in-40627d784eeeb56f",
+      "id": "jsp-veolia-in-f49ad7e132c82cf8",
       "company": "Veolia",
       "company_id": "veolia",
       "title": "Lead Electrical Engineer -Water Technologies",
@@ -3209,12 +3209,12 @@
       "state": "PA",
       "sector": "Energy & Environment",
       "seniority": "Senior",
-      "url": "https://jobs.smartrecruiters.com/VeoliaEnvironnementSA/744000166292718-lead-electrical-engineer-water-technologies",
-      "posted_date": "2026-07-30",
+      "url": "https://jobs.smartrecruiters.com/Veolia/744000167129298-lead-electrical-engineer-water-technologies",
+      "posted_date": "2026-12-15",
       "source": "indeed"
     },
     {
-      "id": "jsp-veolia-in-8a56ddf5f0bd9191",
+      "id": "jsp-veolia-in-a8d0f65ade29976b",
       "company": "Veolia",
       "company_id": "veolia",
       "title": "On Site Specialist I",
@@ -3222,12 +3222,12 @@
       "state": "PA",
       "sector": "Energy & Environment",
       "seniority": "Mid-level",
-      "url": "https://jobs.smartrecruiters.com/VeoliaEnvironnementSA/744000163764478-on-site-specialist-i",
-      "posted_date": "2026-11-25",
+      "url": "https://jobs.smartrecruiters.com/Veolia/744000167179439-on-site-specialist-i",
+      "posted_date": "2026-12-15",
       "source": "indeed"
     },
     {
-      "id": "jsp-veolia-in-614868fb45dae029",
+      "id": "jsp-veolia-in-9a39e4160cf37a6b",
       "company": "Veolia",
       "company_id": "veolia",
       "title": "Project Engineer",
@@ -3235,12 +3235,12 @@
       "state": "PA",
       "sector": "Energy & Environment",
       "seniority": "Mid-level",
-      "url": "https://jobs.smartrecruiters.com/VeoliaEnvironnementSA/744000166309598-project-engineer",
-      "posted_date": "2026-11-02",
+      "url": "https://jobs.smartrecruiters.com/Veolia/744000167129848-project-engineer",
+      "posted_date": "2026-12-15",
       "source": "indeed"
     },
     {
-      "id": "jsp-veolia-in-5db54c9e0d9f6a9b",
+      "id": "jsp-veolia-in-0e076e88f30da819",
       "company": "Veolia",
       "company_id": "veolia",
       "title": "Senior Corporate Counsel",
@@ -3248,12 +3248,12 @@
       "state": "PA",
       "sector": "Energy & Environment",
       "seniority": "Senior",
-      "url": "https://jobs.smartrecruiters.com/VeoliaEnvironnementSA/744000155337958-senior-corporate-counsel-",
-      "posted_date": "2026-10-13",
+      "url": "https://jobs.smartrecruiters.com/Veolia/744000167126484-senior-corporate-counsel",
+      "posted_date": "2026-12-15",
       "source": "indeed"
     },
     {
-      "id": "jsp-veolia-in-468c0e047fedbc11",
+      "id": "jsp-veolia-in-7a77dafe8b2930ba",
       "company": "Veolia",
       "company_id": "veolia",
       "title": "System Technician I (Water/Wastewater)",
@@ -3261,8 +3261,8 @@
       "state": "PA",
       "sector": "Energy & Environment",
       "seniority": "Mid-level",
-      "url": "https://jobs.smartrecruiters.com/VeoliaEnvironnementSA/744000165139978-system-technician-i-water-wastewater-",
-      "posted_date": "2026-11-17",
+      "url": "https://jobs.smartrecruiters.com/Veolia/744000167162910-system-technician-i-water-wastewater-",
+      "posted_date": "2026-12-15",
       "source": "indeed"
     },
     {
@@ -3279,7 +3279,7 @@
       "source": "indeed"
     },
     {
-      "id": "jsp-veolia-in-da0271431527c996",
+      "id": "jsp-veolia-in-a7d4cd4517406816",
       "company": "Veolia",
       "company_id": "veolia",
       "title": "Water Distribution Assistant Superintendent",
@@ -3287,12 +3287,12 @@
       "state": "PA",
       "sector": "Energy & Environment",
       "seniority": "Mid-level",
-      "url": "https://jobs.smartrecruiters.com/VeoliaEnvironnementSA/744000165278353-water-distribution-assistant-superintendent",
-      "posted_date": "2026-12-02",
+      "url": "https://jobs.smartrecruiters.com/Veolia/744000167139609-water-distribution-assistant-superintendent",
+      "posted_date": "2026-12-15",
       "source": "indeed"
     },
     {
-      "id": "jsp-veolia-in-6cbd2513f5fc6d52",
+      "id": "jsp-veolia-in-cff77d09f919995e",
       "company": "Veolia",
       "company_id": "veolia",
       "title": "Water Production Manager",
@@ -3300,8 +3300,8 @@
       "state": "PA",
       "sector": "Energy & Environment",
       "seniority": "Manager",
-      "url": "https://jobs.smartrecruiters.com/VeoliaEnvironnementSA/744000165298668-water-production-manager",
-      "posted_date": "2026-10-21",
+      "url": "https://jobs.smartrecruiters.com/Veolia/744000167158040-water-production-manager",
+      "posted_date": "2026-12-15",
       "source": "indeed"
     },
     {
@@ -3432,6 +3432,19 @@
       "seniority": "Manager",
       "url": "https://apply.workable.com/j/A81A669B58",
       "posted_date": "2026-06-04",
+      "source": "indeed"
+    },
+    {
+      "id": "jsp-capgemini-in-d55422adeec8732c",
+      "company": "Capgemini",
+      "company_id": "capgemini",
+      "title": "Senior PHY Systems Engineer (5G NTN)",
+      "location": "Tysons, VA",
+      "state": "VA",
+      "sector": "Technology & IT",
+      "seniority": "Senior",
+      "url": "https://capgemini.talentnet.community/jobs/8df870ec-360f-43ee-9e1c-ceb9c8eb20c7",
+      "posted_date": "2026-12-15",
       "source": "indeed"
     },
     {
@@ -3851,19 +3864,6 @@
       "source": "icims"
     },
     {
-      "id": "ic-careers-framatome-jobs-3424-engineering-supervisor-2c-thermal-mechanics-job",
-      "company": "Framatome",
-      "company_id": "framatome",
-      "title": "Engineering Supervisor, Thermal-Mechanics",
-      "location": "Lynchburg, VA",
-      "state": "VA",
-      "sector": "Energy & Environment",
-      "seniority": "Mid-level",
-      "url": "https://careers-framatome.icims.com/jobs/3424/engineering-supervisor%2c-thermal-mechanics/job",
-      "posted_date": "",
-      "source": "icims"
-    },
-    {
       "id": "ic-careers-framatome-jobs-3507-experienced-relap-safety-analysis-engineer-job",
       "company": "Framatome",
       "company_id": "framatome",
@@ -4059,6 +4059,19 @@
       "source": "icims"
     },
     {
+      "id": "ic-careers-framatome-jobs-3422-principal-software-engineer-job",
+      "company": "Framatome",
+      "company_id": "framatome",
+      "title": "Principal Software Engineer",
+      "location": "Lynchburg, VA",
+      "state": "VA",
+      "sector": "Energy & Environment",
+      "seniority": "Lead/Principal",
+      "url": "https://careers-framatome.icims.com/jobs/3422/principal-software-engineer/job",
+      "posted_date": "",
+      "source": "icims"
+    },
+    {
       "id": "ic-careers-framatome-jobs-3511-product-manager-job",
       "company": "Framatome",
       "company_id": "framatome",
@@ -4198,6 +4211,19 @@
       "sector": "Energy & Environment",
       "seniority": "Lead/Principal",
       "url": "https://careers-framatome.icims.com/jobs/3479/thermal-hydraulic-analysis%2c-principal-engineer/job",
+      "posted_date": "",
+      "source": "icims"
+    },
+    {
+      "id": "ic-uscareers-idemia-jobs-8701-business-operations-and-leadership-internship-job",
+      "company": "IDEMIA",
+      "company_id": "idemia",
+      "title": "Business Operations and Leadership Internship",
+      "location": "Us-Reston | Us-Mn-Eden Prairie",
+      "state": "VA",
+      "sector": "Technology & Security",
+      "seniority": "Internship",
+      "url": "https://uscareers-idemia.icims.com/jobs/8701/business-operations-and-leadership-internship/job",
       "posted_date": "",
       "source": "icims"
     },
@@ -4423,19 +4449,6 @@
       "source": "indeed"
     },
     {
-      "id": "jsp-schneider-electric-in-492f0fda77e8fb64",
-      "company": "Schneider Electric",
-      "company_id": "schneider-electric",
-      "title": "Field Service Representative",
-      "location": "Richmond, VA",
-      "state": "VA",
-      "sector": "Technology & Energy",
-      "seniority": "Mid-level",
-      "url": "https://careers.se.com/jobs/124358/job?utm_source=indeed_integration&iis=Job%20Board&iisn=Indeed&indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f",
-      "posted_date": "2026-06-23",
-      "source": "indeed"
-    },
-    {
       "id": "jsp-schneider-electric-in-5eae7e0e56f4a86f",
       "company": "Schneider Electric",
       "company_id": "schneider-electric",
@@ -4498,6 +4511,19 @@
       "seniority": "Mid-level",
       "url": "https://careers.se.com/jobs/130757/job?utm_source=indeed_integration&iis=Job%20Board&iisn=Indeed&indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f",
       "posted_date": "2026-08-11",
+      "source": "indeed"
+    },
+    {
+      "id": "jsp-schneider-electric-in-d8afafb156bc401a",
+      "company": "Schneider Electric",
+      "company_id": "schneider-electric",
+      "title": "Field Service Representative I",
+      "location": "Ashburn, VA",
+      "state": "VA",
+      "sector": "Technology & Energy",
+      "seniority": "Mid-level",
+      "url": "https://careers.se.com/jobs/113326/job?utm_source=indeed_integration&iis=Job%20Board&iisn=Indeed&indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f",
+      "posted_date": "2026-10-07",
       "source": "indeed"
     },
     {
@@ -4660,12 +4686,12 @@
       "id": "j2w-career-1463534433",
       "company": "Sonepar",
       "company_id": "sonepar",
-      "title": "Counter Sales Representative II",
+      "title": "Counter Sales Representative - Alexandria",
       "location": "Alexandria, VA",
       "state": "VA",
       "sector": "Industrial Distribution",
       "seniority": "Mid-level",
-      "url": "https://career.sonepar.com/job/Alexandria-Counter-Sales-Representative-II-VA-22312/1463534433/",
+      "url": "https://career.sonepar.com/job/Alexandria-Counter-Sales-Representative-Alexandria-VA-22312/1463534433/",
       "posted_date": "",
       "source": "j2w"
     },
@@ -4673,12 +4699,12 @@
       "id": "j2w-career-1462661533",
       "company": "Sonepar",
       "company_id": "sonepar",
-      "title": "Counter Sales Representative II",
+      "title": "Counter Sales Representative - Richmond",
       "location": "Richmond, VA",
       "state": "VA",
       "sector": "Industrial Distribution",
       "seniority": "Mid-level",
-      "url": "https://career.sonepar.com/job/Richmond-Counter-Sales-Representative-II-VA-23236/1462661533/",
+      "url": "https://career.sonepar.com/job/Richmond-Counter-Sales-Representative-Richmond-VA-23236/1462661533/",
       "posted_date": "",
       "source": "j2w"
     },
@@ -5073,6 +5099,19 @@
       "source": "indeed"
     },
     {
+      "id": "jsp-transdev-in-62ecbfda8094941e",
+      "company": "Transdev",
+      "company_id": "transdev",
+      "title": "Payroll Adminsitrator",
+      "location": "Herndon, VA",
+      "state": "VA",
+      "sector": "Transportation & Logistics",
+      "seniority": "Mid-level",
+      "url": "https://transdevna.jobs/B69C0F2449F44D6A87EF7AC5A8DA3747/job?vs=1554&utm_source=Indeed-DE&utm_medium=Job+Aggregator&utm_campaign=Indeed",
+      "posted_date": "2026-12-15",
+      "source": "indeed"
+    },
+    {
       "id": "jsp-transdev-in-528cbf9a7fe83302",
       "company": "Transdev",
       "company_id": "transdev",
@@ -5099,7 +5138,7 @@
       "source": "indeed"
     },
     {
-      "id": "jsp-veolia-in-f3a4d005535440b9",
+      "id": "jsp-veolia-in-39c014f87f28b4d3",
       "company": "Veolia",
       "company_id": "veolia",
       "title": "Associate E&IC Engineer",
@@ -5107,12 +5146,12 @@
       "state": "VA",
       "sector": "Energy & Environment",
       "seniority": "Mid-level",
-      "url": "https://jobs.smartrecruiters.com/VeoliaEnvironnementSA/744000166933328-associate-e-ic-engineer",
-      "posted_date": "2026-12-14",
+      "url": "https://jobs.smartrecruiters.com/Veolia/744000167183485-associate-e-ic-engineer",
+      "posted_date": "2026-12-15",
       "source": "indeed"
     },
     {
-      "id": "jsp-veolia-in-020e9ad346e61fc2",
+      "id": "jsp-veolia-in-f3ec60288da5d3bf",
       "company": "Veolia",
       "company_id": "veolia",
       "title": "Associate Mechanical Design Engineer",
@@ -5120,12 +5159,12 @@
       "state": "VA",
       "sector": "Energy & Environment",
       "seniority": "Mid-level",
-      "url": "https://jobs.smartrecruiters.com/VeoliaEnvironnementSA/744000166931832-associate-mechanical-design-engineer",
-      "posted_date": "2026-12-14",
+      "url": "https://jobs.smartrecruiters.com/Veolia/744000167128250-associate-mechanical-design-engineer",
+      "posted_date": "2026-12-15",
       "source": "indeed"
     },
     {
-      "id": "jsp-veolia-in-1daf20deea9fe3cf",
+      "id": "jsp-veolia-in-ffbe2871a553eea7",
       "company": "Veolia",
       "company_id": "veolia",
       "title": "Data Center Commissioning - Mechanical Engineer",
@@ -5133,12 +5172,12 @@
       "state": "VA",
       "sector": "Energy & Environment",
       "seniority": "Mid-level",
-      "url": "https://jobs.smartrecruiters.com/VeoliaEnvironnementSA/744000163536768-data-center-commissioning-mechanical-engineer-",
-      "posted_date": "2026-10-27",
+      "url": "https://jobs.smartrecruiters.com/Veolia/744000167162599-data-center-commissioning-mechanical-engineer-",
+      "posted_date": "2026-12-15",
       "source": "indeed"
     },
     {
-      "id": "jsp-veolia-in-40abfc4611b1bc03",
+      "id": "jsp-veolia-in-6f3db733cbbcbc64",
       "company": "Veolia",
       "company_id": "veolia",
       "title": "Driver - Water Technologies",
@@ -5146,12 +5185,12 @@
       "state": "VA",
       "sector": "Energy & Environment",
       "seniority": "Mid-level",
-      "url": "https://jobs.smartrecruiters.com/VeoliaEnvironnementSA/744000151710428-driver-water-technologies",
-      "posted_date": "2026-05-13",
+      "url": "https://jobs.smartrecruiters.com/Veolia/744000167140152-driver-water-technologies",
+      "posted_date": "2026-12-15",
       "source": "indeed"
     },
     {
-      "id": "jsp-veolia-in-918564565722944a",
+      "id": "jsp-veolia-in-c0029f60222d3c78",
       "company": "Veolia",
       "company_id": "veolia",
       "title": "Electrical & Instrumentation Engineer",
@@ -5159,25 +5198,12 @@
       "state": "VA",
       "sector": "Energy & Environment",
       "seniority": "Mid-level",
-      "url": "https://jobs.smartrecruiters.com/VeoliaEnvironnementSA/744000166318199-electrical-instrumentation-engineer",
-      "posted_date": "2026-10-22",
+      "url": "https://jobs.smartrecruiters.com/Veolia/744000167148333-electrical-instrumentation-engineer",
+      "posted_date": "2026-12-15",
       "source": "indeed"
     },
     {
-      "id": "jsp-veolia-in-954cec609b026854",
-      "company": "Veolia",
-      "company_id": "veolia",
-      "title": "Electrical & Instrumentation Engineer - Water Technologies",
-      "location": "Glen Allen, VA",
-      "state": "VA",
-      "sector": "Energy & Environment",
-      "seniority": "Mid-level",
-      "url": "https://jobs.smartrecruiters.com/VeoliaEnvironnementSA/744000160926289-electrical-instrumentation-engineer-water-technologies",
-      "posted_date": "2026-09-22",
-      "source": "indeed"
-    },
-    {
-      "id": "jsp-veolia-in-3c201bc6c55059f7",
+      "id": "jsp-veolia-in-134a21721a65673d",
       "company": "Veolia",
       "company_id": "veolia",
       "title": "Instrument & Electrical Technician",
@@ -5185,12 +5211,12 @@
       "state": "VA",
       "sector": "Energy & Environment",
       "seniority": "Mid-level",
-      "url": "https://jobs.smartrecruiters.com/VeoliaEnvironnementSA/744000158081650-instrument-electrical-technician",
-      "posted_date": "2026-10-27",
+      "url": "https://jobs.smartrecruiters.com/Veolia/744000167137766-instrument-electrical-technician",
+      "posted_date": "2026-12-15",
       "source": "indeed"
     },
     {
-      "id": "jsp-veolia-in-d7889ca451b797a1",
+      "id": "jsp-veolia-in-0127057aed631b8a",
       "company": "Veolia",
       "company_id": "veolia",
       "title": "Lead Applications Technologist",
@@ -5198,25 +5224,25 @@
       "state": "VA",
       "sector": "Energy & Environment",
       "seniority": "Senior",
-      "url": "https://jobs.smartrecruiters.com/VeoliaEnvironnementSA/744000166291726-lead-applications-technologist",
-      "posted_date": "2026-09-23",
+      "url": "https://jobs.smartrecruiters.com/Veolia/744000167185469-lead-applications-technologist",
+      "posted_date": "2026-12-15",
       "source": "indeed"
     },
     {
-      "id": "jsp-veolia-in-0ed335e815ce8bb9",
+      "id": "jsp-veolia-in-b802d03dee182277",
       "company": "Veolia",
       "company_id": "veolia",
-      "title": "Lead Electrical Engineer -Water Technologies",
+      "title": "Lead Customer Application Engineer - Aftermarket",
       "location": "Richmond, VA",
       "state": "VA",
       "sector": "Energy & Environment",
       "seniority": "Senior",
-      "url": "https://jobs.smartrecruiters.com/VeoliaEnvironnementSA/744000161343739-lead-electrical-engineer-water-technologies",
-      "posted_date": "2026-07-30",
+      "url": "https://jobs.smartrecruiters.com/Veolia/744000167293127-lead-customer-application-engineer-aftermarket",
+      "posted_date": "2026-12-15",
       "source": "indeed"
     },
     {
-      "id": "jsp-veolia-in-152e0d8244dfe6fb",
+      "id": "jsp-veolia-in-a5a0246cbb0714d0",
       "company": "Veolia",
       "company_id": "veolia",
       "title": "Lead Engineer - Aftermarket",
@@ -5224,12 +5250,12 @@
       "state": "VA",
       "sector": "Energy & Environment",
       "seniority": "Senior",
-      "url": "https://jobs.smartrecruiters.com/VeoliaEnvironnementSA/744000166285609-lead-engineer-aftermarket",
-      "posted_date": "2026-12-09",
+      "url": "https://jobs.smartrecruiters.com/Veolia/744000167137220-lead-engineer-aftermarket",
+      "posted_date": "2026-12-15",
       "source": "indeed"
     },
     {
-      "id": "jsp-veolia-in-201dbe192f6f8891",
+      "id": "jsp-veolia-in-575472ab6b30ad6c",
       "company": "Veolia",
       "company_id": "veolia",
       "title": "Material Handler",
@@ -5237,12 +5263,12 @@
       "state": "VA",
       "sector": "Energy & Environment",
       "seniority": "Mid-level",
-      "url": "https://jobs.smartrecruiters.com/VeoliaEnvironnementSA/744000151673738-material-handler",
-      "posted_date": "2026-08-13",
+      "url": "https://jobs.smartrecruiters.com/Veolia/744000167160313-material-handler",
+      "posted_date": "2026-12-15",
       "source": "indeed"
     },
     {
-      "id": "jsp-veolia-in-8bf69175f63413ae",
+      "id": "jsp-veolia-in-6dfab4f854567490",
       "company": "Veolia",
       "company_id": "veolia",
       "title": "Mechanical Commissioning Engineer (Data Center)",
@@ -5250,12 +5276,12 @@
       "state": "VA",
       "sector": "Energy & Environment",
       "seniority": "Mid-level",
-      "url": "https://jobs.smartrecruiters.com/VeoliaEnvironnementSA/744000139680399-mechanical-commissioning-engineer-data-center-",
-      "posted_date": "2026-03-06",
+      "url": "https://jobs.smartrecruiters.com/Veolia/744000167153642-mechanical-commissioning-engineer-data-center-",
+      "posted_date": "2026-12-15",
       "source": "indeed"
     },
     {
-      "id": "jsp-veolia-in-8d578ea5eb4e9adf",
+      "id": "jsp-veolia-in-cebdad829d5dfb80",
       "company": "Veolia",
       "company_id": "veolia",
       "title": "Mechanical Technician",
@@ -5263,12 +5289,12 @@
       "state": "VA",
       "sector": "Energy & Environment",
       "seniority": "Mid-level",
-      "url": "https://jobs.smartrecruiters.com/VeoliaEnvironnementSA/744000161564198-mechanical-technician",
-      "posted_date": "2026-11-13",
+      "url": "https://jobs.smartrecruiters.com/Veolia/744000167134694-mechanical-technician",
+      "posted_date": "2026-12-15",
       "source": "indeed"
     },
     {
-      "id": "jsp-veolia-in-07c45a65794fac0b",
+      "id": "jsp-veolia-in-5f05a51ca8cd213b",
       "company": "Veolia",
       "company_id": "veolia",
       "title": "Mechanical Technician II",
@@ -5276,12 +5302,12 @@
       "state": "VA",
       "sector": "Energy & Environment",
       "seniority": "Mid-level",
-      "url": "https://jobs.smartrecruiters.com/VeoliaEnvironnementSA/744000160290098-mechanical-technician-ii",
-      "posted_date": "2026-11-06",
+      "url": "https://jobs.smartrecruiters.com/Veolia/744000167189946-mechanical-technician-ii",
+      "posted_date": "2026-12-15",
       "source": "indeed"
     },
     {
-      "id": "jsp-veolia-in-cbc396de8e7fd6d3",
+      "id": "jsp-veolia-in-f2f6b2d2ba6b9d60",
       "company": "Veolia",
       "company_id": "veolia",
       "title": "Senior Lead Engineer",
@@ -5289,25 +5315,25 @@
       "state": "VA",
       "sector": "Energy & Environment",
       "seniority": "Senior",
-      "url": "https://jobs.smartrecruiters.com/VeoliaEnvironnementSA/744000165993328-senior-lead-engineer",
-      "posted_date": "2026-09-24",
+      "url": "https://jobs.smartrecruiters.com/Veolia/744000167178622-senior-lead-engineer",
+      "posted_date": "2026-12-15",
       "source": "indeed"
     },
     {
-      "id": "jsp-veolia-in-94cac61bcce1c5b9",
+      "id": "jsp-veolia-in-e9f1c16554f71579",
       "company": "Veolia",
       "company_id": "veolia",
-      "title": "Sr Electrical, Instrumentation & Controls Engineer - Water Technologies",
-      "location": "Glen Allen, VA",
+      "title": "Senior Project Engineer, Electrical",
+      "location": "Richmond, VA",
       "state": "VA",
       "sector": "Energy & Environment",
       "seniority": "Senior",
-      "url": "https://jobs.smartrecruiters.com/VeoliaEnvironnementSA/744000160923209-sr-electrical-instrumentation-controls-engineer-water-technologies",
-      "posted_date": "2026-09-18",
+      "url": "https://jobs.smartrecruiters.com/Veolia/744000167158340-senior-project-engineer-electrical",
+      "posted_date": "2026-12-15",
       "source": "indeed"
     },
     {
-      "id": "jsp-veolia-in-4ab42aeec1b331a4",
+      "id": "jsp-veolia-in-cb83a503b479da10",
       "company": "Veolia",
       "company_id": "veolia",
       "title": "Warehouse Manager",
@@ -5315,12 +5341,12 @@
       "state": "VA",
       "sector": "Energy & Environment",
       "seniority": "Manager",
-      "url": "https://jobs.smartrecruiters.com/VeoliaEnvironnementSA/744000162124538-warehouse-manager",
-      "posted_date": "2026-11-13",
+      "url": "https://jobs.smartrecruiters.com/Veolia/744000167139904-warehouse-manager",
+      "posted_date": "2026-12-15",
       "source": "indeed"
     },
     {
-      "id": "jsp-veolia-in-0ac670351627c4bc",
+      "id": "jsp-veolia-in-9de986044653b2da",
       "company": "Veolia",
       "company_id": "veolia",
       "title": "Welder",
@@ -5328,12 +5354,12 @@
       "state": "VA",
       "sector": "Energy & Environment",
       "seniority": "Mid-level",
-      "url": "https://jobs.smartrecruiters.com/VeoliaEnvironnementSA/744000166318249-welder",
-      "posted_date": "2026-08-14",
+      "url": "https://jobs.smartrecruiters.com/Veolia/744000167198148-welder",
+      "posted_date": "2026-12-15",
       "source": "indeed"
     },
     {
-      "id": "jsp-veolia-in-86c8642cdacaef90",
+      "id": "jsp-veolia-in-171d2797da549618",
       "company": "Veolia",
       "company_id": "veolia",
       "title": "Welder II",
@@ -5341,8 +5367,8 @@
       "state": "VA",
       "sector": "Energy & Environment",
       "seniority": "Mid-level",
-      "url": "https://jobs.smartrecruiters.com/VeoliaEnvironnementSA/744000166697512-welder-ii",
-      "posted_date": "2026-12-11",
+      "url": "https://jobs.smartrecruiters.com/Veolia/744000167158149-welder-ii",
+      "posted_date": "2026-12-15",
       "source": "indeed"
     },
     {
@@ -5407,19 +5433,6 @@
       "sector": "Manufacturing & Materials",
       "seniority": "Mid-level",
       "url": "https://jobs.constellium.com/job/Ravenswood-Automation-Engineer-WV-26164-0068/1443428133/",
-      "posted_date": "",
-      "source": "j2w"
-    },
-    {
-      "id": "j2w-jobs-1418346433",
-      "company": "Constellium",
-      "company_id": "constellium",
-      "title": "Automation Manager",
-      "location": "Ravenswood, WV",
-      "state": "WV",
-      "sector": "Manufacturing & Materials",
-      "seniority": "Manager",
-      "url": "https://jobs.constellium.com/job/Ravenswood-Automation-Manager-WV-26164-0068/1418346433/",
       "posted_date": "",
       "source": "j2w"
     },
@@ -5580,19 +5593,6 @@
       "source": "j2w"
     },
     {
-      "id": "j2w-jobs-1436307933",
-      "company": "Constellium",
-      "company_id": "constellium",
-      "title": "Inventory Accountant",
-      "location": "Ravenswood, WV",
-      "state": "WV",
-      "sector": "Manufacturing & Materials",
-      "seniority": "Mid-level",
-      "url": "https://jobs.constellium.com/job/Ravenswood-Inventory-Accountant-WV-26164-0068/1436307933/",
-      "posted_date": "",
-      "source": "j2w"
-    },
-    {
       "id": "j2w-jobs-1233931101",
       "company": "Constellium",
       "company_id": "constellium",
@@ -5628,19 +5628,6 @@
       "sector": "Manufacturing & Materials",
       "seniority": "Mid-level",
       "url": "https://jobs.constellium.com/job/Ravenswood-Maintenance-Supervisor-Hot-Line-WV-26164-0068/1465111533/",
-      "posted_date": "",
-      "source": "j2w"
-    },
-    {
-      "id": "j2w-jobs-1458132333",
-      "company": "Constellium",
-      "company_id": "constellium",
-      "title": "Maintenance Systems & Contracting Coordinator",
-      "location": "Ravenswood, WV",
-      "state": "WV",
-      "sector": "Manufacturing & Materials",
-      "seniority": "Mid-level",
-      "url": "https://jobs.constellium.com/job/Ravenswood-Maintenance-Systems-&-Contracting-Coordinator-WV-26164-0068/1458132333/",
       "posted_date": "",
       "source": "j2w"
     },
@@ -5814,7 +5801,7 @@
       "source": "manual_link"
     },
     {
-      "id": "jsp-veolia-in-f916633cf8e23b9c",
+      "id": "jsp-veolia-in-c46386d4538961d0",
       "company": "Veolia",
       "company_id": "veolia",
       "title": "Wastewater Operator",
@@ -5822,8 +5809,8 @@
       "state": "WV",
       "sector": "Energy & Environment",
       "seniority": "Mid-level",
-      "url": "https://jobs.smartrecruiters.com/VeoliaEnvironnementSA/744000159707478-wastewater-operator",
-      "posted_date": "2026-11-04",
+      "url": "https://jobs.smartrecruiters.com/Veolia/744000167170388-wastewater-operator",
+      "posted_date": "2026-12-15",
       "source": "indeed"
     },
     {
