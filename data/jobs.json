@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-16T02:16:50.578634+00:00",
-  "total": 448,
+  "last_updated": "2026-12-16T17:05:38.670038+00:00",
+  "total": 443,
   "jobs": [
     {
       "id": "sr-744000159225009",
@@ -185,7 +185,7 @@
       "source": "smartrecruiters"
     },
     {
-      "id": "sr-744000158591604",
+      "id": "sr-744000151987449",
       "company": "Accor",
       "company_id": "accor",
       "title": "Room Attendant",
@@ -193,8 +193,8 @@
       "state": "DC",
       "sector": "Hospitality & Services",
       "seniority": "Mid-level",
-      "url": "https://jobs.smartrecruiters.com/AccorHotel/744000158591604",
-      "posted_date": "2026-10-29",
+      "url": "https://jobs.smartrecruiters.com/AccorHotel/744000151987449",
+      "posted_date": "2026-09-26",
       "source": "smartrecruiters"
     },
     {
@@ -276,19 +276,6 @@
       "source": "manual_link"
     },
     {
-      "id": "engie-72589-DC",
-      "company": "Engie",
-      "company_id": "engie",
-      "title": "Construction Management Senior",
-      "location": "Washington, DC",
-      "state": "DC",
-      "sector": "Energy & Environment",
-      "seniority": "Manager",
-      "url": "https://jobs.engie.com/search/?q=Construction%20Management%20Senior",
-      "posted_date": "",
-      "source": "engie"
-    },
-    {
       "id": "engie-74153-DC",
       "company": "Engie",
       "company_id": "engie",
@@ -324,6 +311,32 @@
       "sector": "Energy & Environment",
       "seniority": "Mid-level",
       "url": "https://jobs.engie.com/search/?q=Instrument.%20and%20Controls%2C%20Mgr",
+      "posted_date": "",
+      "source": "engie"
+    },
+    {
+      "id": "engie-73916-DC",
+      "company": "Engie",
+      "company_id": "engie",
+      "title": "Intern - Georgetown University",
+      "location": "Washington, DC",
+      "state": "DC",
+      "sector": "Energy & Environment",
+      "seniority": "Internship",
+      "url": "https://jobs.engie.com/search/?q=Intern%20-%20Georgetown%20University",
+      "posted_date": "",
+      "source": "engie"
+    },
+    {
+      "id": "engie-73919-DC",
+      "company": "Engie",
+      "company_id": "engie",
+      "title": "Intern_PTIN5C",
+      "location": "Washington, DC",
+      "state": "DC",
+      "sector": "Energy & Environment",
+      "seniority": "Mid-level",
+      "url": "https://jobs.engie.com/search/?q=Intern_PTIN5C",
       "posted_date": "",
       "source": "engie"
     },
@@ -367,19 +380,6 @@
       "source": "engie"
     },
     {
-      "id": "engie-74233-DC",
-      "company": "Engie",
-      "company_id": "engie",
-      "title": "Project Development Advisor",
-      "location": "Remote (DC)",
-      "state": "DC",
-      "sector": "Energy & Environment",
-      "seniority": "Mid-level",
-      "url": "https://jobs.engie.com/search/?q=Project%20Development%20Advisor",
-      "posted_date": "",
-      "source": "engie"
-    },
-    {
       "id": "engie-74542-DC",
       "company": "Engie",
       "company_id": "engie",
@@ -389,6 +389,19 @@
       "sector": "Energy & Environment",
       "seniority": "Manager",
       "url": "https://jobs.engie.com/search/?q=Project%20Management%20II_EGPM1H",
+      "posted_date": "",
+      "source": "engie"
+    },
+    {
+      "id": "engie-75895-DC",
+      "company": "Engie",
+      "company_id": "engie",
+      "title": "Project Management Senior_EGPM1I",
+      "location": "Washington, DC",
+      "state": "DC",
+      "sector": "Energy & Environment",
+      "seniority": "Manager",
+      "url": "https://jobs.engie.com/search/?q=Project%20Management%20Senior_EGPM1I",
       "posted_date": "",
       "source": "engie"
     },
@@ -597,19 +610,6 @@
       "sector": "Energy & Environment",
       "seniority": "Mid-level",
       "url": "https://jobs.engie.com/search/?q=Project%20Coord%20Analyst%20II_ENPC1H",
-      "posted_date": "",
-      "source": "engie"
-    },
-    {
-      "id": "engie-74233-MD",
-      "company": "Engie",
-      "company_id": "engie",
-      "title": "Project Development Advisor",
-      "location": "Remote (MD)",
-      "state": "MD",
-      "sector": "Energy & Environment",
-      "seniority": "Mid-level",
-      "url": "https://jobs.engie.com/search/?q=Project%20Development%20Advisor",
       "posted_date": "",
       "source": "engie"
     },
@@ -900,19 +900,6 @@
       "source": "j2w"
     },
     {
-      "id": "j2w-career-1463613933",
-      "company": "Sonepar",
-      "company_id": "sonepar",
-      "title": "Driver Lead",
-      "location": "Hagerstown, MD",
-      "state": "MD",
-      "sector": "Industrial Distribution",
-      "seniority": "Senior",
-      "url": "https://career.sonepar.com/job/Hagerstown-Driver-Lead-MD-21740/1463613933/",
-      "posted_date": "",
-      "source": "j2w"
-    },
-    {
       "id": "j2w-career-1463667733",
       "company": "Sonepar",
       "company_id": "sonepar",
@@ -1160,16 +1147,16 @@
       "source": "indeed"
     },
     {
-      "id": "jsp-transdev-in-db0d55c61093e97b",
+      "id": "jsp-transdev-in-a51d23972cce71b3",
       "company": "Transdev",
       "company_id": "transdev",
       "title": "Automotive Technician",
-      "location": "Elkton, MD",
+      "location": "Rockville, MD",
       "state": "MD",
       "sector": "Transportation & Logistics",
       "seniority": "Mid-level",
-      "url": "https://transdevna.jobs/74050E56ED0D4C7A8279AB874020C15A/job?vs=1554&utm_source=Indeed-DE&utm_medium=Job+Aggregator&utm_campaign=Indeed",
-      "posted_date": "2026-07-29",
+      "url": "https://transdevna.jobs/3EB409CFD0D24E1C96907380E4721DC2/job?vs=1554&utm_source=Indeed-DE&utm_medium=Job+Aggregator&utm_campaign=Indeed",
+      "posted_date": "2026-12-09",
       "source": "indeed"
     },
     {
@@ -1186,19 +1173,6 @@
       "source": "indeed"
     },
     {
-      "id": "jsp-transdev-in-ad3e9f6f981d9556",
-      "company": "Transdev",
-      "company_id": "transdev",
-      "title": "CDL Bus Driver - BWI Airport",
-      "location": "Baltimore, MD",
-      "state": "MD",
-      "sector": "Transportation & Logistics",
-      "seniority": "Mid-level",
-      "url": "https://transdevna.jobs/572CA88C308E463098CCFEFA20C6834B/job?vs=1554&utm_source=Indeed-DE&utm_medium=Job+Aggregator&utm_campaign=Indeed",
-      "posted_date": "2026-03-05",
-      "source": "indeed"
-    },
-    {
       "id": "jsp-transdev-in-a8ddfeb04a0ebc82",
       "company": "Transdev",
       "company_id": "transdev",
@@ -1209,19 +1183,6 @@
       "seniority": "Mid-level",
       "url": "https://transdevna.jobs/B0DB6EF837434A318B6D6251499D9CA5/job?vs=1554&utm_source=Indeed-DE&utm_medium=Job+Aggregator&utm_campaign=Indeed",
       "posted_date": "2026-03-05",
-      "source": "indeed"
-    },
-    {
-      "id": "jsp-transdev-in-192152df30eaa237",
-      "company": "Transdev",
-      "company_id": "transdev",
-      "title": "CDL Driver",
-      "location": "Silver Spring, MD",
-      "state": "MD",
-      "sector": "Transportation & Logistics",
-      "seniority": "Mid-level",
-      "url": "https://transdevna.jobs/244C239E14F04806AACAFA100CED71E8/job?vs=1554&utm_source=Indeed-DE&utm_medium=Job+Aggregator&utm_campaign=Indeed",
-      "posted_date": "2026-10-06",
       "source": "indeed"
     },
     {
@@ -1381,6 +1342,19 @@
       "source": "indeed"
     },
     {
+      "id": "jsp-transdev-in-669a30699b4cd269",
+      "company": "Transdev",
+      "company_id": "transdev",
+      "title": "Part Time CDL Driver",
+      "location": "Rockville, MD",
+      "state": "MD",
+      "sector": "Transportation & Logistics",
+      "seniority": "Mid-level",
+      "url": "https://transdevna.jobs/11507631DF6C41EE94BA9037270DA82B/job?vs=1554&utm_source=Indeed-DE&utm_medium=Job+Aggregator&utm_campaign=Indeed",
+      "posted_date": "2026-07-21",
+      "source": "indeed"
+    },
+    {
       "id": "jsp-transdev-in-ae479ae9aa52beee",
       "company": "Transdev",
       "company_id": "transdev",
@@ -1485,7 +1459,7 @@
       "source": "indeed"
     },
     {
-      "id": "jsp-transdev-in-37446f6faea04ed3",
+      "id": "jsp-transdev-in-b95b798a3edf5642",
       "company": "Transdev",
       "company_id": "transdev",
       "title": "Technician I - MTA Lombard/Sisson",
@@ -1493,7 +1467,7 @@
       "state": "MD",
       "sector": "Transportation & Logistics",
       "seniority": "Mid-level",
-      "url": "https://transdevna.jobs/683439330EDD48A1AAAF71D75FC8CBF4/job?vs=1554&utm_source=Indeed-DE&utm_medium=Job+Aggregator&utm_campaign=Indeed",
+      "url": "https://transdevna.jobs/6C0CD0218171422EA22AEA335CF76932/job?vs=1554&utm_source=Indeed-DE&utm_medium=Job+Aggregator&utm_campaign=Indeed",
       "posted_date": "2026-09-23",
       "source": "indeed"
     },
@@ -2148,19 +2122,6 @@
       "source": "manual_link"
     },
     {
-      "id": "engie-69930-PA",
-      "company": "Engie",
-      "company_id": "engie",
-      "title": "Business Development",
-      "location": "Remote (PA)",
-      "state": "PA",
-      "sector": "Energy & Environment",
-      "seniority": "Mid-level",
-      "url": "https://jobs.engie.com/search/?q=Business%20Development",
-      "posted_date": "",
-      "source": "engie"
-    },
-    {
       "id": "engie-73005-PA",
       "company": "Engie",
       "company_id": "engie",
@@ -2197,19 +2158,6 @@
       "seniority": "Mid-level",
       "url": "https://forvis.avature.net/experiencedcareers/JobDetail/Business-Development-Executive-Pittsburgh/15905",
       "posted_date": "2026-11-25",
-      "source": "indeed"
-    },
-    {
-      "id": "jsp-mazars-in-26d09ef0e54efbd9",
-      "company": "Forvis Mazars",
-      "company_id": "mazars",
-      "title": "Director, Enterprise Records Disposition eDiscovery",
-      "location": "Fort Washington, PA",
-      "state": "PA",
-      "sector": "Consulting & Professional Services",
-      "seniority": "Director/VP",
-      "url": "https://forvis.avature.net/experiencedcareers/JobDetail/Director-Enterprise-Records-Disposition-eDiscovery/15645",
-      "posted_date": "2026-10-09",
       "source": "indeed"
     },
     {
@@ -2772,19 +2720,6 @@
       "source": "j2w"
     },
     {
-      "id": "j2w-career-1449562233",
-      "company": "Sonepar",
-      "company_id": "sonepar",
-      "title": "Counter Sales Representative - Downingtown,PA",
-      "location": "Downingtown, PA",
-      "state": "PA",
-      "sector": "Industrial Distribution",
-      "seniority": "Mid-level",
-      "url": "https://career.sonepar.com/job/Downingtown-Counter-Sales-Representative-Downingtown%2CPA-PA-19335/1449562233/",
-      "posted_date": "",
-      "source": "j2w"
-    },
-    {
       "id": "j2w-career-1437317033",
       "company": "Sonepar",
       "company_id": "sonepar",
@@ -2989,19 +2924,6 @@
       "sector": "Transportation & Logistics",
       "seniority": "Mid-level",
       "url": "https://transdevna.jobs/72F8EB45834A4995A08BA9309912E5F3/job?vs=1554&utm_source=Indeed-DE&utm_medium=Job+Aggregator&utm_campaign=Indeed",
-      "posted_date": "2026-11-26",
-      "source": "indeed"
-    },
-    {
-      "id": "jsp-transdev-in-171f7303d0177ad0",
-      "company": "Transdev",
-      "company_id": "transdev",
-      "title": "Fleet Auto Mechanic - Level B",
-      "location": "Allentown, PA",
-      "state": "PA",
-      "sector": "Transportation & Logistics",
-      "seniority": "Mid-level",
-      "url": "https://transdevna.jobs/FDBA4EFB221D42DDA59329DA245EE4DF/job?vs=1554&utm_source=Indeed-DE&utm_medium=Job+Aggregator&utm_campaign=Indeed",
       "posted_date": "2026-11-26",
       "source": "indeed"
     },
@@ -3279,7 +3201,7 @@
       "source": "indeed"
     },
     {
-      "id": "jsp-veolia-in-a7d4cd4517406816",
+      "id": "jsp-veolia-in-da0271431527c996",
       "company": "Veolia",
       "company_id": "veolia",
       "title": "Water Distribution Assistant Superintendent",
@@ -3287,8 +3209,8 @@
       "state": "PA",
       "sector": "Energy & Environment",
       "seniority": "Mid-level",
-      "url": "https://jobs.smartrecruiters.com/Veolia/744000167139609-water-distribution-assistant-superintendent",
-      "posted_date": "2026-12-15",
+      "url": "https://jobs.smartrecruiters.com/VeoliaEnvironnementSA/744000165278353-water-distribution-assistant-superintendent",
+      "posted_date": "2026-12-02",
       "source": "indeed"
     },
     {
@@ -4059,19 +3981,6 @@
       "source": "icims"
     },
     {
-      "id": "ic-careers-framatome-jobs-3422-principal-software-engineer-job",
-      "company": "Framatome",
-      "company_id": "framatome",
-      "title": "Principal Software Engineer",
-      "location": "Lynchburg, VA",
-      "state": "VA",
-      "sector": "Energy & Environment",
-      "seniority": "Lead/Principal",
-      "url": "https://careers-framatome.icims.com/jobs/3422/principal-software-engineer/job",
-      "posted_date": "",
-      "source": "icims"
-    },
-    {
       "id": "ic-careers-framatome-jobs-3511-product-manager-job",
       "company": "Framatome",
       "company_id": "framatome",
@@ -4185,6 +4094,19 @@
       "sector": "Energy & Environment",
       "seniority": "Mid-level",
       "url": "https://careers-framatome.icims.com/jobs/3692/smarteam-application-administrator/job",
+      "posted_date": "",
+      "source": "icims"
+    },
+    {
+      "id": "ic-careers-framatome-jobs-3769-supervisor-2c-customer-success-job",
+      "company": "Framatome",
+      "company_id": "framatome",
+      "title": "Supervisor, Customer Success",
+      "location": "Christiansburg, VA",
+      "state": "VA",
+      "sector": "Energy & Environment",
+      "seniority": "Mid-level",
+      "url": "https://careers-framatome.icims.com/jobs/3769/supervisor%2c-customer-success/job",
       "posted_date": "",
       "source": "icims"
     },
@@ -4930,19 +4852,6 @@
       "source": "indeed"
     },
     {
-      "id": "jsp-transdev-in-93e3618168784bc1",
-      "company": "Transdev",
-      "company_id": "transdev",
-      "title": "Director of Finance and Performance",
-      "location": "Fairfax, VA",
-      "state": "VA",
-      "sector": "Transportation & Logistics",
-      "seniority": "Director/VP",
-      "url": "https://transdevna.jobs/E4F1EA1C76084990B124841EEAA9A1DA/job?vs=1554&utm_source=Indeed-DE&utm_medium=Job+Aggregator&utm_campaign=Indeed",
-      "posted_date": "2026-12-01",
-      "source": "indeed"
-    },
-    {
       "id": "jsp-transdev-in-fd9e634e2ab57ce9",
       "company": "Transdev",
       "company_id": "transdev",
@@ -5437,6 +5346,19 @@
       "source": "j2w"
     },
     {
+      "id": "j2w-jobs-1418346433",
+      "company": "Constellium",
+      "company_id": "constellium",
+      "title": "Automation Manager",
+      "location": "Ravenswood, WV",
+      "state": "WV",
+      "sector": "Manufacturing & Materials",
+      "seniority": "Manager",
+      "url": "https://jobs.constellium.com/job/Ravenswood-Automation-Manager-WV-26164-0068/1418346433/",
+      "posted_date": "",
+      "source": "j2w"
+    },
+    {
       "id": "j2w-jobs-1443436333",
       "company": "Constellium",
       "company_id": "constellium",
@@ -5628,6 +5550,19 @@
       "sector": "Manufacturing & Materials",
       "seniority": "Mid-level",
       "url": "https://jobs.constellium.com/job/Ravenswood-Maintenance-Supervisor-Hot-Line-WV-26164-0068/1465111533/",
+      "posted_date": "",
+      "source": "j2w"
+    },
+    {
+      "id": "j2w-jobs-1458132333",
+      "company": "Constellium",
+      "company_id": "constellium",
+      "title": "Maintenance Systems & Contracting Coordinator",
+      "location": "Ravenswood, WV",
+      "state": "WV",
+      "sector": "Manufacturing & Materials",
+      "seniority": "Mid-level",
+      "url": "https://jobs.constellium.com/job/Ravenswood-Maintenance-Systems-&-Contracting-Coordinator-WV-26164-0068/1458132333/",
       "posted_date": "",
       "source": "j2w"
     },
