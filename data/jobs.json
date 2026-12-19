@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-18T12:32:51.862514+00:00",
-  "total": 379,
+  "last_updated": "2026-12-19T11:55:05.088448+00:00",
+  "total": 386,
   "jobs": [
     {
       "id": "sr-744000159225009",
@@ -263,15 +263,41 @@
       "source": "manual_link"
     },
     {
-      "id": "engie-73185-DC",
+      "id": "engie-72589-DC",
       "company": "Engie",
       "company_id": "engie",
-      "title": "Electrical Distribution Sup",
+      "title": "Construction Management Senior",
+      "location": "Washington, DC",
+      "state": "DC",
+      "sector": "Energy & Environment",
+      "seniority": "Manager",
+      "url": "https://jobs.engie.com/search/?q=Construction%20Management%20Senior",
+      "posted_date": "",
+      "source": "engie"
+    },
+    {
+      "id": "engie-74153-DC",
+      "company": "Engie",
+      "company_id": "engie",
+      "title": "Contracts Analyst Senior",
+      "location": "Washington, DC",
+      "state": "DC",
+      "sector": "Energy & Environment",
+      "seniority": "Senior",
+      "url": "https://jobs.engie.com/search/?q=Contracts%20Analyst%20Senior",
+      "posted_date": "",
+      "source": "engie"
+    },
+    {
+      "id": "engie-72921-DC",
+      "company": "Engie",
+      "company_id": "engie",
+      "title": "GU Electrician, High Voltage",
       "location": "Washington, DC",
       "state": "DC",
       "sector": "Energy & Environment",
       "seniority": "Mid-level",
-      "url": "https://jobs.engie.com/search/?q=Electrical%20Distribution%20Sup",
+      "url": "https://jobs.engie.com/search/?q=GU%20Electrician%2C%20High%20Voltage",
       "posted_date": "",
       "source": "engie"
     },
@@ -289,28 +315,15 @@
       "source": "engie"
     },
     {
-      "id": "engie-72160-DC",
+      "id": "engie-73916-DC",
       "company": "Engie",
       "company_id": "engie",
-      "title": "Mechanical Distribution Sup",
+      "title": "Intern - Georgetown University",
       "location": "Washington, DC",
       "state": "DC",
       "sector": "Energy & Environment",
-      "seniority": "Mid-level",
-      "url": "https://jobs.engie.com/search/?q=Mechanical%20Distribution%20Sup",
-      "posted_date": "",
-      "source": "engie"
-    },
-    {
-      "id": "engie-72177-DC",
-      "company": "Engie",
-      "company_id": "engie",
-      "title": "Ops, Maintenance Tech 2",
-      "location": "Washington, DC",
-      "state": "DC",
-      "sector": "Energy & Environment",
-      "seniority": "Mid-level",
-      "url": "https://jobs.engie.com/search/?q=Ops%2C%20Maintenance%20Tech%202",
+      "seniority": "Internship",
+      "url": "https://jobs.engie.com/search/?q=Intern%20-%20Georgetown%20University",
       "posted_date": "",
       "source": "engie"
     },
@@ -809,19 +822,6 @@
       "source": "j2w"
     },
     {
-      "id": "j2w-career-1455270133",
-      "company": "Sonepar",
-      "company_id": "sonepar",
-      "title": "Driver",
-      "location": "Hagerstown, MD",
-      "state": "MD",
-      "sector": "Industrial Distribution",
-      "seniority": "Mid-level",
-      "url": "https://career.sonepar.com/job/Hagerstown-Driver-MD-21740/1455270133/",
-      "posted_date": "",
-      "source": "j2w"
-    },
-    {
       "id": "j2w-career-1467478733",
       "company": "Sonepar",
       "company_id": "sonepar",
@@ -831,6 +831,19 @@
       "sector": "Industrial Distribution",
       "seniority": "Mid-level",
       "url": "https://career.sonepar.com/job/Cumberland-Driver-MD-21502/1467478733/",
+      "posted_date": "",
+      "source": "j2w"
+    },
+    {
+      "id": "j2w-career-1455270133",
+      "company": "Sonepar",
+      "company_id": "sonepar",
+      "title": "Driver",
+      "location": "Hagerstown, MD",
+      "state": "MD",
+      "sector": "Industrial Distribution",
+      "seniority": "Mid-level",
+      "url": "https://career.sonepar.com/job/Hagerstown-Driver-MD-21740/1455270133/",
       "posted_date": "",
       "source": "j2w"
     },
@@ -1940,19 +1953,6 @@
       "source": "indeed"
     },
     {
-      "id": "jsp-capgemini-in-4c8162fa928ad217",
-      "company": "Capgemini",
-      "company_id": "capgemini",
-      "title": "Lead Adobe Target Developer",
-      "location": "Malvern, PA",
-      "state": "PA",
-      "sector": "Technology & IT",
-      "seniority": "Senior",
-      "url": "https://capgemini.talentnet.community/jobs/f78c97a7-40f9-4c54-8045-70dab5987f28",
-      "posted_date": "2026-10-28",
-      "source": "indeed"
-    },
-    {
       "id": "jsp-capgemini-in-369731954be1da5b",
       "company": "Capgemini",
       "company_id": "capgemini",
@@ -2080,6 +2080,32 @@
       "seniority": "Mid-level",
       "url": "https://forvis.avature.net/experiencedcareers/JobDetail/Business-Development-Executive-Pittsburgh/15905",
       "posted_date": "2026-11-25",
+      "source": "indeed"
+    },
+    {
+      "id": "jsp-mazars-in-0741a51391e546bb",
+      "company": "Forvis Mazars",
+      "company_id": "mazars",
+      "title": "Compensation Senior Manager",
+      "location": "Fort Washington, PA",
+      "state": "PA",
+      "sector": "Consulting & Professional Services",
+      "seniority": "Manager",
+      "url": "https://forvis.avature.net/experiencedcareers/JobDetail/Compensation-Senior-Manager/15628",
+      "posted_date": "2026-12-17",
+      "source": "indeed"
+    },
+    {
+      "id": "jsp-mazars-in-2b8eb743d764dc7a",
+      "company": "Forvis Mazars",
+      "company_id": "mazars",
+      "title": "Senior Manager, Transaction Advisory",
+      "location": "Fort Washington, PA",
+      "state": "PA",
+      "sector": "Consulting & Professional Services",
+      "seniority": "Manager",
+      "url": "https://forvis.avature.net/experiencedcareers/JobDetail/Senior-Manager-Transaction-Advisory/16009",
+      "posted_date": "2026-12-17",
       "source": "indeed"
     },
     {
@@ -2291,7 +2317,7 @@
       "source": "indeed"
     },
     {
-      "id": "jsp-snf-in-1890dd27a2b531df",
+      "id": "jsp-snf-in-614d62aa9918ad33",
       "company": "SNF",
       "company_id": "snf",
       "title": "Business Office Manager (BOM)",
@@ -2300,7 +2326,7 @@
       "sector": "Industrials & Chemicals",
       "seniority": "Manager",
       "url": "https://apply-jobs.apploi.com/job/1162181?utm_campaign=integration&utm_medium=job-board-feed&utm_source=indeed-apply-feed",
-      "posted_date": "2026-07-29",
+      "posted_date": "2026-12-18",
       "source": "indeed"
     },
     {
@@ -2481,7 +2507,7 @@
       "state": "PA",
       "sector": "Aerospace & Defense",
       "seniority": "Manager",
-      "url": "https://safran.profils.org/job/job-contracts-manager_190915.aspx",
+      "url": "https://safran.profils.org/offre-de-emploi/emploi-contracts-manager_190915.aspx",
       "posted_date": "",
       "source": "profilsorg"
     },
@@ -2603,19 +2629,6 @@
       "source": "j2w"
     },
     {
-      "id": "j2w-career-1464014033",
-      "company": "Sonepar",
-      "company_id": "sonepar",
-      "title": "Material Handler",
-      "location": "Northhampton, PA",
-      "state": "PA",
-      "sector": "Industrial Distribution",
-      "seniority": "Mid-level",
-      "url": "https://career.sonepar.com/job/Northhampton-Material-Handler-PA-18067/1464014033/",
-      "posted_date": "",
-      "source": "j2w"
-    },
-    {
       "id": "j2w-career-1462316733",
       "company": "Sonepar",
       "company_id": "sonepar",
@@ -2625,6 +2638,19 @@
       "sector": "Industrial Distribution",
       "seniority": "Mid-level",
       "url": "https://career.sonepar.com/job/Latrobe-Material-Handler-PA-15650/1462316733/",
+      "posted_date": "",
+      "source": "j2w"
+    },
+    {
+      "id": "j2w-career-1464014033",
+      "company": "Sonepar",
+      "company_id": "sonepar",
+      "title": "Material Handler",
+      "location": "Northhampton, PA",
+      "state": "PA",
+      "sector": "Industrial Distribution",
+      "seniority": "Mid-level",
+      "url": "https://career.sonepar.com/job/Northhampton-Material-Handler-PA-18067/1464014033/",
       "posted_date": "",
       "source": "j2w"
     },
@@ -2876,16 +2902,29 @@
       "source": "indeed"
     },
     {
-      "id": "jsp-veolia-in-1eef63cb4ee6e8b4",
+      "id": "jsp-veolia-in-1816cc8a9cdd5157",
       "company": "Veolia",
       "company_id": "veolia",
-      "title": "Field Service Representative (Resident)",
-      "location": "Middletown, PA",
+      "title": "Dispatchable Field Service Representative",
+      "location": "Pittsburgh, PA",
       "state": "PA",
       "sector": "Energy & Environment",
       "seniority": "Mid-level",
-      "url": "https://jobs.smartrecruiters.com/Veolia/744000167135960-field-service-representative-resident-",
-      "posted_date": "2026-12-15",
+      "url": "https://jobs.smartrecruiters.com/Veolia/744000167938964-dispatchable-field-service-representative",
+      "posted_date": "2026-12-18",
+      "source": "indeed"
+    },
+    {
+      "id": "jsp-veolia-in-f6da122bf656cd35",
+      "company": "Veolia",
+      "company_id": "veolia",
+      "title": "Field Service Representative (Resident)",
+      "location": "Harrisburg, PA",
+      "state": "PA",
+      "sector": "Energy & Environment",
+      "seniority": "Mid-level",
+      "url": "https://jobs.smartrecruiters.com/Veolia/744000167933823-field-service-representative-resident-",
+      "posted_date": "2026-12-18",
       "source": "indeed"
     },
     {
@@ -2899,19 +2938,6 @@
       "seniority": "Mid-level",
       "url": "https://jobs.smartrecruiters.com/Veolia/744000167151084-field-service-specialty-ops-dispatchable-",
       "posted_date": "2026-12-15",
-      "source": "indeed"
-    },
-    {
-      "id": "jsp-veolia-in-5cd29b23794f176b",
-      "company": "Veolia",
-      "company_id": "veolia",
-      "title": "Global & NORAM CSM Supply Chain Leader",
-      "location": "Trevose, PA",
-      "state": "PA",
-      "sector": "Energy & Environment",
-      "seniority": "Mid-level",
-      "url": "https://jobs.smartrecruiters.com/Veolia/744000167766650-global-noram-csm-supply-chain-leader",
-      "posted_date": "2026-12-17",
       "source": "indeed"
     },
     {
@@ -3006,7 +3032,7 @@
       "source": "indeed"
     },
     {
-      "id": "jsp-veolia-in-da0271431527c996",
+      "id": "jsp-veolia-in-a7d4cd4517406816",
       "company": "Veolia",
       "company_id": "veolia",
       "title": "Water Distribution Assistant Superintendent",
@@ -3014,8 +3040,8 @@
       "state": "PA",
       "sector": "Energy & Environment",
       "seniority": "Mid-level",
-      "url": "https://jobs.smartrecruiters.com/VeoliaEnvironnementSA/744000165278353-water-distribution-assistant-superintendent",
-      "posted_date": "2026-12-02",
+      "url": "https://jobs.smartrecruiters.com/Veolia/744000167139609-water-distribution-assistant-superintendent",
+      "posted_date": "2026-12-15",
       "source": "indeed"
     },
     {
@@ -3123,7 +3149,7 @@
       "source": "indeed"
     },
     {
-      "id": "jsp-capgemini-in-3d633677e93260cf",
+      "id": "jsp-capgemini-in-d882f5939d8382c2",
       "company": "Capgemini",
       "company_id": "capgemini",
       "title": "Digital Manufacturing Engineer",
@@ -3131,8 +3157,8 @@
       "state": "VA",
       "sector": "Technology & IT",
       "seniority": "Mid-level",
-      "url": "https://capgemini.talentnet.community/jobs/c949e9d8-c485-461a-ac67-8bdd7af1e019",
-      "posted_date": "2026-11-06",
+      "url": "https://capgemini.talentnet.community/jobs/6f19b606-e3b4-4cba-bc70-22182169b592",
+      "posted_date": "2026-12-19",
       "source": "indeed"
     },
     {
@@ -3249,6 +3275,19 @@
       "sector": "Energy & Environment",
       "seniority": "Mid-level",
       "url": "https://jobs.engie.com/search/?q=Project%20Coord%20Analyst%20II_ENPC1H",
+      "posted_date": "",
+      "source": "engie"
+    },
+    {
+      "id": "engie-76452-VA",
+      "company": "Engie",
+      "company_id": "engie",
+      "title": "Solar Technician II",
+      "location": "Chase City, VA",
+      "state": "VA",
+      "sector": "Energy & Environment",
+      "seniority": "Mid-level",
+      "url": "https://jobs.engie.com/search/?q=Solar%20Technician%20II",
       "posted_date": "",
       "source": "engie"
     },
@@ -3578,6 +3617,19 @@
       "source": "indeed"
     },
     {
+      "id": "jsp-keolis-in-1efaa872d3ab4cc0",
+      "company": "Keolis",
+      "company_id": "keolis",
+      "title": "Mechanic - Tech C",
+      "location": "Woodbridge, VA",
+      "state": "VA",
+      "sector": "Transportation & Logistics",
+      "seniority": "Mid-level",
+      "url": "https://recruiting.ultipro.com/KEO1000KCS/JobBoard/1e6b743f-ed4b-4dd4-9c03-44d18e048af1/OpportunityDetail?opportunityId=36922d5b-94bd-428d-97e5-68c09dc9bd2f&postingId=3387e571-7226-4bdd-92a6-6415a457f752",
+      "posted_date": "2026-12-18",
+      "source": "indeed"
+    },
+    {
       "id": "jsp-keolis-in-bc64fc91791e0d84",
       "company": "Keolis",
       "company_id": "keolis",
@@ -3588,19 +3640,6 @@
       "seniority": "Mid-level",
       "url": "https://recruiting.ultipro.com/KEO1000KCS/JobBoard/1e6b743f-ed4b-4dd4-9c03-44d18e048af1/OpportunityDetail?opportunityId=96f47067-b372-4bfc-8a8f-a167040d7cf4&postingId=ca7cb5a7-6ed1-4353-9e42-0b1038d71543",
       "posted_date": "2026-12-17",
-      "source": "indeed"
-    },
-    {
-      "id": "jsp-keolis-in-eb67a93f83cf7876",
-      "company": "Keolis",
-      "company_id": "keolis",
-      "title": "Operations Manager",
-      "location": "Leesburg, VA",
-      "state": "VA",
-      "sector": "Transportation & Logistics",
-      "seniority": "Manager",
-      "url": "https://recruiting.ultipro.com/KEO1000KCS/JobBoard/1e6b743f-ed4b-4dd4-9c03-44d18e048af1/OpportunityDetail?opportunityId=c0a6ba0f-6eeb-49aa-bdf2-220eb1068b97&postingId=6da118a8-6dc1-4acb-9bb9-4ff2310ef654",
-      "posted_date": "2026-11-05",
       "source": "indeed"
     },
     {
@@ -3617,6 +3656,19 @@
       "source": "indeed"
     },
     {
+      "id": "jsp-keolis-in-28f658c9a196eb07",
+      "company": "Keolis",
+      "company_id": "keolis",
+      "title": "Road Supervisor",
+      "location": "Leesburg, VA",
+      "state": "VA",
+      "sector": "Transportation & Logistics",
+      "seniority": "Mid-level",
+      "url": "https://recruiting.ultipro.com/KEO1000KCS/JobBoard/1e6b743f-ed4b-4dd4-9c03-44d18e048af1/OpportunityDetail?opportunityId=556bff03-ce21-458d-a84e-38091804703d&postingId=8bbfc9d1-cf60-4d0c-bdfb-4b63f14c5ea9",
+      "posted_date": "2026-12-18",
+      "source": "indeed"
+    },
+    {
       "id": "jsp-keolis-in-5eeabf98a8b371fd",
       "company": "Keolis",
       "company_id": "keolis",
@@ -3627,6 +3679,19 @@
       "seniority": "Mid-level",
       "url": "https://recruiting.ultipro.com/KEO1000KCS/JobBoard/1e6b743f-ed4b-4dd4-9c03-44d18e048af1/OpportunityDetail?opportunityId=64cbed79-63c6-4b52-b553-95151890ad4b&postingId=42ddee7f-3378-4b5b-ba4b-77ccb47d81b4",
       "posted_date": "2026-12-09",
+      "source": "indeed"
+    },
+    {
+      "id": "jsp-keolis-in-7f032595648ae3e1",
+      "company": "Keolis",
+      "company_id": "keolis",
+      "title": "Utility Worker - FULL TIME",
+      "location": "Leesburg, VA",
+      "state": "VA",
+      "sector": "Transportation & Logistics",
+      "seniority": "Mid-level",
+      "url": "https://recruiting.ultipro.com/KEO1000KCS/JobBoard/1e6b743f-ed4b-4dd4-9c03-44d18e048af1/OpportunityDetail?opportunityId=f026bae8-22f1-4731-a5d4-eb207791d90d&postingId=ca8a6fcf-b668-449a-a85f-7274c42f65a3",
+      "posted_date": "2026-12-18",
       "source": "indeed"
     },
     {
@@ -3812,6 +3877,19 @@
       "source": "j2w"
     },
     {
+      "id": "j2w-career-1467937333",
+      "company": "Sonepar",
+      "company_id": "sonepar",
+      "title": "Counter Sales Representative II",
+      "location": "Virginia Beach, VA",
+      "state": "VA",
+      "sector": "Industrial Distribution",
+      "seniority": "Mid-level",
+      "url": "https://career.sonepar.com/job/Virginia-Beach-Counter-Sales-Representative-II-VA-23455/1467937333/",
+      "posted_date": "",
+      "source": "j2w"
+    },
+    {
       "id": "j2w-career-1431957033",
       "company": "Sonepar",
       "company_id": "sonepar",
@@ -3903,15 +3981,15 @@
       "source": "indeed"
     },
     {
-      "id": "jsp-transdev-in-2673f1ec019a3346",
+      "id": "jsp-transdev-in-a30fad5b8e5aa820",
       "company": "Transdev",
       "company_id": "transdev",
       "title": "Bus Driver - Fairfax Connector",
-      "location": "Herndon, VA",
+      "location": "Lorton, VA",
       "state": "VA",
       "sector": "Transportation & Logistics",
       "seniority": "Mid-level",
-      "url": "https://transdevna.jobs/D55560032472413581309FC4C69AEACD/job?vs=1554&utm_source=Indeed-DE&utm_medium=Job+Aggregator&utm_campaign=Indeed",
+      "url": "https://transdevna.jobs/385BD216F1524D5790E2E7348AEF2675/job?vs=1554&utm_source=Indeed-DE&utm_medium=Job+Aggregator&utm_campaign=Indeed",
       "posted_date": "2026-03-05",
       "source": "indeed"
     },
@@ -3929,15 +4007,15 @@
       "source": "indeed"
     },
     {
-      "id": "jsp-transdev-in-dc6727e06e5c604a",
+      "id": "jsp-transdev-in-bfb77155525e4868",
       "company": "Transdev",
       "company_id": "transdev",
       "title": "Diesel Mechanic",
-      "location": "Lorton, VA",
+      "location": "Herndon, VA",
       "state": "VA",
       "sector": "Transportation & Logistics",
       "seniority": "Mid-level",
-      "url": "https://transdevna.jobs/06547117373B4CAEA3D87F07680451B7/job?vs=1554&utm_source=Indeed-DE&utm_medium=Job+Aggregator&utm_campaign=Indeed",
+      "url": "https://transdevna.jobs/EE2DBA76083D4D2796BD4EC3A74BAA46/job?vs=1554&utm_source=Indeed-DE&utm_medium=Job+Aggregator&utm_campaign=Indeed",
       "posted_date": "2026-09-30",
       "source": "indeed"
     },
@@ -4371,19 +4449,6 @@
       "source": "indeed"
     },
     {
-      "id": "jsp-veolia-in-1d96d11e4a0a9a6c",
-      "company": "Veolia",
-      "company_id": "veolia",
-      "title": "Mechanical Technician (6am-2:45pm)",
-      "location": "Norfolk, VA",
-      "state": "VA",
-      "sector": "Energy & Environment",
-      "seniority": "Mid-level",
-      "url": "https://jobs.smartrecruiters.com/Veolia/744000167147494-mechanical-technician-6am-2-45pm-",
-      "posted_date": "2026-12-15",
-      "source": "indeed"
-    },
-    {
       "id": "jsp-veolia-in-5f05a51ca8cd213b",
       "company": "Veolia",
       "company_id": "veolia",
@@ -4536,6 +4601,19 @@
       "sector": "Manufacturing & Materials",
       "seniority": "Mid-level",
       "url": "https://jobs.constellium.com/job/Ravenswood-Automation-Engineer-WV-26164-0068/1443428133/",
+      "posted_date": "",
+      "source": "j2w"
+    },
+    {
+      "id": "j2w-jobs-1418346433",
+      "company": "Constellium",
+      "company_id": "constellium",
+      "title": "Automation Manager",
+      "location": "Ravenswood, WV",
+      "state": "WV",
+      "sector": "Manufacturing & Materials",
+      "seniority": "Manager",
+      "url": "https://jobs.constellium.com/job/Ravenswood-Automation-Manager-WV-26164-0068/1418346433/",
       "posted_date": "",
       "source": "j2w"
     },
@@ -4761,6 +4839,19 @@
       "source": "j2w"
     },
     {
+      "id": "j2w-jobs-1436362433",
+      "company": "Constellium",
+      "company_id": "constellium",
+      "title": "Metal Control Supervisor",
+      "location": "Ravenswood, WV",
+      "state": "WV",
+      "sector": "Manufacturing & Materials",
+      "seniority": "Mid-level",
+      "url": "https://jobs.constellium.com/job/Ravenswood-Metal-Control-Supervisor-WV-26164-0068/1436362433/",
+      "posted_date": "",
+      "source": "j2w"
+    },
+    {
       "id": "j2w-jobs-1036922601",
       "company": "Constellium",
       "company_id": "constellium",
@@ -4852,6 +4943,19 @@
       "source": "j2w"
     },
     {
+      "id": "j2w-jobs-1453986733",
+      "company": "Constellium",
+      "company_id": "constellium",
+      "title": "Reliability Scheduler",
+      "location": "Ravenswood, WV",
+      "state": "WV",
+      "sector": "Manufacturing & Materials",
+      "seniority": "Mid-level",
+      "url": "https://jobs.constellium.com/job/Ravenswood-Reliability-Scheduler-WV-26164-0068/1453986733/",
+      "posted_date": "",
+      "source": "j2w"
+    },
+    {
       "id": "j2w-jobs-1376272033",
       "company": "Constellium",
       "company_id": "constellium",
@@ -4902,19 +5006,6 @@
       "url": "https://external-careers-sodexo.icims.com/jobs/search?ss=1",
       "posted_date": "",
       "source": "manual_link"
-    },
-    {
-      "id": "jsp-veolia-in-c46386d4538961d0",
-      "company": "Veolia",
-      "company_id": "veolia",
-      "title": "Wastewater Operator",
-      "location": "Bridgeport, WV",
-      "state": "WV",
-      "sector": "Energy & Environment",
-      "seniority": "Mid-level",
-      "url": "https://jobs.smartrecruiters.com/Veolia/744000167170388-wastewater-operator",
-      "posted_date": "2026-12-15",
-      "source": "indeed"
     },
     {
       "id": "profils-vinci-WV",
