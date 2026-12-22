@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-21T14:56:22.933296+00:00",
-  "total": 384,
+  "last_updated": "2026-12-22T13:56:25.919578+00:00",
+  "total": 356,
   "jobs": [
     {
       "id": "sr-744000159225009",
@@ -276,6 +276,19 @@
       "source": "manual_link"
     },
     {
+      "id": "engie-72589-DC",
+      "company": "Engie",
+      "company_id": "engie",
+      "title": "Construction Management Senior",
+      "location": "Washington, DC",
+      "state": "DC",
+      "sector": "Energy & Environment",
+      "seniority": "Manager",
+      "url": "https://jobs.engie.com/search/?q=Construction%20Management%20Senior",
+      "posted_date": "",
+      "source": "engie"
+    },
+    {
       "id": "engie-74153-DC",
       "company": "Engie",
       "company_id": "engie",
@@ -285,6 +298,32 @@
       "sector": "Energy & Environment",
       "seniority": "Senior",
       "url": "https://jobs.engie.com/search/?q=Contracts%20Analyst%20Senior",
+      "posted_date": "",
+      "source": "engie"
+    },
+    {
+      "id": "engie-73185-DC",
+      "company": "Engie",
+      "company_id": "engie",
+      "title": "Electrical Distribution Sup",
+      "location": "Washington, DC",
+      "state": "DC",
+      "sector": "Energy & Environment",
+      "seniority": "Mid-level",
+      "url": "https://jobs.engie.com/search/?q=Electrical%20Distribution%20Sup",
+      "posted_date": "",
+      "source": "engie"
+    },
+    {
+      "id": "engie-72921-DC",
+      "company": "Engie",
+      "company_id": "engie",
+      "title": "GU Electrician, High Voltage",
+      "location": "Washington, DC",
+      "state": "DC",
+      "sector": "Energy & Environment",
+      "seniority": "Mid-level",
+      "url": "https://jobs.engie.com/search/?q=GU%20Electrician%2C%20High%20Voltage",
       "posted_date": "",
       "source": "engie"
     },
@@ -363,19 +402,6 @@
       "sector": "Energy & Environment",
       "seniority": "Manager",
       "url": "https://jobs.engie.com/search/?q=Project%20Management%20II_EGPM1H",
-      "posted_date": "",
-      "source": "engie"
-    },
-    {
-      "id": "engie-75895-DC",
-      "company": "Engie",
-      "company_id": "engie",
-      "title": "Project Management Senior_EGPM1I",
-      "location": "Washington, DC",
-      "state": "DC",
-      "sector": "Energy & Environment",
-      "seniority": "Manager",
-      "url": "https://jobs.engie.com/search/?q=Project%20Management%20Senior_EGPM1I",
       "posted_date": "",
       "source": "engie"
     },
@@ -666,17 +692,17 @@
       "source": "manual_link"
     },
     {
-      "id": "jsp-orano-MD",
+      "id": "jsp-orano-in-933f069a8832c1df",
       "company": "Orano",
       "company_id": "orano",
-      "title": "Voir les offres d'emploi →",
-      "location": "MD",
+      "title": "Purchasing Manager",
+      "location": "Columbia, MD",
       "state": "MD",
       "sector": "Energy & Environment",
-      "seniority": "N/A",
-      "url": "https://www.orano.group/en/careers",
-      "posted_date": "",
-      "source": "manual_link"
+      "seniority": "Manager",
+      "url": "https://jobs.orano.group/en_US/jobs/JobDetail/Purchasing-Manager/17130?source=External%2BCareers%2BMarketplace",
+      "posted_date": "2026-11-10",
+      "source": "indeed"
     },
     {
       "id": "profils-safran-193206",
@@ -744,93 +770,15 @@
       "source": "manual_link"
     },
     {
-      "id": "j2w-career-1434892833",
+      "id": "j2w-career-1467478733",
       "company": "Sonepar",
       "company_id": "sonepar",
-      "title": "Assistant Project Manager",
-      "location": "Upper Marlboro, MD",
-      "state": "MD",
-      "sector": "Industrial Distribution",
-      "seniority": "Manager",
-      "url": "https://career.sonepar.com/job/Upper-Marlboro-Assistant-Project-Manager-MD-20774/1434892833/",
-      "posted_date": "",
-      "source": "j2w"
-    },
-    {
-      "id": "j2w-career-1456207533",
-      "company": "Sonepar",
-      "company_id": "sonepar",
-      "title": "Commodity Product Manager",
-      "location": "Upper Marlboro, MD",
-      "state": "MD",
-      "sector": "Industrial Distribution",
-      "seniority": "Manager",
-      "url": "https://career.sonepar.com/job/Upper-Marlboro-Commodity-Product-Manager-MD-20774/1456207533/",
-      "posted_date": "",
-      "source": "j2w"
-    },
-    {
-      "id": "j2w-career-1467294733",
-      "company": "Sonepar",
-      "company_id": "sonepar",
-      "title": "Counter Sales Representative - Cumberland",
+      "title": "Driver",
       "location": "Cumberland, MD",
       "state": "MD",
       "sector": "Industrial Distribution",
       "seniority": "Mid-level",
-      "url": "https://career.sonepar.com/job/Cumberland-Counter-Sales-Representative-Cumberland-MD-21502/1467294733/",
-      "posted_date": "",
-      "source": "j2w"
-    },
-    {
-      "id": "j2w-career-1466505133",
-      "company": "Sonepar",
-      "company_id": "sonepar",
-      "title": "Counter Sales Representative - White Plains",
-      "location": "White Plains, MD",
-      "state": "MD",
-      "sector": "Industrial Distribution",
-      "seniority": "Mid-level",
-      "url": "https://career.sonepar.com/job/White-Plains-Counter-Sales-Representative-White-Plains-MD-20695/1466505133/",
-      "posted_date": "",
-      "source": "j2w"
-    },
-    {
-      "id": "j2w-career-1424902433",
-      "company": "Sonepar",
-      "company_id": "sonepar",
-      "title": "Data Center Business Development Manager",
-      "location": "Upper Marlboro, MD",
-      "state": "MD",
-      "sector": "Industrial Distribution",
-      "seniority": "Manager",
-      "url": "https://career.sonepar.com/job/Upper-Marlboro-Data-Center-Business-Development-Manager-MD-20774/1424902433/",
-      "posted_date": "",
-      "source": "j2w"
-    },
-    {
-      "id": "j2w-career-1450814133",
-      "company": "Sonepar",
-      "company_id": "sonepar",
-      "title": "Director Credit",
-      "location": "Upper Marlboro, MD",
-      "state": "MD",
-      "sector": "Industrial Distribution",
-      "seniority": "Director/VP",
-      "url": "https://career.sonepar.com/job/Upper-Marlboro-Director-Credit-MD-20774/1450814133/",
-      "posted_date": "",
-      "source": "j2w"
-    },
-    {
-      "id": "j2w-career-1449021533",
-      "company": "Sonepar",
-      "company_id": "sonepar",
-      "title": "Director Purchasing",
-      "location": "Upper Marlboro, MD",
-      "state": "MD",
-      "sector": "Industrial Distribution",
-      "seniority": "Director/VP",
-      "url": "https://career.sonepar.com/job/Upper-Marlboro-Director-Purchasing-MD-20774/1449021533/",
+      "url": "https://career.sonepar.com/job/Cumberland-Driver-MD-21502/1467478733/",
       "posted_date": "",
       "source": "j2w"
     },
@@ -848,19 +796,6 @@
       "source": "j2w"
     },
     {
-      "id": "j2w-career-1467478733",
-      "company": "Sonepar",
-      "company_id": "sonepar",
-      "title": "Driver",
-      "location": "Cumberland, MD",
-      "state": "MD",
-      "sector": "Industrial Distribution",
-      "seniority": "Mid-level",
-      "url": "https://career.sonepar.com/job/Cumberland-Driver-MD-21502/1467478733/",
-      "posted_date": "",
-      "source": "j2w"
-    },
-    {
       "id": "j2w-career-1463613933",
       "company": "Sonepar",
       "company_id": "sonepar",
@@ -870,201 +805,6 @@
       "sector": "Industrial Distribution",
       "seniority": "Senior",
       "url": "https://career.sonepar.com/job/Hagerstown-Driver-Lead-MD-21740/1463613933/",
-      "posted_date": "",
-      "source": "j2w"
-    },
-    {
-      "id": "j2w-career-1458990333",
-      "company": "Sonepar",
-      "company_id": "sonepar",
-      "title": "Inbound Admin",
-      "location": "Upper Marlboro, MD",
-      "state": "MD",
-      "sector": "Industrial Distribution",
-      "seniority": "Mid-level",
-      "url": "https://career.sonepar.com/job/Upper-Marlboro-Inbound-Admin-MD-20774/1458990333/",
-      "posted_date": "",
-      "source": "j2w"
-    },
-    {
-      "id": "j2w-career-1446133933",
-      "company": "Sonepar",
-      "company_id": "sonepar",
-      "title": "Inventory Control Coordinator II",
-      "location": "Upper Marlboro, MD",
-      "state": "MD",
-      "sector": "Industrial Distribution",
-      "seniority": "Mid-level",
-      "url": "https://career.sonepar.com/job/Upper-Marlboro-Inventory-Control-Coordinator-II-MD-20774/1446133933/",
-      "posted_date": "",
-      "source": "j2w"
-    },
-    {
-      "id": "j2w-career-1464399033",
-      "company": "Sonepar",
-      "company_id": "sonepar",
-      "title": "Inventory Control Quality Assurance",
-      "location": "Upper Marlboro, MD",
-      "state": "MD",
-      "sector": "Industrial Distribution",
-      "seniority": "Mid-level",
-      "url": "https://career.sonepar.com/job/Upper-Marlboro-Inventory-Control-Quality-Assurance-MD-20774/1464399033/",
-      "posted_date": "",
-      "source": "j2w"
-    },
-    {
-      "id": "j2w-career-1467278333",
-      "company": "Sonepar",
-      "company_id": "sonepar",
-      "title": "Inventory Control Specialist - Wire",
-      "location": "Upper Marlboro, MD",
-      "state": "MD",
-      "sector": "Industrial Distribution",
-      "seniority": "Mid-level",
-      "url": "https://career.sonepar.com/job/Upper-Marlboro-Inventory-Control-Specialist-Wire-MD-20774/1467278333/",
-      "posted_date": "",
-      "source": "j2w"
-    },
-    {
-      "id": "j2w-career-1451750633",
-      "company": "Sonepar",
-      "company_id": "sonepar",
-      "title": "Lead Warehouse Associate",
-      "location": "Hagerstown, MD",
-      "state": "MD",
-      "sector": "Industrial Distribution",
-      "seniority": "Senior",
-      "url": "https://career.sonepar.com/job/Hagerstown-Lead-Warehouse-Associate-MD-21740/1451750633/",
-      "posted_date": "",
-      "source": "j2w"
-    },
-    {
-      "id": "j2w-career-1462686033",
-      "company": "Sonepar",
-      "company_id": "sonepar",
-      "title": "Lighting Estimator",
-      "location": "Upper Marlboro, MD",
-      "state": "MD",
-      "sector": "Industrial Distribution",
-      "seniority": "Mid-level",
-      "url": "https://career.sonepar.com/job/Upper-Marlboro-Lighting-Estimator-MD-20774/1462686033/",
-      "posted_date": "",
-      "source": "j2w"
-    },
-    {
-      "id": "j2w-career-1450488933",
-      "company": "Sonepar",
-      "company_id": "sonepar",
-      "title": "Manager Vendor Managed Inventory",
-      "location": "Upper Marlboro, MD",
-      "state": "MD",
-      "sector": "Industrial Distribution",
-      "seniority": "Manager",
-      "url": "https://career.sonepar.com/job/Upper-Marlboro-Manager-Vendor-Managed-Inventory-MD-20774/1450488933/",
-      "posted_date": "",
-      "source": "j2w"
-    },
-    {
-      "id": "j2w-career-1458590033",
-      "company": "Sonepar",
-      "company_id": "sonepar",
-      "title": "Marketing Specialist",
-      "location": "Upper Marlboro, MD",
-      "state": "MD",
-      "sector": "Industrial Distribution",
-      "seniority": "Mid-level",
-      "url": "https://career.sonepar.com/job/Upper-Marlboro-Marketing-Specialist-MD-20774/1458590033/",
-      "posted_date": "",
-      "source": "j2w"
-    },
-    {
-      "id": "j2w-career-1458483833",
-      "company": "Sonepar",
-      "company_id": "sonepar",
-      "title": "Medium Voltage Business Development Manager",
-      "location": "Upper Marlboro, MD",
-      "state": "MD",
-      "sector": "Industrial Distribution",
-      "seniority": "Manager",
-      "url": "https://career.sonepar.com/job/Upper-Marlboro-Medium-Voltage-Business-Development-Manager-MD-20774/1458483833/",
-      "posted_date": "",
-      "source": "j2w"
-    },
-    {
-      "id": "j2w-career-1462755833",
-      "company": "Sonepar",
-      "company_id": "sonepar",
-      "title": "Project Coordinator",
-      "location": "Upper Marlboro, MD",
-      "state": "MD",
-      "sector": "Industrial Distribution",
-      "seniority": "Mid-level",
-      "url": "https://career.sonepar.com/job/Upper-Marlboro-Project-Coordinator-MD-20774/1462755833/",
-      "posted_date": "",
-      "source": "j2w"
-    },
-    {
-      "id": "j2w-career-1450509233",
-      "company": "Sonepar",
-      "company_id": "sonepar",
-      "title": "Sales, Operations & Supply Chain Rotational Program",
-      "location": "Upper Marlboro, MD",
-      "state": "MD",
-      "sector": "Industrial Distribution",
-      "seniority": "Mid-level",
-      "url": "https://career.sonepar.com/job/Upper-Marlboro-Sales%2C-Operations-&-Supply-Chain-Rotational-Program-MD-20774/1450509233/",
-      "posted_date": "",
-      "source": "j2w"
-    },
-    {
-      "id": "j2w-career-1450944633",
-      "company": "Sonepar",
-      "company_id": "sonepar",
-      "title": "Solar Inside Sales Representative",
-      "location": "Upper Marlboro, MD",
-      "state": "MD",
-      "sector": "Industrial Distribution",
-      "seniority": "Mid-level",
-      "url": "https://career.sonepar.com/job/Upper-Marlboro-Solar-Inside-Sales-Representative-MD-20774/1450944633/",
-      "posted_date": "",
-      "source": "j2w"
-    },
-    {
-      "id": "j2w-career-1462721033",
-      "company": "Sonepar",
-      "company_id": "sonepar",
-      "title": "Switch Gear Project Manager",
-      "location": "Upper Marlboro, MD",
-      "state": "MD",
-      "sector": "Industrial Distribution",
-      "seniority": "Manager",
-      "url": "https://career.sonepar.com/job/Upper-Marlboro-Switch-Gear-Project-Manager-MD-20774/1462721033/",
-      "posted_date": "",
-      "source": "j2w"
-    },
-    {
-      "id": "j2w-career-1463667533",
-      "company": "Sonepar",
-      "company_id": "sonepar",
-      "title": "Warehouse Picker",
-      "location": "Upper Marlboro, MD",
-      "state": "MD",
-      "sector": "Industrial Distribution",
-      "seniority": "Mid-level",
-      "url": "https://career.sonepar.com/job/Upper-Marlboro-Warehouse-Picker-MD-20774/1463667533/",
-      "posted_date": "",
-      "source": "j2w"
-    },
-    {
-      "id": "j2w-career-1466019633",
-      "company": "Sonepar",
-      "company_id": "sonepar",
-      "title": "Wire Cutter",
-      "location": "Upper Marlboro, MD",
-      "state": "MD",
-      "sector": "Industrial Distribution",
-      "seniority": "Mid-level",
-      "url": "https://career.sonepar.com/job/Upper-Marlboro-Wire-Cutter-MD-20774/1466019633/",
       "posted_date": "",
       "source": "j2w"
     },
@@ -1199,19 +939,6 @@
       "source": "indeed"
     },
     {
-      "id": "jsp-transdev-in-225d9688db719d57",
-      "company": "Transdev",
-      "company_id": "transdev",
-      "title": "Fueler",
-      "location": "Capitol Heights, MD",
-      "state": "MD",
-      "sector": "Transportation & Logistics",
-      "seniority": "Mid-level",
-      "url": "https://transdevna.jobs/3D2C1A9EE6504A2E915C6249228DD3F7/job?vs=1554&utm_source=Indeed-DE&utm_medium=Job+Aggregator&utm_campaign=Indeed",
-      "posted_date": "2026-05-22",
-      "source": "indeed"
-    },
-    {
       "id": "jsp-transdev-in-e12ebad8e619dc95",
       "company": "Transdev",
       "company_id": "transdev",
@@ -1316,15 +1043,15 @@
       "source": "indeed"
     },
     {
-      "id": "jsp-transdev-in-b66e876b590680e5",
+      "id": "jsp-transdev-in-669a30699b4cd269",
       "company": "Transdev",
       "company_id": "transdev",
       "title": "Part Time CDL Driver",
-      "location": "Silver Spring, MD",
+      "location": "Rockville, MD",
       "state": "MD",
       "sector": "Transportation & Logistics",
       "seniority": "Mid-level",
-      "url": "https://transdevna.jobs/7AD4DAB3FC654D01B43D4CD2F3008966/job?vs=1554&utm_source=Indeed-DE&utm_medium=Job+Aggregator&utm_campaign=Indeed",
+      "url": "https://transdevna.jobs/11507631DF6C41EE94BA9037270DA82B/job?vs=1554&utm_source=Indeed-DE&utm_medium=Job+Aggregator&utm_campaign=Indeed",
       "posted_date": "2026-07-21",
       "source": "indeed"
     },
@@ -1966,6 +1693,19 @@
       "source": "indeed"
     },
     {
+      "id": "jsp-capgemini-in-5567f994ee5e7f84",
+      "company": "Capgemini",
+      "company_id": "capgemini",
+      "title": "PM/QA Manager",
+      "location": "Malvern, PA",
+      "state": "PA",
+      "sector": "Technology & IT",
+      "seniority": "Manager",
+      "url": "https://capgemini.talentnet.community/jobs/6cd0b5a2-29dd-4804-8ef4-d96649b70afa",
+      "posted_date": "2026-10-30",
+      "source": "indeed"
+    },
+    {
       "id": "jsp-capgemini-in-369731954be1da5b",
       "company": "Capgemini",
       "company_id": "capgemini",
@@ -2093,6 +1833,19 @@
       "seniority": "Mid-level",
       "url": "https://forvis.avature.net/experiencedcareers/JobDetail/Business-Development-Executive-Pittsburgh/15905",
       "posted_date": "2026-11-25",
+      "source": "indeed"
+    },
+    {
+      "id": "jsp-mazars-in-cd0cc0b9fc87e995",
+      "company": "Forvis Mazars",
+      "company_id": "mazars",
+      "title": "Senior Recruiter, Experienced Talent",
+      "location": "Pittsburgh, PA",
+      "state": "PA",
+      "sector": "Consulting & Professional Services",
+      "seniority": "Senior",
+      "url": "https://forvis.avature.net/experiencedcareers/JobDetail/Senior-Recruiter-Experienced-Talent/15965",
+      "posted_date": "2026-12-16",
       "source": "indeed"
     },
     {
@@ -2564,32 +2317,6 @@
       "source": "manual_link"
     },
     {
-      "id": "j2w-career-1437317033",
-      "company": "Sonepar",
-      "company_id": "sonepar",
-      "title": "Counter Sales Representative - Quakertown, PA",
-      "location": "Quakertown, PA",
-      "state": "PA",
-      "sector": "Industrial Distribution",
-      "seniority": "Mid-level",
-      "url": "https://career.sonepar.com/job/Quakertown-Counter-Sales-Representative-Quakertown%2C-PA-PA-18951/1437317033/",
-      "posted_date": "",
-      "source": "j2w"
-    },
-    {
-      "id": "j2w-career-1456172533",
-      "company": "Sonepar",
-      "company_id": "sonepar",
-      "title": "Cross Dock Supervisor",
-      "location": "York, PA",
-      "state": "PA",
-      "sector": "Industrial Distribution",
-      "seniority": "Mid-level",
-      "url": "https://career.sonepar.com/job/York-Cross-Dock-Supervisor-PA-17402/1456172533/",
-      "posted_date": "",
-      "source": "j2w"
-    },
-    {
       "id": "j2w-career-1466488733",
       "company": "Sonepar",
       "company_id": "sonepar",
@@ -2616,19 +2343,6 @@
       "source": "j2w"
     },
     {
-      "id": "j2w-career-1462316733",
-      "company": "Sonepar",
-      "company_id": "sonepar",
-      "title": "Material Handler",
-      "location": "Latrobe, PA",
-      "state": "PA",
-      "sector": "Industrial Distribution",
-      "seniority": "Mid-level",
-      "url": "https://career.sonepar.com/job/Latrobe-Material-Handler-PA-15650/1462316733/",
-      "posted_date": "",
-      "source": "j2w"
-    },
-    {
       "id": "j2w-career-1464014033",
       "company": "Sonepar",
       "company_id": "sonepar",
@@ -2642,15 +2356,15 @@
       "source": "j2w"
     },
     {
-      "id": "j2w-career-1453446233",
+      "id": "j2w-career-1462316733",
       "company": "Sonepar",
       "company_id": "sonepar",
-      "title": "Warehouse Associate - Fairless HIlls, PA",
-      "location": "Fairless Hills, PA",
+      "title": "Material Handler",
+      "location": "Latrobe, PA",
       "state": "PA",
       "sector": "Industrial Distribution",
       "seniority": "Mid-level",
-      "url": "https://career.sonepar.com/job/Fairless-Hills-Warehouse-Associate-Fairless-HIlls%2C-PA-PA-19030/1453446233/",
+      "url": "https://career.sonepar.com/job/Latrobe-Material-Handler-PA-15650/1462316733/",
       "posted_date": "",
       "source": "j2w"
     },
@@ -2664,19 +2378,6 @@
       "sector": "Industrial Distribution",
       "seniority": "Mid-level",
       "url": "https://career.sonepar.com/job/Bethlehem-Warehouse-Associate-Bethlehem%2C-PA-PA-18017/1460412633/",
-      "posted_date": "",
-      "source": "j2w"
-    },
-    {
-      "id": "j2w-career-1464026433",
-      "company": "Sonepar",
-      "company_id": "sonepar",
-      "title": "Warehouse Supervisor",
-      "location": "Northhampton, PA",
-      "state": "PA",
-      "sector": "Industrial Distribution",
-      "seniority": "Mid-level",
-      "url": "https://career.sonepar.com/job/Northhampton-Warehouse-Supervisor-PA-18067/1464026433/",
       "posted_date": "",
       "source": "j2w"
     },
@@ -2863,6 +2564,19 @@
       "source": "indeed"
     },
     {
+      "id": "jsp-transdev-in-4d17691da76c0720",
+      "company": "Transdev",
+      "company_id": "transdev",
+      "title": "Transit Bus Driver - CDL Required",
+      "location": "Canonsburg, PA",
+      "state": "PA",
+      "sector": "Transportation & Logistics",
+      "seniority": "Mid-level",
+      "url": "https://transdevna.jobs/F95FC19191024EFBAABFFB110BB0372F/job?vs=1554&utm_source=Indeed-DE&utm_medium=Job+Aggregator&utm_campaign=Indeed",
+      "posted_date": "2026-11-23",
+      "source": "indeed"
+    },
+    {
       "id": "jsp-transdev-in-f4ca21da70b376a3",
       "company": "Transdev",
       "company_id": "transdev",
@@ -2889,15 +2603,15 @@
       "source": "indeed"
     },
     {
-      "id": "jsp-veolia-in-1e0372622989bd2f",
+      "id": "jsp-veolia-in-1816cc8a9cdd5157",
       "company": "Veolia",
       "company_id": "veolia",
       "title": "Dispatchable Field Service Representative",
-      "location": "Bethel Park, PA",
+      "location": "Pittsburgh, PA",
       "state": "PA",
       "sector": "Energy & Environment",
       "seniority": "Mid-level",
-      "url": "https://jobs.smartrecruiters.com/Veolia/744000167938958-dispatchable-field-service-representative",
+      "url": "https://jobs.smartrecruiters.com/Veolia/744000167938964-dispatchable-field-service-representative",
       "posted_date": "2026-12-18",
       "source": "indeed"
     },
@@ -3708,19 +3422,6 @@
       "source": "manual_link"
     },
     {
-      "id": "jsp-orano-VA",
-      "company": "Orano",
-      "company_id": "orano",
-      "title": "Voir les offres d'emploi →",
-      "location": "VA",
-      "state": "VA",
-      "sector": "Energy & Environment",
-      "seniority": "N/A",
-      "url": "https://www.orano.group/en/careers",
-      "posted_date": "",
-      "source": "manual_link"
-    },
-    {
       "id": "profils-safran-193835",
       "company": "Safran",
       "company_id": "safran",
@@ -3773,19 +3474,6 @@
       "source": "j2w"
     },
     {
-      "id": "j2w-career-1458478233",
-      "company": "Sonepar",
-      "company_id": "sonepar",
-      "title": "Area Sales Manager",
-      "location": "Richmond, VA",
-      "state": "VA",
-      "sector": "Industrial Distribution",
-      "seniority": "Manager",
-      "url": "https://career.sonepar.com/job/Richmond-Area-Sales-Manager-VA-23230/1458478233/",
-      "posted_date": "",
-      "source": "j2w"
-    },
-    {
       "id": "j2w-career-1433603633",
       "company": "Sonepar",
       "company_id": "sonepar",
@@ -3812,19 +3500,6 @@
       "source": "j2w"
     },
     {
-      "id": "j2w-career-1463534433",
-      "company": "Sonepar",
-      "company_id": "sonepar",
-      "title": "Counter Sales Representative - Alexandria",
-      "location": "Alexandria, VA",
-      "state": "VA",
-      "sector": "Industrial Distribution",
-      "seniority": "Mid-level",
-      "url": "https://career.sonepar.com/job/Alexandria-Counter-Sales-Representative-Alexandria-VA-22312/1463534433/",
-      "posted_date": "",
-      "source": "j2w"
-    },
-    {
       "id": "j2w-career-1462661533",
       "company": "Sonepar",
       "company_id": "sonepar",
@@ -3834,32 +3509,6 @@
       "sector": "Industrial Distribution",
       "seniority": "Mid-level",
       "url": "https://career.sonepar.com/job/Richmond-Counter-Sales-Representative-Richmond-VA-23236/1462661533/",
-      "posted_date": "",
-      "source": "j2w"
-    },
-    {
-      "id": "j2w-career-1467290533",
-      "company": "Sonepar",
-      "company_id": "sonepar",
-      "title": "Counter Sales Representative - Sterling",
-      "location": "Sterling, VA",
-      "state": "VA",
-      "sector": "Industrial Distribution",
-      "seniority": "Mid-level",
-      "url": "https://career.sonepar.com/job/Sterling-Counter-Sales-Representative-Sterling-VA-20166/1467290533/",
-      "posted_date": "",
-      "source": "j2w"
-    },
-    {
-      "id": "j2w-career-1467937333",
-      "company": "Sonepar",
-      "company_id": "sonepar",
-      "title": "Counter Sales Representative - Virginia Beach",
-      "location": "Virginia Beach, VA",
-      "state": "VA",
-      "sector": "Industrial Distribution",
-      "seniority": "Mid-level",
-      "url": "https://career.sonepar.com/job/Virginia-Beach-Counter-Sales-Representative-Virginia-Beach-VA-23455/1467937333/",
       "posted_date": "",
       "source": "j2w"
     },
@@ -3886,19 +3535,6 @@
       "sector": "Industrial Distribution",
       "seniority": "Manager",
       "url": "https://career.sonepar.com/job/Roanoke-PNP-Account-Manager-VA-24012/1466090833/",
-      "posted_date": "",
-      "source": "j2w"
-    },
-    {
-      "id": "j2w-career-1460451033",
-      "company": "Sonepar",
-      "company_id": "sonepar",
-      "title": "Warehouse Associate/Back-Up Driver",
-      "location": "Creston, IA",
-      "state": "VA",
-      "sector": "Industrial Distribution",
-      "seniority": "Mid-level",
-      "url": "https://career.sonepar.com/job/Creston-Warehouse-AssociateBack-Up-Driver-IA-50801/1460451033/",
       "posted_date": "",
       "source": "j2w"
     },
@@ -3955,15 +3591,15 @@
       "source": "indeed"
     },
     {
-      "id": "jsp-transdev-in-2673f1ec019a3346",
+      "id": "jsp-transdev-in-a30fad5b8e5aa820",
       "company": "Transdev",
       "company_id": "transdev",
       "title": "Bus Driver - Fairfax Connector",
-      "location": "Herndon, VA",
+      "location": "Lorton, VA",
       "state": "VA",
       "sector": "Transportation & Logistics",
       "seniority": "Mid-level",
-      "url": "https://transdevna.jobs/D55560032472413581309FC4C69AEACD/job?vs=1554&utm_source=Indeed-DE&utm_medium=Job+Aggregator&utm_campaign=Indeed",
+      "url": "https://transdevna.jobs/385BD216F1524D5790E2E7348AEF2675/job?vs=1554&utm_source=Indeed-DE&utm_medium=Job+Aggregator&utm_campaign=Indeed",
       "posted_date": "2026-03-05",
       "source": "indeed"
     },
@@ -3981,15 +3617,15 @@
       "source": "indeed"
     },
     {
-      "id": "jsp-transdev-in-bfb77155525e4868",
+      "id": "jsp-transdev-in-dc6727e06e5c604a",
       "company": "Transdev",
       "company_id": "transdev",
       "title": "Diesel Mechanic",
-      "location": "Herndon, VA",
+      "location": "Lorton, VA",
       "state": "VA",
       "sector": "Transportation & Logistics",
       "seniority": "Mid-level",
-      "url": "https://transdevna.jobs/EE2DBA76083D4D2796BD4EC3A74BAA46/job?vs=1554&utm_source=Indeed-DE&utm_medium=Job+Aggregator&utm_campaign=Indeed",
+      "url": "https://transdevna.jobs/06547117373B4CAEA3D87F07680451B7/job?vs=1554&utm_source=Indeed-DE&utm_medium=Job+Aggregator&utm_campaign=Indeed",
       "posted_date": "2026-09-30",
       "source": "indeed"
     },
@@ -4345,7 +3981,7 @@
       "source": "indeed"
     },
     {
-      "id": "jsp-veolia-in-3c201bc6c55059f7",
+      "id": "jsp-veolia-in-134a21721a65673d",
       "company": "Veolia",
       "company_id": "veolia",
       "title": "Instrument & Electrical Technician",
@@ -4353,8 +3989,8 @@
       "state": "VA",
       "sector": "Energy & Environment",
       "seniority": "Mid-level",
-      "url": "https://jobs.smartrecruiters.com/VeoliaEnvironnementSA/744000158081650-instrument-electrical-technician",
-      "posted_date": "2026-10-27",
+      "url": "https://jobs.smartrecruiters.com/Veolia/744000167137766-instrument-electrical-technician",
+      "posted_date": "2026-12-15",
       "source": "indeed"
     },
     {
