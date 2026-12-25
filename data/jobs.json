@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-24T13:43:56.993787+00:00",
-  "total": 384,
+  "last_updated": "2026-12-25T13:34:53.871511+00:00",
+  "total": 390,
   "jobs": [
     {
       "id": "sr-744000159225009",
@@ -68,19 +68,6 @@
       "source": "smartrecruiters"
     },
     {
-      "id": "sr-744000150698547",
-      "company": "Accor",
-      "company_id": "accor",
-      "title": "Director of Finance & Business Support",
-      "location": "Washington, Dc, Us",
-      "state": "DC",
-      "sector": "Hospitality & Services",
-      "seniority": "Director/VP",
-      "url": "https://jobs.smartrecruiters.com/AccorHotel/744000150698547",
-      "posted_date": "2026-09-21",
-      "source": "smartrecruiters"
-    },
-    {
       "id": "sr-744000156061329",
       "company": "Accor",
       "company_id": "accor",
@@ -130,19 +117,6 @@
       "seniority": "Mid-level",
       "url": "https://jobs.smartrecruiters.com/AccorHotel/744000168043639",
       "posted_date": "2026-12-20",
-      "source": "smartrecruiters"
-    },
-    {
-      "id": "sr-744000150673464",
-      "company": "Accor",
-      "company_id": "accor",
-      "title": "In Room Dining Server",
-      "location": "Washington, Dc, Us",
-      "state": "DC",
-      "sector": "Hospitality & Services",
-      "seniority": "Mid-level",
-      "url": "https://jobs.smartrecruiters.com/AccorHotel/744000150673464",
-      "posted_date": "2026-09-21",
       "source": "smartrecruiters"
     },
     {
@@ -302,6 +276,32 @@
       "source": "engie"
     },
     {
+      "id": "engie-74153-DC",
+      "company": "Engie",
+      "company_id": "engie",
+      "title": "Contracts Analyst Senior",
+      "location": "Washington, DC",
+      "state": "DC",
+      "sector": "Energy & Environment",
+      "seniority": "Senior",
+      "url": "https://jobs.engie.com/search/?q=Contracts%20Analyst%20Senior",
+      "posted_date": "",
+      "source": "engie"
+    },
+    {
+      "id": "engie-73185-DC",
+      "company": "Engie",
+      "company_id": "engie",
+      "title": "Electrical Distribution Sup",
+      "location": "Washington, DC",
+      "state": "DC",
+      "sector": "Energy & Environment",
+      "seniority": "Mid-level",
+      "url": "https://jobs.engie.com/search/?q=Electrical%20Distribution%20Sup",
+      "posted_date": "",
+      "source": "engie"
+    },
+    {
       "id": "engie-76456-DC",
       "company": "Engie",
       "company_id": "engie",
@@ -341,6 +341,32 @@
       "source": "engie"
     },
     {
+      "id": "engie-72160-DC",
+      "company": "Engie",
+      "company_id": "engie",
+      "title": "Mechanical Distribution Sup",
+      "location": "Washington, DC",
+      "state": "DC",
+      "sector": "Energy & Environment",
+      "seniority": "Mid-level",
+      "url": "https://jobs.engie.com/search/?q=Mechanical%20Distribution%20Sup",
+      "posted_date": "",
+      "source": "engie"
+    },
+    {
+      "id": "engie-72177-DC",
+      "company": "Engie",
+      "company_id": "engie",
+      "title": "Ops, Maintenance Tech 2",
+      "location": "Washington, DC",
+      "state": "DC",
+      "sector": "Energy & Environment",
+      "seniority": "Mid-level",
+      "url": "https://jobs.engie.com/search/?q=Ops%2C%20Maintenance%20Tech%202",
+      "posted_date": "",
+      "source": "engie"
+    },
+    {
       "id": "engie-73005-DC",
       "company": "Engie",
       "company_id": "engie",
@@ -350,6 +376,19 @@
       "sector": "Energy & Environment",
       "seniority": "Mid-level",
       "url": "https://jobs.engie.com/search/?q=Project%20Coord%20Analyst%20II_ENPC1H",
+      "posted_date": "",
+      "source": "engie"
+    },
+    {
+      "id": "engie-74233-DC",
+      "company": "Engie",
+      "company_id": "engie",
+      "title": "Project Development Advisor",
+      "location": "Remote (DC)",
+      "state": "DC",
+      "sector": "Energy & Environment",
+      "seniority": "Mid-level",
+      "url": "https://jobs.engie.com/search/?q=Project%20Development%20Advisor",
       "posted_date": "",
       "source": "engie"
     },
@@ -610,6 +649,19 @@
       "sector": "Energy & Environment",
       "seniority": "Mid-level",
       "url": "https://jobs.engie.com/search/?q=Project%20Coord%20Analyst%20II_ENPC1H",
+      "posted_date": "",
+      "source": "engie"
+    },
+    {
+      "id": "engie-74233-MD",
+      "company": "Engie",
+      "company_id": "engie",
+      "title": "Project Development Advisor",
+      "location": "Remote (MD)",
+      "state": "MD",
+      "sector": "Energy & Environment",
+      "seniority": "Mid-level",
+      "url": "https://jobs.engie.com/search/?q=Project%20Development%20Advisor",
       "posted_date": "",
       "source": "engie"
     },
@@ -965,7 +1017,7 @@
       "source": "j2w"
     },
     {
-      "id": "j2w-career-1450509233",
+      "id": "j2w-career-1450509833",
       "company": "Sonepar",
       "company_id": "sonepar",
       "title": "Sales, Operations & Supply Chain Rotational Program",
@@ -973,7 +1025,7 @@
       "state": "MD",
       "sector": "Industrial Distribution",
       "seniority": "Mid-level",
-      "url": "https://career.sonepar.com/job/Upper-Marlboro-Sales%2C-Operations-&-Supply-Chain-Rotational-Program-MD-20774/1450509233/",
+      "url": "https://career.sonepar.com/job/Upper-Marlboro-Sales%2C-Operations-&-Supply-Chain-Rotational-Program-MD-20774/1450509833/",
       "posted_date": "",
       "source": "j2w"
     },
@@ -2070,6 +2122,19 @@
       "source": "indeed"
     },
     {
+      "id": "jsp-mazars-in-4e543f1fed34119c",
+      "company": "Forvis Mazars",
+      "company_id": "mazars",
+      "title": "Data Insights Leader",
+      "location": "Pittsburgh, PA",
+      "state": "PA",
+      "sector": "Consulting & Professional Services",
+      "seniority": "Mid-level",
+      "url": "https://forvis.avature.net/experiencedcareers/JobDetail/Data-Insights-Leader/15782",
+      "posted_date": "2026-11-05",
+      "source": "indeed"
+    },
+    {
       "id": "jsp-mazars-in-cd0cc0b9fc87e995",
       "company": "Forvis Mazars",
       "company_id": "mazars",
@@ -2824,6 +2889,19 @@
       "source": "indeed"
     },
     {
+      "id": "jsp-transdev-in-5983d23d1734091e",
+      "company": "Transdev",
+      "company_id": "transdev",
+      "title": "Maintenance Manager",
+      "location": "Philadelphia, PA",
+      "state": "PA",
+      "sector": "Transportation & Logistics",
+      "seniority": "Manager",
+      "url": "https://transdevna.jobs/8BA3C59305214759940F1573732ACFBF/job?vs=1554&utm_source=Indeed-DE&utm_medium=Job+Aggregator&utm_campaign=Indeed",
+      "posted_date": "2026-12-25",
+      "source": "indeed"
+    },
+    {
       "id": "jsp-transdev-in-a7e6d4b97e59d4ad",
       "company": "Transdev",
       "company_id": "transdev",
@@ -2941,28 +3019,28 @@
       "source": "indeed"
     },
     {
-      "id": "jsp-veolia-in-1816cc8a9cdd5157",
+      "id": "jsp-veolia-in-75c55da98591465f",
       "company": "Veolia",
       "company_id": "veolia",
       "title": "Dispatchable Field Service Representative",
-      "location": "Pittsburgh, PA",
+      "location": "Canonsburg, PA",
       "state": "PA",
       "sector": "Energy & Environment",
       "seniority": "Mid-level",
-      "url": "https://jobs.smartrecruiters.com/Veolia/744000167938964-dispatchable-field-service-representative",
+      "url": "https://jobs.smartrecruiters.com/Veolia/744000167939588-dispatchable-field-service-representative",
       "posted_date": "2026-12-18",
       "source": "indeed"
     },
     {
-      "id": "jsp-veolia-in-f6da122bf656cd35",
+      "id": "jsp-veolia-in-b5ae790f4e1f1ea8",
       "company": "Veolia",
       "company_id": "veolia",
       "title": "Field Service Representative (Resident)",
-      "location": "Harrisburg, PA",
+      "location": "Lancaster, PA",
       "state": "PA",
       "sector": "Energy & Environment",
       "seniority": "Mid-level",
-      "url": "https://jobs.smartrecruiters.com/Veolia/744000167933823-field-service-representative-resident-",
+      "url": "https://jobs.smartrecruiters.com/Veolia/744000167935079-field-service-representative-resident-",
       "posted_date": "2026-12-18",
       "source": "indeed"
     },
@@ -3393,6 +3471,19 @@
       "seniority": "Mid-level",
       "url": "https://www.paycomonline.net/v4/ats/web.php/portal/7D3EA2EE793B65EA9FF580B57D7A1F2C/jobs/90546?source=Indeed",
       "posted_date": "2026-11-19",
+      "source": "indeed"
+    },
+    {
+      "id": "jsp-fareva-in-8c41c315c0854b00",
+      "company": "Fareva",
+      "company_id": "fareva",
+      "title": "Medical Billing Assistant / Patient Billing Support Specialist – Full-Time, VA 23231",
+      "location": "Richmond, VA",
+      "state": "VA",
+      "sector": "Pharmaceuticals & Healthcare",
+      "seniority": "Mid-level",
+      "url": "https://www.indeed.com/viewjob?jk=8c41c315c0854b00",
+      "posted_date": "2026-12-24",
       "source": "indeed"
     },
     {
@@ -3981,15 +4072,15 @@
       "source": "indeed"
     },
     {
-      "id": "jsp-transdev-in-dc6727e06e5c604a",
+      "id": "jsp-transdev-in-bfb77155525e4868",
       "company": "Transdev",
       "company_id": "transdev",
       "title": "Diesel Mechanic",
-      "location": "Lorton, VA",
+      "location": "Herndon, VA",
       "state": "VA",
       "sector": "Transportation & Logistics",
       "seniority": "Mid-level",
-      "url": "https://transdevna.jobs/06547117373B4CAEA3D87F07680451B7/job?vs=1554&utm_source=Indeed-DE&utm_medium=Job+Aggregator&utm_campaign=Indeed",
+      "url": "https://transdevna.jobs/EE2DBA76083D4D2796BD4EC3A74BAA46/job?vs=1554&utm_source=Indeed-DE&utm_medium=Job+Aggregator&utm_campaign=Indeed",
       "posted_date": "2026-09-30",
       "source": "indeed"
     },
@@ -4134,19 +4225,6 @@
       "seniority": "Mid-level",
       "url": "https://transdevna.jobs/18BC9EBE7FC6455B860DC7CBE020B3F8/job?vs=1554&utm_source=Indeed-DE&utm_medium=Job+Aggregator&utm_campaign=Indeed",
       "posted_date": "2026-12-09",
-      "source": "indeed"
-    },
-    {
-      "id": "jsp-transdev-in-84667aca9e5f02f9",
-      "company": "Transdev",
-      "company_id": "transdev",
-      "title": "HR Manager",
-      "location": "Lorton, VA",
-      "state": "VA",
-      "sector": "Transportation & Logistics",
-      "seniority": "Manager",
-      "url": "https://transdevna.jobs/1372820758DC403289371B2ABF9B4D46/job?vs=1554&utm_source=Indeed-DE&utm_medium=Job+Aggregator&utm_campaign=Indeed",
-      "posted_date": "2026-10-15",
       "source": "indeed"
     },
     {
@@ -4345,7 +4423,7 @@
       "source": "indeed"
     },
     {
-      "id": "jsp-veolia-in-3c201bc6c55059f7",
+      "id": "jsp-veolia-in-134a21721a65673d",
       "company": "Veolia",
       "company_id": "veolia",
       "title": "Instrument & Electrical Technician",
@@ -4353,8 +4431,8 @@
       "state": "VA",
       "sector": "Energy & Environment",
       "seniority": "Mid-level",
-      "url": "https://jobs.smartrecruiters.com/VeoliaEnvironnementSA/744000158081650-instrument-electrical-technician",
-      "posted_date": "2026-10-27",
+      "url": "https://jobs.smartrecruiters.com/Veolia/744000167137766-instrument-electrical-technician",
+      "posted_date": "2026-12-15",
       "source": "indeed"
     },
     {
@@ -4475,7 +4553,7 @@
       "source": "indeed"
     },
     {
-      "id": "jsp-veolia-in-4ab42aeec1b331a4",
+      "id": "jsp-veolia-in-cb83a503b479da10",
       "company": "Veolia",
       "company_id": "veolia",
       "title": "Warehouse Manager",
@@ -4483,8 +4561,8 @@
       "state": "VA",
       "sector": "Energy & Environment",
       "seniority": "Manager",
-      "url": "https://jobs.smartrecruiters.com/VeoliaEnvironnementSA/744000162124538-warehouse-manager",
-      "posted_date": "2026-11-13",
+      "url": "https://jobs.smartrecruiters.com/Veolia/744000167139904-warehouse-manager",
+      "posted_date": "2026-12-15",
       "source": "indeed"
     },
     {
