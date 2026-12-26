@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-25T13:34:53.871511+00:00",
-  "total": 390,
+  "last_updated": "2026-12-26T12:53:20.138143+00:00",
+  "total": 386,
   "jobs": [
     {
       "id": "sr-744000159225009",
@@ -302,32 +302,6 @@
       "source": "engie"
     },
     {
-      "id": "engie-76456-DC",
-      "company": "Engie",
-      "company_id": "engie",
-      "title": "Equipment Operator 3rd Class",
-      "location": "Washington, DC",
-      "state": "DC",
-      "sector": "Energy & Environment",
-      "seniority": "Mid-level",
-      "url": "https://jobs.engie.com/search/?q=Equipment%20Operator%203rd%20Class",
-      "posted_date": "",
-      "source": "engie"
-    },
-    {
-      "id": "engie-72921-DC",
-      "company": "Engie",
-      "company_id": "engie",
-      "title": "GU Electrician, High Voltage",
-      "location": "Washington, DC",
-      "state": "DC",
-      "sector": "Energy & Environment",
-      "seniority": "Mid-level",
-      "url": "https://jobs.engie.com/search/?q=GU%20Electrician%2C%20High%20Voltage",
-      "posted_date": "",
-      "source": "engie"
-    },
-    {
       "id": "engie-69136-DC",
       "company": "Engie",
       "company_id": "engie",
@@ -402,19 +376,6 @@
       "sector": "Energy & Environment",
       "seniority": "Manager",
       "url": "https://jobs.engie.com/search/?q=Project%20Management%20II_EGPM1H",
-      "posted_date": "",
-      "source": "engie"
-    },
-    {
-      "id": "engie-75895-DC",
-      "company": "Engie",
-      "company_id": "engie",
-      "title": "Project Management Senior_EGPM1I",
-      "location": "Washington, DC",
-      "state": "DC",
-      "sector": "Energy & Environment",
-      "seniority": "Manager",
-      "url": "https://jobs.engie.com/search/?q=Project%20Management%20Senior_EGPM1I",
       "posted_date": "",
       "source": "engie"
     },
@@ -874,19 +835,6 @@
       "source": "j2w"
     },
     {
-      "id": "j2w-career-1467478733",
-      "company": "Sonepar",
-      "company_id": "sonepar",
-      "title": "Driver",
-      "location": "Cumberland, MD",
-      "state": "MD",
-      "sector": "Industrial Distribution",
-      "seniority": "Mid-level",
-      "url": "https://career.sonepar.com/job/Cumberland-Driver-MD-21502/1467478733/",
-      "posted_date": "",
-      "source": "j2w"
-    },
-    {
       "id": "j2w-career-1455270133",
       "company": "Sonepar",
       "company_id": "sonepar",
@@ -896,6 +844,19 @@
       "sector": "Industrial Distribution",
       "seniority": "Mid-level",
       "url": "https://career.sonepar.com/job/Hagerstown-Driver-MD-21740/1455270133/",
+      "posted_date": "",
+      "source": "j2w"
+    },
+    {
+      "id": "j2w-career-1467478733",
+      "company": "Sonepar",
+      "company_id": "sonepar",
+      "title": "Driver",
+      "location": "Cumberland, MD",
+      "state": "MD",
+      "sector": "Industrial Distribution",
+      "seniority": "Mid-level",
+      "url": "https://career.sonepar.com/job/Cumberland-Driver-MD-21502/1467478733/",
       "posted_date": "",
       "source": "j2w"
     },
@@ -2122,29 +2083,16 @@
       "source": "indeed"
     },
     {
-      "id": "jsp-mazars-in-4e543f1fed34119c",
+      "id": "jsp-mazars-in-2b8eb743d764dc7a",
       "company": "Forvis Mazars",
       "company_id": "mazars",
-      "title": "Data Insights Leader",
-      "location": "Pittsburgh, PA",
+      "title": "Senior Manager, Transaction Advisory",
+      "location": "Fort Washington, PA",
       "state": "PA",
       "sector": "Consulting & Professional Services",
-      "seniority": "Mid-level",
-      "url": "https://forvis.avature.net/experiencedcareers/JobDetail/Data-Insights-Leader/15782",
-      "posted_date": "2026-11-05",
-      "source": "indeed"
-    },
-    {
-      "id": "jsp-mazars-in-cd0cc0b9fc87e995",
-      "company": "Forvis Mazars",
-      "company_id": "mazars",
-      "title": "Senior Recruiter, Experienced Talent",
-      "location": "Pittsburgh, PA",
-      "state": "PA",
-      "sector": "Consulting & Professional Services",
-      "seniority": "Senior",
-      "url": "https://forvis.avature.net/experiencedcareers/JobDetail/Senior-Recruiter-Experienced-Talent/15965",
-      "posted_date": "2026-12-16",
+      "seniority": "Manager",
+      "url": "https://forvis.avature.net/experiencedcareers/JobDetail/Senior-Manager-Transaction-Advisory/16009",
+      "posted_date": "2026-12-17",
       "source": "indeed"
     },
     {
@@ -3032,15 +2980,15 @@
       "source": "indeed"
     },
     {
-      "id": "jsp-veolia-in-b5ae790f4e1f1ea8",
+      "id": "jsp-veolia-in-f6da122bf656cd35",
       "company": "Veolia",
       "company_id": "veolia",
       "title": "Field Service Representative (Resident)",
-      "location": "Lancaster, PA",
+      "location": "Harrisburg, PA",
       "state": "PA",
       "sector": "Energy & Environment",
       "seniority": "Mid-level",
-      "url": "https://jobs.smartrecruiters.com/Veolia/744000167935079-field-service-representative-resident-",
+      "url": "https://jobs.smartrecruiters.com/Veolia/744000167933823-field-service-representative-resident-",
       "posted_date": "2026-12-18",
       "source": "indeed"
     },
@@ -4072,15 +4020,15 @@
       "source": "indeed"
     },
     {
-      "id": "jsp-transdev-in-bfb77155525e4868",
+      "id": "jsp-transdev-in-dc6727e06e5c604a",
       "company": "Transdev",
       "company_id": "transdev",
       "title": "Diesel Mechanic",
-      "location": "Herndon, VA",
+      "location": "Lorton, VA",
       "state": "VA",
       "sector": "Transportation & Logistics",
       "seniority": "Mid-level",
-      "url": "https://transdevna.jobs/EE2DBA76083D4D2796BD4EC3A74BAA46/job?vs=1554&utm_source=Indeed-DE&utm_medium=Job+Aggregator&utm_campaign=Indeed",
+      "url": "https://transdevna.jobs/06547117373B4CAEA3D87F07680451B7/job?vs=1554&utm_source=Indeed-DE&utm_medium=Job+Aggregator&utm_campaign=Indeed",
       "posted_date": "2026-09-30",
       "source": "indeed"
     },
@@ -4423,7 +4371,7 @@
       "source": "indeed"
     },
     {
-      "id": "jsp-veolia-in-134a21721a65673d",
+      "id": "jsp-veolia-in-3c201bc6c55059f7",
       "company": "Veolia",
       "company_id": "veolia",
       "title": "Instrument & Electrical Technician",
@@ -4431,8 +4379,8 @@
       "state": "VA",
       "sector": "Energy & Environment",
       "seniority": "Mid-level",
-      "url": "https://jobs.smartrecruiters.com/Veolia/744000167137766-instrument-electrical-technician",
-      "posted_date": "2026-12-15",
+      "url": "https://jobs.smartrecruiters.com/VeoliaEnvironnementSA/744000158081650-instrument-electrical-technician",
+      "posted_date": "2026-10-27",
       "source": "indeed"
     },
     {
@@ -4553,7 +4501,7 @@
       "source": "indeed"
     },
     {
-      "id": "jsp-veolia-in-cb83a503b479da10",
+      "id": "jsp-veolia-in-4ab42aeec1b331a4",
       "company": "Veolia",
       "company_id": "veolia",
       "title": "Warehouse Manager",
@@ -4561,8 +4509,8 @@
       "state": "VA",
       "sector": "Energy & Environment",
       "seniority": "Manager",
-      "url": "https://jobs.smartrecruiters.com/Veolia/744000167139904-warehouse-manager",
-      "posted_date": "2026-12-15",
+      "url": "https://jobs.smartrecruiters.com/VeoliaEnvironnementSA/744000162124538-warehouse-manager",
+      "posted_date": "2026-11-13",
       "source": "indeed"
     },
     {
