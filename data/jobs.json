@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-29T14:57:13.834414+00:00",
-  "total": 381,
+  "last_updated": "2026-12-30T14:05:04.573816+00:00",
+  "total": 378,
   "jobs": [
     {
       "id": "sr-744000159225009",
@@ -276,6 +276,32 @@
       "source": "manual_link"
     },
     {
+      "id": "engie-72589-DC",
+      "company": "Engie",
+      "company_id": "engie",
+      "title": "Construction Management Senior",
+      "location": "Washington, DC",
+      "state": "DC",
+      "sector": "Energy & Environment",
+      "seniority": "Manager",
+      "url": "https://jobs.engie.com/search/?q=Construction%20Management%20Senior",
+      "posted_date": "",
+      "source": "engie"
+    },
+    {
+      "id": "engie-74153-DC",
+      "company": "Engie",
+      "company_id": "engie",
+      "title": "Contracts Analyst Senior",
+      "location": "Washington, DC",
+      "state": "DC",
+      "sector": "Energy & Environment",
+      "seniority": "Senior",
+      "url": "https://jobs.engie.com/search/?q=Contracts%20Analyst%20Senior",
+      "posted_date": "",
+      "source": "engie"
+    },
+    {
       "id": "engie-73185-DC",
       "company": "Engie",
       "company_id": "engie",
@@ -328,32 +354,6 @@
       "source": "engie"
     },
     {
-      "id": "engie-72160-DC",
-      "company": "Engie",
-      "company_id": "engie",
-      "title": "Mechanical Distribution Sup",
-      "location": "Washington, DC",
-      "state": "DC",
-      "sector": "Energy & Environment",
-      "seniority": "Mid-level",
-      "url": "https://jobs.engie.com/search/?q=Mechanical%20Distribution%20Sup",
-      "posted_date": "",
-      "source": "engie"
-    },
-    {
-      "id": "engie-72177-DC",
-      "company": "Engie",
-      "company_id": "engie",
-      "title": "Ops, Maintenance Tech 2",
-      "location": "Washington, DC",
-      "state": "DC",
-      "sector": "Energy & Environment",
-      "seniority": "Mid-level",
-      "url": "https://jobs.engie.com/search/?q=Ops%2C%20Maintenance%20Tech%202",
-      "posted_date": "",
-      "source": "engie"
-    },
-    {
       "id": "engie-74233-DC",
       "company": "Engie",
       "company_id": "engie",
@@ -363,19 +363,6 @@
       "sector": "Energy & Environment",
       "seniority": "Mid-level",
       "url": "https://jobs.engie.com/search/?q=Project%20Development%20Advisor",
-      "posted_date": "",
-      "source": "engie"
-    },
-    {
-      "id": "engie-74542-DC",
-      "company": "Engie",
-      "company_id": "engie",
-      "title": "Project Management II_EGPM1H",
-      "location": "Washington, DC",
-      "state": "DC",
-      "sector": "Energy & Environment",
-      "seniority": "Manager",
-      "url": "https://jobs.engie.com/search/?q=Project%20Management%20II_EGPM1H",
       "posted_date": "",
       "source": "engie"
     },
@@ -661,7 +648,7 @@
       "state": "MD",
       "sector": "Aerospace & Defense",
       "seniority": "Executive",
-      "url": "https://safran.profils.org/job/job-president-ceo_193206.aspx",
+      "url": "https://safran.profils.org/offre-de-emploi/emploi-president-ceo_193206.aspx",
       "posted_date": "",
       "source": "profilsorg"
     },
@@ -809,19 +796,6 @@
       "source": "j2w"
     },
     {
-      "id": "j2w-career-1467478733",
-      "company": "Sonepar",
-      "company_id": "sonepar",
-      "title": "Driver",
-      "location": "Cumberland, MD",
-      "state": "MD",
-      "sector": "Industrial Distribution",
-      "seniority": "Mid-level",
-      "url": "https://career.sonepar.com/job/Cumberland-Driver-MD-21502/1467478733/",
-      "posted_date": "",
-      "source": "j2w"
-    },
-    {
       "id": "j2w-career-1455270133",
       "company": "Sonepar",
       "company_id": "sonepar",
@@ -831,6 +805,19 @@
       "sector": "Industrial Distribution",
       "seniority": "Mid-level",
       "url": "https://career.sonepar.com/job/Hagerstown-Driver-MD-21740/1455270133/",
+      "posted_date": "",
+      "source": "j2w"
+    },
+    {
+      "id": "j2w-career-1467478733",
+      "company": "Sonepar",
+      "company_id": "sonepar",
+      "title": "Driver",
+      "location": "Cumberland, MD",
+      "state": "MD",
+      "sector": "Industrial Distribution",
+      "seniority": "Mid-level",
+      "url": "https://career.sonepar.com/job/Cumberland-Driver-MD-21502/1467478733/",
       "posted_date": "",
       "source": "j2w"
     },
@@ -857,6 +844,19 @@
       "sector": "Industrial Distribution",
       "seniority": "Mid-level",
       "url": "https://career.sonepar.com/job/Upper-Marlboro-Inbound-Admin-MD-20774/1458990333/",
+      "posted_date": "",
+      "source": "j2w"
+    },
+    {
+      "id": "j2w-career-1469698733",
+      "company": "Sonepar",
+      "company_id": "sonepar",
+      "title": "Industrial Operations Coordinator",
+      "location": "Hagerstown, MD",
+      "state": "MD",
+      "sector": "Industrial Distribution",
+      "seniority": "Mid-level",
+      "url": "https://career.sonepar.com/job/Hagerstown-Industrial-Operations-Coordinator-MD-21740/1469698733/",
       "posted_date": "",
       "source": "j2w"
     },
@@ -952,7 +952,7 @@
       "source": "j2w"
     },
     {
-      "id": "j2w-career-1450509833",
+      "id": "j2w-career-1450509233",
       "company": "Sonepar",
       "company_id": "sonepar",
       "title": "Sales, Operations & Supply Chain Rotational Program",
@@ -960,7 +960,7 @@
       "state": "MD",
       "sector": "Industrial Distribution",
       "seniority": "Mid-level",
-      "url": "https://career.sonepar.com/job/Upper-Marlboro-Sales%2C-Operations-&-Supply-Chain-Rotational-Program-MD-20774/1450509833/",
+      "url": "https://career.sonepar.com/job/Upper-Marlboro-Sales%2C-Operations-&-Supply-Chain-Rotational-Program-MD-20774/1450509233/",
       "posted_date": "",
       "source": "j2w"
     },
@@ -1095,7 +1095,7 @@
       "source": "indeed"
     },
     {
-      "id": "jsp-transdev-in-a8ddfeb04a0ebc82",
+      "id": "jsp-transdev-in-69e483ae491625c1",
       "company": "Transdev",
       "company_id": "transdev",
       "title": "CDL Bus Driver Circulator",
@@ -1103,8 +1103,8 @@
       "state": "MD",
       "sector": "Transportation & Logistics",
       "seniority": "Mid-level",
-      "url": "https://transdevna.jobs/B0DB6EF837434A318B6D6251499D9CA5/job?vs=1554&utm_source=Indeed-DE&utm_medium=Job+Aggregator&utm_campaign=Indeed",
-      "posted_date": "2026-03-05",
+      "url": "https://transdevna.jobs/2998EF546C2F4F8CA8D91EAF63AFD70D/job?vs=1554&utm_source=Indeed-DE&utm_medium=Job+Aggregator&utm_campaign=Indeed",
+      "posted_date": "2026-12-30",
       "source": "indeed"
     },
     {
@@ -1303,15 +1303,15 @@
       "source": "indeed"
     },
     {
-      "id": "jsp-transdev-in-b66e876b590680e5",
+      "id": "jsp-transdev-in-669a30699b4cd269",
       "company": "Transdev",
       "company_id": "transdev",
       "title": "Part Time CDL Driver",
-      "location": "Silver Spring, MD",
+      "location": "Rockville, MD",
       "state": "MD",
       "sector": "Transportation & Logistics",
       "seniority": "Mid-level",
-      "url": "https://transdevna.jobs/7AD4DAB3FC654D01B43D4CD2F3008966/job?vs=1554&utm_source=Indeed-DE&utm_medium=Job+Aggregator&utm_campaign=Indeed",
+      "url": "https://transdevna.jobs/11507631DF6C41EE94BA9037270DA82B/job?vs=1554&utm_source=Indeed-DE&utm_medium=Job+Aggregator&utm_campaign=Indeed",
       "posted_date": "2026-07-21",
       "source": "indeed"
     },
@@ -1745,6 +1745,19 @@
       "source": "indeed"
     },
     {
+      "id": "jsp-addev-materials-in-63faf9ff5c2ffda9",
+      "company": "Addev Materials",
+      "company_id": "addev-materials",
+      "title": "Quality Assurance Coordinator",
+      "location": "Glenshaw, PA",
+      "state": "PA",
+      "sector": "Manufacturing & Materials",
+      "seniority": "Mid-level",
+      "url": "https://www.indeed.com/viewjob?jk=63faf9ff5c2ffda9",
+      "posted_date": "2026-12-29",
+      "source": "indeed"
+    },
+    {
       "id": "j2w-jobs-1462273933",
       "company": "Arkema",
       "company_id": "arkema",
@@ -1819,19 +1832,6 @@
       "sector": "Industrials & Chemicals",
       "seniority": "Mid-level",
       "url": "https://jobs.arkema.com/job/Radnor-Customs-and-Export-Specialist-Job-PA/1460644133/",
-      "posted_date": "",
-      "source": "j2w"
-    },
-    {
-      "id": "j2w-jobs-1453877633",
-      "company": "Arkema",
-      "company_id": "arkema",
-      "title": "Plant Manager",
-      "location": "Birdsboro, Pa, United States",
-      "state": "PA",
-      "sector": "Industrials & Chemicals",
-      "seniority": "Manager",
-      "url": "https://jobs.arkema.com/job/Birdsboro-Plant-Manager-Job-PA/1453877633/",
       "posted_date": "",
       "source": "j2w"
     },
@@ -2031,19 +2031,6 @@
       "source": "manual_link"
     },
     {
-      "id": "engie-69930-PA",
-      "company": "Engie",
-      "company_id": "engie",
-      "title": "Business Development",
-      "location": "Remote (PA)",
-      "state": "PA",
-      "sector": "Energy & Environment",
-      "seniority": "Mid-level",
-      "url": "https://jobs.engie.com/search/?q=Business%20Development",
-      "posted_date": "",
-      "source": "engie"
-    },
-    {
       "id": "jsp-eurovia-PA",
       "company": "Eurovia (Vinci)",
       "company_id": "eurovia",
@@ -2070,16 +2057,16 @@
       "source": "indeed"
     },
     {
-      "id": "jsp-mazars-in-4142354cfeda960a",
+      "id": "jsp-mazars-in-07f695a9b57b916f",
       "company": "Forvis Mazars",
       "company_id": "mazars",
-      "title": "Manager, Transaction Advisory",
+      "title": "National Sector Marketing Manager – Healthcare",
       "location": "Fort Washington, PA",
       "state": "PA",
       "sector": "Consulting & Professional Services",
       "seniority": "Manager",
-      "url": "https://forvis.avature.net/experiencedcareers/JobDetail/Manager-Transaction-Advisory/15885",
-      "posted_date": "2026-11-20",
+      "url": "https://forvis.avature.net/experiencedcareers/JobDetail/National-Sector-Marketing-Manager-Healthcare/16002",
+      "posted_date": "2026-12-17",
       "source": "indeed"
     },
     {
@@ -2405,6 +2392,19 @@
       "seniority": "Director/VP",
       "url": "https://apply-jobs.apploi.com/job/baa4d585223?utm_campaign=integration&utm_medium=job-board-feed&utm_source=indeed-apply-feed",
       "posted_date": "2026-11-18",
+      "source": "indeed"
+    },
+    {
+      "id": "jsp-snf-in-3b0c908f1b46d0cf",
+      "company": "SNF",
+      "company_id": "snf",
+      "title": "RN Registered Nurse Unit Manager",
+      "location": "Reading, PA",
+      "state": "PA",
+      "sector": "Industrials & Chemicals",
+      "seniority": "Manager",
+      "url": "https://apply-jobs.apploi.com/job/17a49afdd2608?utm_campaign=integration&utm_medium=job-board-feed&utm_source=indeed-apply-feed",
+      "posted_date": "2026-12-29",
       "source": "indeed"
     },
     {
@@ -2759,19 +2759,6 @@
       "source": "indeed"
     },
     {
-      "id": "jsp-transdev-in-171f7303d0177ad0",
-      "company": "Transdev",
-      "company_id": "transdev",
-      "title": "Fleet Auto Mechanic - Level B",
-      "location": "Allentown, PA",
-      "state": "PA",
-      "sector": "Transportation & Logistics",
-      "seniority": "Mid-level",
-      "url": "https://transdevna.jobs/FDBA4EFB221D42DDA59329DA245EE4DF/job?vs=1554&utm_source=Indeed-DE&utm_medium=Job+Aggregator&utm_campaign=Indeed",
-      "posted_date": "2026-11-26",
-      "source": "indeed"
-    },
-    {
       "id": "jsp-transdev-in-c1722fd70484bcc4",
       "company": "Transdev",
       "company_id": "transdev",
@@ -2811,29 +2798,16 @@
       "source": "indeed"
     },
     {
-      "id": "jsp-transdev-in-a7e6d4b97e59d4ad",
+      "id": "jsp-transdev-in-0dabe35940d0e6b3",
       "company": "Transdev",
       "company_id": "transdev",
-      "title": "Non CDL Paratransit Driver",
-      "location": "Allentown, PA",
+      "title": "Non CDL Paratransit Driver - Nesquehoning, PA",
+      "location": "Nesquehoning, PA",
       "state": "PA",
       "sector": "Transportation & Logistics",
       "seniority": "Mid-level",
-      "url": "https://transdevna.jobs/3BAF52BC1CCA4793B3B8491B26006F5B/job?vs=1554&utm_source=Indeed-DE&utm_medium=Job+Aggregator&utm_campaign=Indeed",
-      "posted_date": "2026-12-21",
-      "source": "indeed"
-    },
-    {
-      "id": "jsp-transdev-in-a2296d3432e661d1",
-      "company": "Transdev",
-      "company_id": "transdev",
-      "title": "Non-CDL Driver",
-      "location": "Canonsburg, PA",
-      "state": "PA",
-      "sector": "Transportation & Logistics",
-      "seniority": "Mid-level",
-      "url": "https://transdevna.jobs/65602422F09C427088B8DC6AADDF3753/job?vs=1554&utm_source=Indeed-DE&utm_medium=Job+Aggregator&utm_campaign=Indeed",
-      "posted_date": "2026-11-23",
+      "url": "https://transdevna.jobs/25059D19F35D4091A76D6632491766C3/job?vs=1554&utm_source=Indeed-DE&utm_medium=Job+Aggregator&utm_campaign=Indeed",
+      "posted_date": "2026-09-30",
       "source": "indeed"
     },
     {
@@ -2863,6 +2837,19 @@
       "source": "indeed"
     },
     {
+      "id": "jsp-transdev-in-deffbbfbfb5f880b",
+      "company": "Transdev",
+      "company_id": "transdev",
+      "title": "Tech in Charge",
+      "location": "Philadelphia, PA",
+      "state": "PA",
+      "sector": "Transportation & Logistics",
+      "seniority": "Mid-level",
+      "url": "https://transdevna.jobs/BA37206733504C04B970CECB88951811/job?vs=1554&utm_source=Indeed-DE&utm_medium=Job+Aggregator&utm_campaign=Indeed",
+      "posted_date": "2026-12-30",
+      "source": "indeed"
+    },
+    {
       "id": "jsp-transdev-in-83071e6057aaffc4",
       "company": "Transdev",
       "company_id": "transdev",
@@ -2873,32 +2860,6 @@
       "seniority": "Mid-level",
       "url": "https://transdevna.jobs/0EF0A06030FF43ACAE53938669F062C6/job?vs=1554&utm_source=Indeed-DE&utm_medium=Job+Aggregator&utm_campaign=Indeed",
       "posted_date": "2026-11-03",
-      "source": "indeed"
-    },
-    {
-      "id": "jsp-transdev-in-eb2b0fe834cec9ea",
-      "company": "Transdev",
-      "company_id": "transdev",
-      "title": "Tire Technician",
-      "location": "Pittsburgh, PA",
-      "state": "PA",
-      "sector": "Transportation & Logistics",
-      "seniority": "Mid-level",
-      "url": "https://transdevna.jobs/AC51C7497CEC46F8BD203F9599C5863F/job?vs=1554&utm_source=Indeed-DE&utm_medium=Job+Aggregator&utm_campaign=Indeed",
-      "posted_date": "2026-11-06",
-      "source": "indeed"
-    },
-    {
-      "id": "jsp-transdev-in-4d17691da76c0720",
-      "company": "Transdev",
-      "company_id": "transdev",
-      "title": "Transit Bus Driver - CDL Required",
-      "location": "Canonsburg, PA",
-      "state": "PA",
-      "sector": "Transportation & Logistics",
-      "seniority": "Mid-level",
-      "url": "https://transdevna.jobs/F95FC19191024EFBAABFFB110BB0372F/job?vs=1554&utm_source=Indeed-DE&utm_medium=Job+Aggregator&utm_campaign=Indeed",
-      "posted_date": "2026-11-23",
       "source": "indeed"
     },
     {
@@ -2928,28 +2889,15 @@
       "source": "indeed"
     },
     {
-      "id": "jsp-veolia-in-c2b6d7747ba1a259",
-      "company": "Veolia",
-      "company_id": "veolia",
-      "title": "CDL A Driver",
-      "location": "Hatfield, PA",
-      "state": "PA",
-      "sector": "Energy & Environment",
-      "seniority": "Mid-level",
-      "url": "https://veolia-1.betterteam.com/cdl-a-14?utm_source=indeed&utm_medium=web_xmlfeed&utm_campaign=indeed_organic",
-      "posted_date": "2026-12-23",
-      "source": "indeed"
-    },
-    {
-      "id": "jsp-veolia-in-75c55da98591465f",
+      "id": "jsp-veolia-in-1e0372622989bd2f",
       "company": "Veolia",
       "company_id": "veolia",
       "title": "Dispatchable Field Service Representative",
-      "location": "Canonsburg, PA",
+      "location": "Bethel Park, PA",
       "state": "PA",
       "sector": "Energy & Environment",
       "seniority": "Mid-level",
-      "url": "https://jobs.smartrecruiters.com/Veolia/744000167939588-dispatchable-field-service-representative",
+      "url": "https://jobs.smartrecruiters.com/Veolia/744000167938958-dispatchable-field-service-representative",
       "posted_date": "2026-12-18",
       "source": "indeed"
     },
@@ -3019,19 +2967,6 @@
       "source": "indeed"
     },
     {
-      "id": "jsp-veolia-in-9a39e4160cf37a6b",
-      "company": "Veolia",
-      "company_id": "veolia",
-      "title": "Project Engineer",
-      "location": "Harrisburg, PA",
-      "state": "PA",
-      "sector": "Energy & Environment",
-      "seniority": "Mid-level",
-      "url": "https://jobs.smartrecruiters.com/Veolia/744000167129848-project-engineer",
-      "posted_date": "2026-12-15",
-      "source": "indeed"
-    },
-    {
       "id": "jsp-veolia-in-0e076e88f30da819",
       "company": "Veolia",
       "company_id": "veolia",
@@ -3079,7 +3014,20 @@
       "state": "PA",
       "sector": "Energy & Environment",
       "seniority": "Manager",
-      "url": "https://jobs.smartrecruiters.com/Veolia/744000167158040-water-production-manager",
+      "url": "https://jobs.smartrecruiters.com/Veolia/744000169252743-water-production-manager",
+      "posted_date": "2026-12-15",
+      "source": "indeed"
+    },
+    {
+      "id": "jsp-veolia-in-9a39e4160cf37a6b",
+      "company": "Veolia",
+      "company_id": "veolia",
+      "title": "Water Project Engineer",
+      "location": "Harrisburg, PA",
+      "state": "PA",
+      "sector": "Energy & Environment",
+      "seniority": "Mid-level",
+      "url": "https://jobs.smartrecruiters.com/Veolia/744000169255418-water-project-engineer",
       "posted_date": "2026-12-15",
       "source": "indeed"
     },
@@ -3510,6 +3458,19 @@
       "seniority": "Senior",
       "url": "https://www.paycomonline.net/v4/ats/web.php/portal/7D3EA2EE793B65EA9FF580B57D7A1F2C/jobs/89004?source=Indeed",
       "posted_date": "2026-11-06",
+      "source": "indeed"
+    },
+    {
+      "id": "jsp-fareva-in-e8505dd6bd2b7c42",
+      "company": "Fareva",
+      "company_id": "fareva",
+      "title": "Technology Scientist",
+      "location": "Richmond, VA",
+      "state": "VA",
+      "sector": "Pharmaceuticals & Healthcare",
+      "seniority": "Mid-level",
+      "url": "https://www.paycomonline.net/v4/ats/web.php/portal/7D3EA2EE793B65EA9FF580B57D7A1F2C/jobs/94204?source=Indeed",
+      "posted_date": "2026-12-29",
       "source": "indeed"
     },
     {
