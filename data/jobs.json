@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-31T14:19:41.078821+00:00",
-  "total": 378,
+  "last_updated": "2027-01-01T14:54:27.765604+00:00",
+  "total": 369,
   "jobs": [
     {
       "id": "sr-744000159225009",
@@ -172,19 +172,6 @@
       "source": "smartrecruiters"
     },
     {
-      "id": "sr-744000151987449",
-      "company": "Accor",
-      "company_id": "accor",
-      "title": "Room Attendant",
-      "location": "Washington, Dc, Us",
-      "state": "DC",
-      "sector": "Hospitality & Services",
-      "seniority": "Mid-level",
-      "url": "https://jobs.smartrecruiters.com/AccorHotel/744000151987449",
-      "posted_date": "2026-09-26",
-      "source": "smartrecruiters"
-    },
-    {
       "id": "sr-744000168632247",
       "company": "Accor",
       "company_id": "accor",
@@ -276,28 +263,28 @@
       "source": "manual_link"
     },
     {
-      "id": "engie-73185-DC",
+      "id": "engie-72589-DC",
       "company": "Engie",
       "company_id": "engie",
-      "title": "Electrical Distribution Sup",
+      "title": "Construction Management Senior",
       "location": "Washington, DC",
       "state": "DC",
       "sector": "Energy & Environment",
-      "seniority": "Mid-level",
-      "url": "https://jobs.engie.com/search/?q=Electrical%20Distribution%20Sup",
+      "seniority": "Manager",
+      "url": "https://jobs.engie.com/search/?q=Construction%20Management%20Senior",
       "posted_date": "",
       "source": "engie"
     },
     {
-      "id": "engie-76456-DC",
+      "id": "engie-74153-DC",
       "company": "Engie",
       "company_id": "engie",
-      "title": "Equipment Operator 3rd Class",
+      "title": "Contracts Analyst Senior",
       "location": "Washington, DC",
       "state": "DC",
       "sector": "Energy & Environment",
-      "seniority": "Mid-level",
-      "url": "https://jobs.engie.com/search/?q=Equipment%20Operator%203rd%20Class",
+      "seniority": "Senior",
+      "url": "https://jobs.engie.com/search/?q=Contracts%20Analyst%20Senior",
       "posted_date": "",
       "source": "engie"
     },
@@ -328,32 +315,6 @@
       "source": "engie"
     },
     {
-      "id": "engie-72160-DC",
-      "company": "Engie",
-      "company_id": "engie",
-      "title": "Mechanical Distribution Sup",
-      "location": "Washington, DC",
-      "state": "DC",
-      "sector": "Energy & Environment",
-      "seniority": "Mid-level",
-      "url": "https://jobs.engie.com/search/?q=Mechanical%20Distribution%20Sup",
-      "posted_date": "",
-      "source": "engie"
-    },
-    {
-      "id": "engie-72177-DC",
-      "company": "Engie",
-      "company_id": "engie",
-      "title": "Ops, Maintenance Tech 2",
-      "location": "Washington, DC",
-      "state": "DC",
-      "sector": "Energy & Environment",
-      "seniority": "Mid-level",
-      "url": "https://jobs.engie.com/search/?q=Ops%2C%20Maintenance%20Tech%202",
-      "posted_date": "",
-      "source": "engie"
-    },
-    {
       "id": "engie-74233-DC",
       "company": "Engie",
       "company_id": "engie",
@@ -376,6 +337,19 @@
       "sector": "Energy & Environment",
       "seniority": "Manager",
       "url": "https://jobs.engie.com/search/?q=Project%20Management%20II_EGPM1H",
+      "posted_date": "",
+      "source": "engie"
+    },
+    {
+      "id": "engie-75895-DC",
+      "company": "Engie",
+      "company_id": "engie",
+      "title": "Project Management Senior_EGPM1I",
+      "location": "Washington, DC",
+      "state": "DC",
+      "sector": "Energy & Environment",
+      "seniority": "Manager",
+      "url": "https://jobs.engie.com/search/?q=Project%20Management%20Senior_EGPM1I",
       "posted_date": "",
       "source": "engie"
     },
@@ -521,6 +495,19 @@
       "url": "https://external-careers-sodexo.icims.com/jobs/search?ss=1",
       "posted_date": "",
       "source": "manual_link"
+    },
+    {
+      "id": "jsp-veolia-in-3aa0a6b265c36108",
+      "company": "Veolia",
+      "company_id": "veolia",
+      "title": "Utility Worker T&D",
+      "location": "Wilmington, DE",
+      "state": "DE",
+      "sector": "Energy & Environment",
+      "seniority": "Mid-level",
+      "url": "https://jobs.smartrecruiters.com/Veolia/744000169529738-utility-worker-t-d",
+      "posted_date": "2026-12-31",
+      "source": "indeed"
     },
     {
       "id": "profils-vinci-DE",
@@ -1641,19 +1628,6 @@
       "source": "smartrecruiters"
     },
     {
-      "id": "sr-744000152969569",
-      "company": "Accor",
-      "company_id": "accor",
-      "title": "Line Cook",
-      "location": "Pittsburgh, Pa, Us",
-      "state": "PA",
-      "sector": "Hospitality & Services",
-      "seniority": "Mid-level",
-      "url": "https://jobs.smartrecruiters.com/AccorHotel/744000152969569",
-      "posted_date": "2026-10-01",
-      "source": "smartrecruiters"
-    },
-    {
       "id": "sr-744000164904017",
       "company": "Accor",
       "company_id": "accor",
@@ -1664,19 +1638,6 @@
       "seniority": "Mid-level",
       "url": "https://jobs.smartrecruiters.com/AccorHotel/744000164904017",
       "posted_date": "2026-12-02",
-      "source": "smartrecruiters"
-    },
-    {
-      "id": "sr-744000152235379",
-      "company": "Accor",
-      "company_id": "accor",
-      "title": "Overnight Public Area Attendant-Part Time",
-      "location": "Pittsburgh, Pa, Us",
-      "state": "PA",
-      "sector": "Hospitality & Services",
-      "seniority": "Mid-level",
-      "url": "https://jobs.smartrecruiters.com/AccorHotel/744000152235379",
-      "posted_date": "2026-09-28",
       "source": "smartrecruiters"
     },
     {
@@ -1703,19 +1664,6 @@
       "seniority": "Mid-level",
       "url": "https://jobs.smartrecruiters.com/AccorHotel/744000165807614",
       "posted_date": "2026-12-07",
-      "source": "smartrecruiters"
-    },
-    {
-      "id": "sr-744000152235189",
-      "company": "Accor",
-      "company_id": "accor",
-      "title": "Room Attendant",
-      "location": "Pittsburgh, Pa, Us",
-      "state": "PA",
-      "sector": "Hospitality & Services",
-      "seniority": "Mid-level",
-      "url": "https://jobs.smartrecruiters.com/AccorHotel/744000152235189",
-      "posted_date": "2026-09-28",
       "source": "smartrecruiters"
     },
     {
@@ -2096,6 +2044,19 @@
       "source": "indeed"
     },
     {
+      "id": "jsp-mazars-in-cd0cc0b9fc87e995",
+      "company": "Forvis Mazars",
+      "company_id": "mazars",
+      "title": "Senior Recruiter, Experienced Talent",
+      "location": "Pittsburgh, PA",
+      "state": "PA",
+      "sector": "Consulting & Professional Services",
+      "seniority": "Senior",
+      "url": "https://forvis.avature.net/experiencedcareers/JobDetail/Senior-Recruiter-Experienced-Talent/15965",
+      "posted_date": "2026-12-16",
+      "source": "indeed"
+    },
+    {
       "id": "ic-framatome-PA",
       "company": "Framatome",
       "company_id": "framatome",
@@ -2317,19 +2278,6 @@
       "source": "indeed"
     },
     {
-      "id": "jsp-snf-in-fb7c940d3eda9084",
-      "company": "SNF",
-      "company_id": "snf",
-      "title": "Business Development Representative (Healthcare Sales)",
-      "location": "Pa, PA",
-      "state": "PA",
-      "sector": "Industrials & Chemicals",
-      "seniority": "Mid-level",
-      "url": "https://apply-jobs.apploi.com/job/5dd23026bf808?utm_campaign=integration&utm_medium=job-board-feed&utm_source=indeed-apply-feed",
-      "posted_date": "2026-10-20",
-      "source": "indeed"
-    },
-    {
       "id": "jsp-snf-in-614d62aa9918ad33",
       "company": "SNF",
       "company_id": "snf",
@@ -2382,7 +2330,7 @@
       "source": "indeed"
     },
     {
-      "id": "jsp-snf-in-0cf1ab8c9f1bd1ae",
+      "id": "jsp-snf-in-a9ca88d977bbcbcb",
       "company": "SNF",
       "company_id": "snf",
       "title": "Nursing Home Administrator",
@@ -2391,7 +2339,7 @@
       "sector": "Industrials & Chemicals",
       "seniority": "Mid-level",
       "url": "https://apply-jobs.apploi.com/job/1210147?utm_campaign=integration&utm_medium=job-board-feed&utm_source=indeed-apply-feed",
-      "posted_date": "2026-11-16",
+      "posted_date": "2026-12-31",
       "source": "indeed"
     },
     {
@@ -2460,7 +2408,7 @@
       "source": "indeed"
     },
     {
-      "id": "jsp-snf-in-ff46d4860f26613b",
+      "id": "jsp-snf-in-d5b28c78379c8b86",
       "company": "SNF",
       "company_id": "snf",
       "title": "Social Services Coordinator",
@@ -2469,7 +2417,7 @@
       "sector": "Industrials & Chemicals",
       "seniority": "Mid-level",
       "url": "https://apply-jobs.apploi.com/job/1495767?utm_campaign=integration&utm_medium=job-board-feed&utm_source=indeed-apply-feed",
-      "posted_date": "2026-11-16",
+      "posted_date": "2026-12-31",
       "source": "indeed"
     },
     {
@@ -2625,19 +2573,6 @@
       "sector": "Industrial Distribution",
       "seniority": "Mid-level",
       "url": "https://career.sonepar.com/job/Bethlehem-Driver-Bethlehem%2C-PA-PA-18017/1466488733/",
-      "posted_date": "",
-      "source": "j2w"
-    },
-    {
-      "id": "j2w-career-1462316733",
-      "company": "Sonepar",
-      "company_id": "sonepar",
-      "title": "Material Handler",
-      "location": "Latrobe, PA",
-      "state": "PA",
-      "sector": "Industrial Distribution",
-      "seniority": "Mid-level",
-      "url": "https://career.sonepar.com/job/Latrobe-Material-Handler-PA-15650/1462316733/",
       "posted_date": "",
       "source": "j2w"
     },
@@ -2798,16 +2733,16 @@
       "source": "indeed"
     },
     {
-      "id": "jsp-transdev-in-a7e6d4b97e59d4ad",
+      "id": "jsp-transdev-in-0dabe35940d0e6b3",
       "company": "Transdev",
       "company_id": "transdev",
-      "title": "Non CDL Paratransit Driver",
-      "location": "Allentown, PA",
+      "title": "Non CDL Paratransit Driver - Nesquehoning, PA",
+      "location": "Nesquehoning, PA",
       "state": "PA",
       "sector": "Transportation & Logistics",
       "seniority": "Mid-level",
-      "url": "https://transdevna.jobs/3BAF52BC1CCA4793B3B8491B26006F5B/job?vs=1554&utm_source=Indeed-DE&utm_medium=Job+Aggregator&utm_campaign=Indeed",
-      "posted_date": "2026-12-21",
+      "url": "https://transdevna.jobs/25059D19F35D4091A76D6632491766C3/job?vs=1554&utm_source=Indeed-DE&utm_medium=Job+Aggregator&utm_campaign=Indeed",
+      "posted_date": "2026-09-30",
       "source": "indeed"
     },
     {
@@ -2863,19 +2798,6 @@
       "source": "indeed"
     },
     {
-      "id": "jsp-transdev-in-4d17691da76c0720",
-      "company": "Transdev",
-      "company_id": "transdev",
-      "title": "Transit Bus Driver - CDL Required",
-      "location": "Canonsburg, PA",
-      "state": "PA",
-      "sector": "Transportation & Logistics",
-      "seniority": "Mid-level",
-      "url": "https://transdevna.jobs/F95FC19191024EFBAABFFB110BB0372F/job?vs=1554&utm_source=Indeed-DE&utm_medium=Job+Aggregator&utm_campaign=Indeed",
-      "posted_date": "2026-11-23",
-      "source": "indeed"
-    },
-    {
       "id": "jsp-transdev-in-f4ca21da70b376a3",
       "company": "Transdev",
       "company_id": "transdev",
@@ -2902,28 +2824,41 @@
       "source": "indeed"
     },
     {
-      "id": "jsp-veolia-in-75c55da98591465f",
+      "id": "jsp-veolia-in-8c72e03fea327a34",
       "company": "Veolia",
       "company_id": "veolia",
-      "title": "Dispatchable Field Service Representative",
-      "location": "Canonsburg, PA",
+      "title": "Administrative Assistant",
+      "location": "Hummelstown, PA",
       "state": "PA",
       "sector": "Energy & Environment",
       "seniority": "Mid-level",
-      "url": "https://jobs.smartrecruiters.com/Veolia/744000167939588-dispatchable-field-service-representative",
+      "url": "https://jobs.smartrecruiters.com/Veolia/744000169536858-administrative-assistant",
+      "posted_date": "2026-12-31",
+      "source": "indeed"
+    },
+    {
+      "id": "jsp-veolia-in-1e0372622989bd2f",
+      "company": "Veolia",
+      "company_id": "veolia",
+      "title": "Dispatchable Field Service Representative",
+      "location": "Bethel Park, PA",
+      "state": "PA",
+      "sector": "Energy & Environment",
+      "seniority": "Mid-level",
+      "url": "https://jobs.smartrecruiters.com/Veolia/744000167938958-dispatchable-field-service-representative",
       "posted_date": "2026-12-18",
       "source": "indeed"
     },
     {
-      "id": "jsp-veolia-in-f6da122bf656cd35",
+      "id": "jsp-veolia-in-b5ae790f4e1f1ea8",
       "company": "Veolia",
       "company_id": "veolia",
       "title": "Field Service Representative (Resident)",
-      "location": "Harrisburg, PA",
+      "location": "Lancaster, PA",
       "state": "PA",
       "sector": "Energy & Environment",
       "seniority": "Mid-level",
-      "url": "https://jobs.smartrecruiters.com/Veolia/744000167933823-field-service-representative-resident-",
+      "url": "https://jobs.smartrecruiters.com/Veolia/744000167935079-field-service-representative-resident-",
       "posted_date": "2026-12-18",
       "source": "indeed"
     },
@@ -3006,7 +2941,7 @@
       "source": "indeed"
     },
     {
-      "id": "jsp-veolia-in-da0271431527c996",
+      "id": "jsp-veolia-in-a7d4cd4517406816",
       "company": "Veolia",
       "company_id": "veolia",
       "title": "Water Distribution Assistant Superintendent",
@@ -3014,8 +2949,8 @@
       "state": "PA",
       "sector": "Energy & Environment",
       "seniority": "Mid-level",
-      "url": "https://jobs.smartrecruiters.com/VeoliaEnvironnementSA/744000165278353-water-distribution-assistant-superintendent",
-      "posted_date": "2026-12-02",
+      "url": "https://jobs.smartrecruiters.com/Veolia/744000167139609-water-distribution-assistant-superintendent",
+      "posted_date": "2026-12-15",
       "source": "indeed"
     },
     {
@@ -3227,19 +3162,6 @@
       "source": "manual_link"
     },
     {
-      "id": "engie-76452-VA",
-      "company": "Engie",
-      "company_id": "engie",
-      "title": "Solar Technician II",
-      "location": "Chase City, VA",
-      "state": "VA",
-      "sector": "Energy & Environment",
-      "seniority": "Mid-level",
-      "url": "https://jobs.engie.com/search/?q=Solar%20Technician%20II",
-      "posted_date": "",
-      "source": "engie"
-    },
-    {
       "id": "jsp-eurovia-VA",
       "company": "Eurovia (Vinci)",
       "company_id": "eurovia",
@@ -3289,19 +3211,6 @@
       "seniority": "Mid-level",
       "url": "https://www.paycomonline.net/v4/ats/web.php/portal/7D3EA2EE793B65EA9FF580B57D7A1F2C/jobs/86688?source=Indeed",
       "posted_date": "2026-10-21",
-      "source": "indeed"
-    },
-    {
-      "id": "jsp-fareva-in-ab8ef4b9a3295162",
-      "company": "Fareva",
-      "company_id": "fareva",
-      "title": "Facilities Supervisor",
-      "location": "Henrico, VA",
-      "state": "VA",
-      "sector": "Pharmaceuticals & Healthcare",
-      "seniority": "Mid-level",
-      "url": "https://www.paycomonline.net/v4/ats/web.php/portal/7D3EA2EE793B65EA9FF580B57D7A1F2C/jobs/67980?source=Indeed",
-      "posted_date": "2026-07-09",
       "source": "indeed"
     },
     {
@@ -3393,19 +3302,6 @@
       "seniority": "Manager",
       "url": "https://www.paycomonline.net/v4/ats/web.php/portal/7D3EA2EE793B65EA9FF580B57D7A1F2C/jobs/73075?source=Indeed",
       "posted_date": "2026-08-02",
-      "source": "indeed"
-    },
-    {
-      "id": "jsp-fareva-in-cee1b62e708750d1",
-      "company": "Fareva",
-      "company_id": "fareva",
-      "title": "QC Specialist I Metrology",
-      "location": "Henrico, VA",
-      "state": "VA",
-      "sector": "Pharmaceuticals & Healthcare",
-      "seniority": "Mid-level",
-      "url": "https://www.paycomonline.net/v4/ats/web.php/portal/7D3EA2EE793B65EA9FF580B57D7A1F2C/jobs/74870?source=Indeed",
-      "posted_date": "2026-08-11",
       "source": "indeed"
     },
     {
@@ -3877,19 +3773,6 @@
       "source": "indeed"
     },
     {
-      "id": "jsp-transdev-in-204f6b9f2ad05cc3",
-      "company": "Transdev",
-      "company_id": "transdev",
-      "title": "Bus Driver",
-      "location": "Arlington, VA",
-      "state": "VA",
-      "sector": "Transportation & Logistics",
-      "seniority": "Mid-level",
-      "url": "https://transdevna.jobs/ACC33D8F79AA4098AB1F07E6A7899401/job?vs=1554&utm_source=Indeed-DE&utm_medium=Job+Aggregator&utm_campaign=Indeed",
-      "posted_date": "2026-03-01",
-      "source": "indeed"
-    },
-    {
       "id": "jsp-transdev-in-b8e2c73e5a0a1bc5",
       "company": "Transdev",
       "company_id": "transdev",
@@ -3903,15 +3786,15 @@
       "source": "indeed"
     },
     {
-      "id": "jsp-transdev-in-2673f1ec019a3346",
+      "id": "jsp-transdev-in-a30fad5b8e5aa820",
       "company": "Transdev",
       "company_id": "transdev",
       "title": "Bus Driver - Fairfax Connector",
-      "location": "Herndon, VA",
+      "location": "Lorton, VA",
       "state": "VA",
       "sector": "Transportation & Logistics",
       "seniority": "Mid-level",
-      "url": "https://transdevna.jobs/D55560032472413581309FC4C69AEACD/job?vs=1554&utm_source=Indeed-DE&utm_medium=Job+Aggregator&utm_campaign=Indeed",
+      "url": "https://transdevna.jobs/385BD216F1524D5790E2E7348AEF2675/job?vs=1554&utm_source=Indeed-DE&utm_medium=Job+Aggregator&utm_campaign=Indeed",
       "posted_date": "2026-03-05",
       "source": "indeed"
     },
