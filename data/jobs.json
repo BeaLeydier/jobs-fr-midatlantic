@@ -1,6 +1,6 @@
 {
-  "last_updated": "2027-01-01T14:54:27.765604+00:00",
-  "total": 369,
+  "last_updated": "2027-01-02T13:31:29.539899+00:00",
+  "total": 372,
   "jobs": [
     {
       "id": "sr-744000159225009",
@@ -289,19 +289,6 @@
       "source": "engie"
     },
     {
-      "id": "engie-72921-DC",
-      "company": "Engie",
-      "company_id": "engie",
-      "title": "GU Electrician, High Voltage",
-      "location": "Washington, DC",
-      "state": "DC",
-      "sector": "Energy & Environment",
-      "seniority": "Mid-level",
-      "url": "https://jobs.engie.com/search/?q=GU%20Electrician%2C%20High%20Voltage",
-      "posted_date": "",
-      "source": "engie"
-    },
-    {
       "id": "engie-69136-DC",
       "company": "Engie",
       "company_id": "engie",
@@ -315,6 +302,19 @@
       "source": "engie"
     },
     {
+      "id": "engie-72177-DC",
+      "company": "Engie",
+      "company_id": "engie",
+      "title": "Ops, Maintenance Tech 2",
+      "location": "Washington, DC",
+      "state": "DC",
+      "sector": "Energy & Environment",
+      "seniority": "Mid-level",
+      "url": "https://jobs.engie.com/search/?q=Ops%2C%20Maintenance%20Tech%202",
+      "posted_date": "",
+      "source": "engie"
+    },
+    {
       "id": "engie-74233-DC",
       "company": "Engie",
       "company_id": "engie",
@@ -324,19 +324,6 @@
       "sector": "Energy & Environment",
       "seniority": "Mid-level",
       "url": "https://jobs.engie.com/search/?q=Project%20Development%20Advisor",
-      "posted_date": "",
-      "source": "engie"
-    },
-    {
-      "id": "engie-74542-DC",
-      "company": "Engie",
-      "company_id": "engie",
-      "title": "Project Management II_EGPM1H",
-      "location": "Washington, DC",
-      "state": "DC",
-      "sector": "Energy & Environment",
-      "seniority": "Manager",
-      "url": "https://jobs.engie.com/search/?q=Project%20Management%20II_EGPM1H",
       "posted_date": "",
       "source": "engie"
     },
@@ -598,6 +585,19 @@
       "seniority": "Mid-level",
       "url": "https://career.fivesgroup.com/career?company=fives&career_ns=job_listing&career_job_req_id=6087&lang=en_US&jobPipeline=Indeed",
       "posted_date": "2026-08-11",
+      "source": "indeed"
+    },
+    {
+      "id": "jsp-fives-in-f0db45266a9216b3",
+      "company": "Fives",
+      "company_id": "fives",
+      "title": "Machine Electrician",
+      "location": "Hagerstown, MD",
+      "state": "MD",
+      "sector": "Industrial Engineering",
+      "seniority": "Mid-level",
+      "url": "https://career.fivesgroup.com/career?company=fives&career_ns=job_listing&career_job_req_id=6814&lang=en_US&jobPipeline=Indeed",
+      "posted_date": "2027-01-02",
       "source": "indeed"
     },
     {
@@ -952,7 +952,7 @@
       "source": "j2w"
     },
     {
-      "id": "j2w-career-1450509233",
+      "id": "j2w-career-1450509833",
       "company": "Sonepar",
       "company_id": "sonepar",
       "title": "Sales, Operations & Supply Chain Rotational Program",
@@ -960,7 +960,7 @@
       "state": "MD",
       "sector": "Industrial Distribution",
       "seniority": "Mid-level",
-      "url": "https://career.sonepar.com/job/Upper-Marlboro-Sales%2C-Operations-&-Supply-Chain-Rotational-Program-MD-20774/1450509233/",
+      "url": "https://career.sonepar.com/job/Upper-Marlboro-Sales%2C-Operations-&-Supply-Chain-Rotational-Program-MD-20774/1450509833/",
       "posted_date": "",
       "source": "j2w"
     },
@@ -1355,15 +1355,15 @@
       "source": "indeed"
     },
     {
-      "id": "jsp-transdev-in-c969d69ee6924251",
+      "id": "jsp-transdev-in-ec1580b846bfadde",
       "company": "Transdev",
       "company_id": "transdev",
       "title": "Quality Assurance Inspector",
-      "location": "Silver Spring, MD",
+      "location": "Rockville, MD",
       "state": "MD",
       "sector": "Transportation & Logistics",
       "seniority": "Mid-level",
-      "url": "https://transdevna.jobs/A63056DB42E14FB28E4D71697B024259/job?vs=1554&utm_source=Indeed-DE&utm_medium=Job+Aggregator&utm_campaign=Indeed",
+      "url": "https://transdevna.jobs/6CD69CBA2CB74C608F4DB44F8766E862/job?vs=1554&utm_source=Indeed-DE&utm_medium=Job+Aggregator&utm_campaign=Indeed",
       "posted_date": "2026-10-30",
       "source": "indeed"
     },
@@ -1391,6 +1391,19 @@
       "seniority": "Mid-level",
       "url": "https://transdevna.jobs/3F76E5E823C743E68ECCC24EFDFB144D/job?vs=1554&utm_source=Indeed-DE&utm_medium=Job+Aggregator&utm_campaign=Indeed",
       "posted_date": "2026-12-01",
+      "source": "indeed"
+    },
+    {
+      "id": "jsp-transdev-in-f12cf56f6055c838",
+      "company": "Transdev",
+      "company_id": "transdev",
+      "title": "Safety Manager",
+      "location": "Glen Burnie, MD",
+      "state": "MD",
+      "sector": "Transportation & Logistics",
+      "seniority": "Manager",
+      "url": "https://transdevna.jobs/A0AA0189499C49ECB7F9F59DAA85F1BF/job?vs=1554&utm_source=Indeed-DE&utm_medium=Job+Aggregator&utm_campaign=Indeed",
+      "posted_date": "2026-11-19",
       "source": "indeed"
     },
     {
@@ -2005,19 +2018,6 @@
       "source": "manual_link"
     },
     {
-      "id": "engie-69930-PA",
-      "company": "Engie",
-      "company_id": "engie",
-      "title": "Business Development",
-      "location": "Remote (PA)",
-      "state": "PA",
-      "sector": "Energy & Environment",
-      "seniority": "Mid-level",
-      "url": "https://jobs.engie.com/search/?q=Business%20Development",
-      "posted_date": "",
-      "source": "engie"
-    },
-    {
       "id": "jsp-eurovia-PA",
       "company": "Eurovia (Vinci)",
       "company_id": "eurovia",
@@ -2041,19 +2041,6 @@
       "seniority": "Mid-level",
       "url": "https://forvis.avature.net/experiencedcareers/JobDetail/Business-Development-Executive-Pittsburgh/15905",
       "posted_date": "2026-11-25",
-      "source": "indeed"
-    },
-    {
-      "id": "jsp-mazars-in-cd0cc0b9fc87e995",
-      "company": "Forvis Mazars",
-      "company_id": "mazars",
-      "title": "Senior Recruiter, Experienced Talent",
-      "location": "Pittsburgh, PA",
-      "state": "PA",
-      "sector": "Consulting & Professional Services",
-      "seniority": "Senior",
-      "url": "https://forvis.avature.net/experiencedcareers/JobDetail/Senior-Recruiter-Experienced-Talent/15965",
-      "posted_date": "2026-12-16",
       "source": "indeed"
     },
     {
@@ -2798,6 +2785,19 @@
       "source": "indeed"
     },
     {
+      "id": "jsp-transdev-in-4d17691da76c0720",
+      "company": "Transdev",
+      "company_id": "transdev",
+      "title": "Transit Bus Driver - CDL Required",
+      "location": "Canonsburg, PA",
+      "state": "PA",
+      "sector": "Transportation & Logistics",
+      "seniority": "Mid-level",
+      "url": "https://transdevna.jobs/F95FC19191024EFBAABFFB110BB0372F/job?vs=1554&utm_source=Indeed-DE&utm_medium=Job+Aggregator&utm_campaign=Indeed",
+      "posted_date": "2026-11-23",
+      "source": "indeed"
+    },
+    {
       "id": "jsp-transdev-in-f4ca21da70b376a3",
       "company": "Transdev",
       "company_id": "transdev",
@@ -2941,7 +2941,7 @@
       "source": "indeed"
     },
     {
-      "id": "jsp-veolia-in-a7d4cd4517406816",
+      "id": "jsp-veolia-in-da0271431527c996",
       "company": "Veolia",
       "company_id": "veolia",
       "title": "Water Distribution Assistant Superintendent",
@@ -2949,8 +2949,8 @@
       "state": "PA",
       "sector": "Energy & Environment",
       "seniority": "Mid-level",
-      "url": "https://jobs.smartrecruiters.com/Veolia/744000167139609-water-distribution-assistant-superintendent",
-      "posted_date": "2026-12-15",
+      "url": "https://jobs.smartrecruiters.com/VeoliaEnvironnementSA/744000165278353-water-distribution-assistant-superintendent",
+      "posted_date": "2026-12-02",
       "source": "indeed"
     },
     {
@@ -2991,6 +2991,19 @@
       "url": "https://vinci-groupe.profils.org/job/list-of-all-jobs.aspx?changefacet=1&facet_JobCountry=76",
       "posted_date": "",
       "source": "manual_link"
+    },
+    {
+      "id": "wd-ag-/job/Herndon-Area-VA/VIE-2027-USA---Strategic-Procurement---Artificial-Intelligence_JR10465238",
+      "company": "Airbus",
+      "company_id": "airbus",
+      "title": "VIE-2027 USA - Strategic Procurement & Artificial Intelligence",
+      "location": "Herndon Area, Va",
+      "state": "VA",
+      "sector": "Aerospace & Defense",
+      "seniority": "Mid-level",
+      "url": "https://ag.wd3.myworkdayjobs.com/Airbus/job/Herndon-Area-VA/VIE-2027-USA---Strategic-Procurement---Artificial-Intelligence_JR10465238",
+      "posted_date": "",
+      "source": "workday"
     },
     {
       "id": "jsp-arbiom-VA",
@@ -3160,6 +3173,19 @@
       "url": "https://careers-edf-re.icims.com/jobs/search?ss=1",
       "posted_date": "",
       "source": "manual_link"
+    },
+    {
+      "id": "engie-76452-VA",
+      "company": "Engie",
+      "company_id": "engie",
+      "title": "Solar Technician II",
+      "location": "Chase City, VA",
+      "state": "VA",
+      "sector": "Energy & Environment",
+      "seniority": "Mid-level",
+      "url": "https://jobs.engie.com/search/?q=Solar%20Technician%20II",
+      "posted_date": "",
+      "source": "engie"
     },
     {
       "id": "jsp-eurovia-VA",
@@ -3407,6 +3433,19 @@
       "url": "https://uscareers-idemia.icims.com/jobs/search?ss=1",
       "posted_date": "",
       "source": "manual_link"
+    },
+    {
+      "id": "wd-imerys-/job/Chesapeake-Virginia-USA/QA-QC-Lab-Technician_REQ-12414-1",
+      "company": "Imerys",
+      "company_id": "imerys",
+      "title": "QA/QC Lab Technician",
+      "location": "Chesapeake, Virginia, Usa",
+      "state": "VA",
+      "sector": "Mining & Materials",
+      "seniority": "Mid-level",
+      "url": "https://imerys.wd3.myworkdayjobs.com/IMERYS-Careers/job/Chesapeake-Virginia-USA/QA-QC-Lab-Technician_REQ-12414-1",
+      "posted_date": "",
+      "source": "workday"
     },
     {
       "id": "jsp-keolis-in-7d6a88e51f5966ff",
@@ -3812,15 +3851,15 @@
       "source": "indeed"
     },
     {
-      "id": "jsp-transdev-in-bfb77155525e4868",
+      "id": "jsp-transdev-in-dc6727e06e5c604a",
       "company": "Transdev",
       "company_id": "transdev",
       "title": "Diesel Mechanic",
-      "location": "Herndon, VA",
+      "location": "Lorton, VA",
       "state": "VA",
       "sector": "Transportation & Logistics",
       "seniority": "Mid-level",
-      "url": "https://transdevna.jobs/EE2DBA76083D4D2796BD4EC3A74BAA46/job?vs=1554&utm_source=Indeed-DE&utm_medium=Job+Aggregator&utm_campaign=Indeed",
+      "url": "https://transdevna.jobs/06547117373B4CAEA3D87F07680451B7/job?vs=1554&utm_source=Indeed-DE&utm_medium=Job+Aggregator&utm_campaign=Indeed",
       "posted_date": "2026-09-30",
       "source": "indeed"
     },
@@ -4098,7 +4137,7 @@
       "source": "indeed"
     },
     {
-      "id": "jsp-veolia-in-f3ec60288da5d3bf",
+      "id": "jsp-veolia-in-020e9ad346e61fc2",
       "company": "Veolia",
       "company_id": "veolia",
       "title": "Associate Mechanical Design Engineer",
@@ -4106,8 +4145,8 @@
       "state": "VA",
       "sector": "Energy & Environment",
       "seniority": "Mid-level",
-      "url": "https://jobs.smartrecruiters.com/Veolia/744000167128250-associate-mechanical-design-engineer",
-      "posted_date": "2026-12-15",
+      "url": "https://jobs.smartrecruiters.com/VeoliaEnvironnementSA/744000166931832-associate-mechanical-design-engineer",
+      "posted_date": "2026-12-14",
       "source": "indeed"
     },
     {
@@ -4176,7 +4215,7 @@
       "source": "indeed"
     },
     {
-      "id": "jsp-veolia-in-134a21721a65673d",
+      "id": "jsp-veolia-in-3c201bc6c55059f7",
       "company": "Veolia",
       "company_id": "veolia",
       "title": "Instrument & Electrical Technician",
@@ -4184,8 +4223,8 @@
       "state": "VA",
       "sector": "Energy & Environment",
       "seniority": "Mid-level",
-      "url": "https://jobs.smartrecruiters.com/Veolia/744000167137766-instrument-electrical-technician",
-      "posted_date": "2026-12-15",
+      "url": "https://jobs.smartrecruiters.com/VeoliaEnvironnementSA/744000158081650-instrument-electrical-technician",
+      "posted_date": "2026-10-27",
       "source": "indeed"
     },
     {
@@ -4306,7 +4345,7 @@
       "source": "indeed"
     },
     {
-      "id": "jsp-veolia-in-cb83a503b479da10",
+      "id": "jsp-veolia-in-4ab42aeec1b331a4",
       "company": "Veolia",
       "company_id": "veolia",
       "title": "Warehouse Manager",
@@ -4314,8 +4353,8 @@
       "state": "VA",
       "sector": "Energy & Environment",
       "seniority": "Manager",
-      "url": "https://jobs.smartrecruiters.com/Veolia/744000167139904-warehouse-manager",
-      "posted_date": "2026-12-15",
+      "url": "https://jobs.smartrecruiters.com/VeoliaEnvironnementSA/744000162124538-warehouse-manager",
+      "posted_date": "2026-11-13",
       "source": "indeed"
     },
     {
